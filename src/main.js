@@ -23,13 +23,14 @@
 import { DoomEngine }   from './engine/DoomEngine.js?v=retroplay-20261109-r3';
 import { WadLoader }    from './WadLoader.js?v=retroplay-20261109-r3';
 import { EventBus }     from './EventBus.js?v=retroplay-20261109-r3';
-import { CatalogController } from './catalog.js?v=retroplay-20261109-r3';
+import { CatalogController } from './catalog.js?v=playchive-ikol-2';
 import { initVisualEffects, prepareVisualQuality } from './visual-effects.js?v=retroplay-20260822-r2';
 import { initTheme } from './theme.js?v=retroplay-20260822-r1';
 import { initRetroAudio } from './retro-audio.js?v=retroplay-20260822-r1';
 import { initOfflinePack } from './offline-pack.js?v=playchive-offline-v3';
 import { initHeader } from './header-fx.js?v=pc-header-2';
 import { initI18n } from './i18n.js?v=1';
+import { initIkolUI } from './ikol-ui.js?v=playchive-ikol-1';
 import { loadSettings, saveSettings, profileIdFor, listSaveSlots, exportSaveBundle, importSaveBundle } from './persistence.js?v=retroplay-20261109-r3';
 import {
   LoadingScreen,
@@ -51,6 +52,7 @@ let catalog = null;
 let lastLaunch = null;
 let pendingImportGame = null;
 let activeSaveProfile = null;
+let ikolUI = null;
 
 /**
  * Rolling buffer of recent boot/runtime log messages, captured from
@@ -122,12 +124,14 @@ function bootstrapUI() {
   initRetroAudio();
   initOfflinePack();
   initHeader();
+  ikolUI = initIkolUI();
   wireWadPicker();
   wireGameControls();
   wireSettingsPanel();
 
   catalog = new CatalogController({
     onPlayGame: (game) => startBundledGame(game),
+    onAskIkol: (game) => ikolUI?.openForGame(game),
     onImportWad: (game) => {
       pendingImportGame = game ?? null;
       document.getElementById('wad-upload')?.click();

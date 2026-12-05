@@ -1234,6 +1234,7 @@ const LEGACY_LIBRARY_KEYS = ['riftwad-library-v2', 'riftwad-library-v1', 'retrop
 export class CatalogController {
   #onPlay;
   #onImport;
+  #onAskIkol;
   #activeGenre = 'All';
   #query = '';
   #pinned = new Set();
@@ -1256,9 +1257,10 @@ export class CatalogController {
   #detailDialog = null;
   #detailReturnFocus = null;
 
-  constructor({ onPlayGame, onImportWad }) {
+  constructor({ onPlayGame, onImportWad, onAskIkol }) {
     this.#onPlay = onPlayGame;
     this.#onImport = onImportWad;
+    this.#onAskIkol = onAskIkol;
   }
 
   init() {
@@ -1618,6 +1620,7 @@ export class CatalogController {
       const action = button.dataset.action;
       if (action === 'show-detail') this.#openDetail(game ?? COLLECTIONS.find((item) => item.id === this.#selectedId), button);
       if (action === 'close-detail') this.#closeDetail();
+      if (action === 'ask-ikol' && game) { this.#closeDetail(); this.#onAskIkol?.(game); }
       if (['play-game', 'import', 'open-project', 'open-external-frame', 'open-runtime', 'open-probe'].includes(action)) this.#closeDetail();
       if (action === 'play-game' && game?.playable) this.#onPlay?.(game);
       if (action === 'import') this.#onImport?.(game);
@@ -1722,6 +1725,8 @@ export class CatalogController {
     if (primary) { primary.dataset.action = action; primary.dataset.game = game.id; primary.textContent = label; }
     const library = document.getElementById('detail-library');
     if (library) { library.dataset.action = 'toggle-library'; library.dataset.game = game.id; library.textContent = saved ? 'Remove from library' : 'Save to library'; }
+    const ikol = document.getElementById('detail-ikol');
+    if (ikol) ikol.dataset.game = game.id;
     this.#detailReturnFocus = trigger instanceof HTMLElement ? trigger : document.activeElement;
     if (!dialog.open) dialog.showModal();
     document.body.classList.add('detail-open');
