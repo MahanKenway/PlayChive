@@ -1102,6 +1102,7 @@
         <div class="pc-tools">
           <div class="pc-status"><i class="pc-dot"></i><span id="system-time">Online</span></div>
           <button class="pc-search" type="button" aria-label="Search games"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search games</span><kbd>/</kbd></button>
+          <button id="ikol-trigger" class="pc-ikol" type="button" aria-haspopup="dialog" aria-controls="ikol-dialog"><span class="pc-ikol-sigil" aria-hidden="true">✦</span><span>Ask Ikol</span></button>
           <span class="pc-sep" aria-hidden="true"></span>
           <div class="retro-audio pc-audio" aria-label="Archive Audio controls">
             <button id="retro-audio-toggle" class="pc-ibtn" type="button" aria-pressed="false" aria-label="Enable Archive Audio"><svg class="pc-spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg><span class="pc-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="retro-audio-label" class="pc-tip">Audio off</span></button>
@@ -1307,9 +1308,27 @@
       <dl class="detail-specs"><div><dt>Format</dt><dd id="detail-format"></dd></div><div><dt>Session</dt><dd id="detail-duration"></dd></div><div><dt>World</dt><dd id="detail-maps"></dd></div><div><dt>License</dt><dd id="detail-license"></dd></div></dl>
       <p id="detail-credit" class="detail-credit"></p>
       <div id="detail-links" class="detail-links"><a id="detail-project-link" href="./" target="_blank" rel="noopener noreferrer" hidden aria-hidden="true">Official project</a><a id="detail-download-link" href="./" target="_blank" rel="noopener noreferrer" hidden aria-hidden="true">Official download</a><p id="detail-download-note" class="detail-download-note" hidden></p></div>
-      <div class="detail-actions"><button id="detail-primary" class="retro-button retro-button-primary" data-magnet type="button"></button><button id="detail-library" class="retro-button retro-button-quiet" type="button"></button></div>
+      <div class="detail-actions"><button id="detail-primary" class="retro-button retro-button-primary" data-magnet type="button"></button><button id="detail-ikol" class="retro-button retro-button-ikol" data-action="ask-ikol" type="button">Ask Ikol about this game</button><button id="detail-library" class="retro-button retro-button-quiet" type="button"></button></div>
       <p class="detail-note">PLAYCHIVE launches only packaged local runtimes and clearly marked legal data paths. No account is required.</p>
     </div>
+  </article>
+</dialog>
+
+<dialog id="ikol-dialog" class="ikol-dialog" aria-labelledby="ikol-title" aria-describedby="ikol-description">
+  <article class="ikol-shell">
+    <button id="ikol-close" class="game-detail-close" type="button" aria-label="Close Ask Ikol">×</button>
+    <header class="ikol-header">
+      <p class="detail-overline">// PLAYCHIVE GUIDE / A2A</p>
+      <h2 id="ikol-title">Ask <em>Ikol.</em></h2>
+      <p id="ikol-description">A read-only guide to the PLAYCHIVE archive. Ask for a game, genre, controls or a quick local recommendation.</p>
+    </header>
+    <form id="ikol-form" class="ikol-form">
+      <label for="ikol-input">Your question</label>
+      <div class="ikol-input-row"><input id="ikol-input" name="prompt" type="text" maxlength="500" autocomplete="off" placeholder="Try: show me free racing games" /><button class="retro-button retro-button-primary" type="submit">Ask ↗</button></div>
+    </form>
+    <div id="ikol-prompts" class="ikol-prompts" aria-label="Quick questions"></div>
+    <div class="ikol-response-head"><span id="ikol-status" role="status" aria-live="polite">READY / READ-ONLY</span><span>PUBLIC A2A</span></div>
+    <section id="ikol-output" class="ikol-output" data-state="empty" aria-live="polite"><p class="ikol-empty">Choose a quick prompt or ask Ikol anything about the archive.</p></section>
   </article>
 </dialog>
 
@@ -1363,6 +1382,6 @@
 </div>
 
 <div id="click-to-play" class="click-overlay hidden" role="button" tabindex="0" aria-label="Click to capture mouse and start playing"><div class="click-box"><p>Capture mouse to play</p><p class="small">Press Esc to release</p></div></div>
-<script type="module" src="src/main.js?v=playchive-offline-v3"></script>
+<script type="module" src="src/main.js?v=playchive-ikol-1"></script>
 </body>
 </html>
