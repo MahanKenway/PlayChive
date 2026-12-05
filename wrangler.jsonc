@@ -8,6 +8,10 @@
   "compatibility_date": "2025-03-07",
   // Per-user favourites (worker/oauth.ts). Off until ACCESS_ISSUER and ACCESS_AUDIENCE are set below.
   "kv_namespaces": [{ "binding": "FAVORITES", "id": "9b85e773cc524899bcb20fad581e2caf" }],
+  // Cloudflare Builds uses `wrangler preview`; keep preview data isolated from production.
+  "previews": {
+    "kv_namespaces": [{ "binding": "FAVORITES", "id": "a8b49cff02e9463aa65958da7a26f114" }]
+  },
   "observability": {
     "enabled": true,
     "head_sampling_rate": 1
