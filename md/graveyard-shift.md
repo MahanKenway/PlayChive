@@ -1,12 +1,12 @@
 # Play Graveyard Shift Online Free in Your Browser | PLAYCHIVE
 
-> A round-based zombie survival shooter at a rain-soaked truck stop. Free to play in your browser, no install or account.
+> Hold out at a drenched roadside diner—board windows, buy wall weapons, restore power and survive escalating. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/graveyard-shift.html
 
 ## About Graveyard Shift
 
-A round-based zombie survival shooter at a rain-soaked truck stop. Board up windows, earn points for every hit and kill, open new areas, buy guns off the wall and get the power back on while each round sends more and tougher zombies. It runs from one local page with keyboard and mouse, or with touch controls on a phone.
+Hold out at a drenched roadside diner—board windows, buy wall weapons, restore power and survive escalating zombie waves.
 
 - **Genre:** Zombie Survival
 - **Developer:** ethanplusai (built with Fable 5.2)

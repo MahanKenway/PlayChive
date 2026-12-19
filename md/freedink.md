@@ -1,12 +1,12 @@
 # Play GNU FreeDink Online Free in Your Browser | PLAYCHIVE
 
-> A complete libre 2D action-adventure running in its own GNU FreeDink WebAssembly module. Free to play in your browser, no install or account.
+> Step into Dink Smallwood’s chaotic boots—swing swords, roast critters with fireballs and explore an offbeat. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/freedink.html
 
 ## About GNU FreeDink
 
-A complete libre 2D action-adventure running in its own GNU FreeDink WebAssembly module. It includes official FreeDink game data, keeps saves inside the browser and has PSP-style touch controls without sharing Doom’s WAD loader or game loop.
+Step into Dink Smallwood’s chaotic boots—swing swords, roast critters with fireballs and explore an offbeat 2D world full of dry humor.
 
 - **Genre:** Exploration
 - **Developer:** GNU FreeDink project
@@ -35,10 +35,10 @@ GNU FreeDink is developed by GNU FreeDink project. License and attribution: GPLv
 
 ### More playable games on PLAYCHIVE
 
+- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
 - [A Dark Room](https://playchive.ir/adarkroom.html) (Exploration)
+- [Eviternity](https://playchive.ir/eviternity.html) (Exploration)
+- [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration)
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
-- [LibreQuake](https://playchive.ir/librequake.html) (Action)
-- [OpenTTD](https://playchive.ir/openttd.html) (Strategy)
-- [FreeRCT](https://playchive.ir/freerct.html) (Strategy)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

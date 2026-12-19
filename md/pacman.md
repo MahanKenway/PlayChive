@@ -1,12 +1,12 @@
 # Play Pacman Online Free in Your Browser | PLAYCHIVE
 
-> A locally bundled HTML5 Pacman-style arcade game with twelve levels, pathfinding ghosts and no dependency on. Free to play in your browser, no install or.
+> Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/pacman.html
 
 ## About Pacman
 
-A locally bundled HTML5 Pacman-style arcade game with twelve levels, pathfinding ghosts and no dependency on the original demo host. The upstream code and MIT notice are retained inside the runtime.
+Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight HTML5 arcade action.
 
 - **Genre:** Arcade
 - **Developer:** Haole Zheng / mumuy

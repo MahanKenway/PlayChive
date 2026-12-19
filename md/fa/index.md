@@ -1,85 +1,86 @@
 # PLAYCHIVE | بازی‌های کلاسیک و متن‌باز رایگان در مرورگر، بدون نصب
 
-> ۲۹ بازی کلاسیک و متن‌باز مثل OpenTTD، LibreQuake و HexGL را رایگان و بدون نصب، بدون ثبت‌نام و بدون تبلیغ، مستقیم در مرورگر بازی کن.
+> ۳۴ بازی کلاسیک و متن‌باز مثل OpenTTD، LibreQuake و HexGL را رایگان و بدون نصب، بدون ثبت‌نام و بدون تبلیغ، مستقیم در مرورگر بازی کن.
 
 Source: https://playchive.ir/fa/
 
 ## PLAYCHIVE: بازی‌های کلاسیک و متن‌باز رایگان در مرورگر
 
-PLAYCHIVE یک هاب گزینش‌شده با ۲۹ بازی قابل‌اجرا در مرورگر است، به‌اضافهٔ فهرستی از ۳۴ مورد مرجع. هر بازی با WebAssembly یا HTML5 اجرا می‌شود: بدون نصب، بدون ثبت‌نام و با ذخیره‌ها روی دستگاه خودت. PLAYCHIVE غیرتجاری است و اعلان مجوز منبع اصلی را کنار هر اجراگر نگه می‌دارد. [English](https://playchive.ir/fa/)
+PLAYCHIVE یک هاب گزینش‌شده با ۳۴ بازی قابل‌اجرا در مرورگر است، به‌اضافهٔ فهرستی از ۳۰ مورد مرجع. هر بازی با WebAssembly یا HTML5 اجرا می‌شود: بدون نصب، بدون ثبت‌نام و با ذخیره‌ها روی دستگاه خودت. PLAYCHIVE غیرتجاری است و اعلان مجوز منبع اصلی را کنار هر اجراگر نگه می‌دارد. [English](https://playchive.ir/fa/)
 
-آخرین به‌روزرسانی: ۲۰۲۶-۱۱-۱۹
+آخرین به‌روزرسانی: ۲۰۲۶-۱۲-۱۸
 
-### همین حالا بازی کن (۲۹ بازی)
+### همین حالا بازی کن (۳۴ بازی)
 
-- [Blasphemer](https://playchive.ir/fa/blasphemer.html) (شوتر فانتزی): شوتر اول‌شخص فانتزی و تاریک روی موتور Heretic. بازی کامل است و همهٔ فایل‌هایش همراه خودش می‌آید.
-- [C-Dogs SDL](https://playchive.ir/fa/cdogs.html) (اکشن): اکشن از نمای بالا با کمپین کامل و حالت دوئل؛ تیراندازی‌های شلوغ و پرتحرک، شبیه آرکیدهای قدیمی.
-- [GNU FreeDink](https://playchive.ir/fa/freedink.html) (ماجراجویی و کاوش): ماجراجویی نقش‌آفرینی دوبعدی با شوخ‌طبعی عجیب‌وغریب. بازی کامل، با داده‌های رسمی و رایگان.
-- [OpenTyrian2000](https://playchive.ir/fa/opentyrian.html) (اکشن): شوتر عمودی فضایی و کلاسیک؛ نسخهٔ رایگان Tyrian 2000 با داده‌های freeware.
-- [LibreQuake](https://playchive.ir/fa/librequake.html) (اکشن): شوتر اول‌شخص روی موتور Quake، با مرحله‌ها و محتوای کاملاً آزاد و مستقل.
-- [OpenTTD](https://playchive.ir/fa/openttd.html) (استراتژی): استراتژی حمل‌ونقل: ریل و جاده بکش، قطار و کامیون راه بینداز و شبکه‌ات را سودآور کن. گرافیک و موسیقی‌اش هم آزاد است.
-- [FreeRCT](https://playchive.ir/fa/freerct.html) (استراتژی): شهربازی خودت را بساز: سرسره، چرخ‌وفلک و مسیر بگذار، مهمان‌ها را راضی نگه دار و حساب‌وکتابت را مثبت.
-- [Neverball](https://playchive.ir/fa/neverball.html) (تجربی): پازل فیزیکی سه‌بعدی؛ با کج‌کردن زمین، توپ را از مسیرهای سخت به مقصد برسان.
-- [Armawebtron](https://playchive.ir/fa/armawebtron.html) (آرکید): مسابقهٔ سه‌بعدی لایت‌سایکل در میدانی نئونی؛ ردّ نورانی بجا بگذار و رقیب را به دام بینداز.
-- [TuxRacer.js](https://playchive.ir/fa/tuxracer.html) (مسابقه‌ای): پنگوئنی که روی برف سر می‌خورد: بیست مسیر سه‌بعدی و سرعتی که کم‌کم دستت می‌آید.
-- [Starter Kit Racing](https://playchive.ir/fa/starter-kit-racing.html) (مسابقه‌ای سه‌بعدی): رانندگی سه‌بعدی با کامیون روی پیستی محلی؛ زمان هر دور ثبت می‌شود تا رکوردت را بشکنی.
-- [Astray](https://playchive.ir/fa/astray.html) (پازل فیزیکی): یک توپ فولادی را در هزارتوهای سه‌بعدی هدایت کن؛ ساده شروع می‌شود، ولی مسیرها هر بار فرق دارند.
-- [Neon Rift](https://playchive.ir/fa/neon-rift.html) (مسابقه‌ای): مسابقهٔ شبانهٔ سه‌بعدی با ظاهر low-poly؛ ساختهٔ خود PLAYCHIVE.
-- [Obsidian Relay](https://playchive.ir/fa/shadow-station.html) (بقا): بازی بقا و کاوش در یک ایستگاه زیرآبی؛ ساختهٔ خود PLAYCHIVE.
-- [HexGL](https://playchive.ir/fa/hexgl.html) (مسابقه‌ای): مسابقهٔ سریع و آینده‌نگرانهٔ سه‌بعدی با WebGL، روی پیست Cityscape.
-- [Hextris](https://playchive.ir/fa/hextris.html) (پازل آرکید): پازل آرکید شش‌ضلعی: حلقه را بچرخان و بلوک‌های هم‌رنگ را کنار هم بیاور، پیش از آنکه روی هم تلنبار شوند.
-- [Saltline](https://playchive.ir/fa/saltline.html) (شوتر اول‌شخص): شوتر اول‌شخص در یک بندر بارانی: سه رلهٔ ارتباطی را قطع کن، در حالی که پهپادها و سگ‌های رباتیک دنبالت‌اند. همهٔ بازی توی یک صفحه اجرا می‌شود.
-- [Graveyard Shift](https://playchive.ir/fa/graveyard-shift.html) (بقا در برابر زامبی): شوتر بقا راند به راند توی یه ایستگاه کامیون بارونی. پنجره‌ها رو تخته‌کوب کن، برای هر ضربه و کشتن امتیاز بگیر، قسمت‌های جدید رو باز کن، از دیوار اسلحه بخر و برق رو برگردون، در حالی که هر راند زامبی‌های بیشتر و سرسخت‌تر می‌فرسته. با کیبورد و ماوس یا کنترل لمسی گوشی بازی می‌شه.
-- [Emberhold](https://playchive.ir/fa/emberhold.html) (اکشن فانتزی تاریک): بازی اکشن فانتزی تاریک توی یه دژ سنگی. با ضربهٔ سبک و سنگین بجنگ، غلت بزن، روی دشمن قفل کن، از بطری اخگرت بنوش و کنار چراغ سطح بگیر. از یه سلول بی‌نام شروع می‌شه و کل بازی توی یه صفحه اجرا می‌شه.
-- [Undertow](https://playchive.ir/fa/undertow.html) (اکشن بندری): بازی یدک‌کش بندری توی یه طوفان شبانه. گاز بده، فرمون بچرخون، به بار قلاب کن و بکشش در حالی که طناب کشیده می‌شه، و جواب رادیو رو بده. فصل‌ها و حالت شیفت طوفان داره و کل بازی توی یه صفحه اجرا می‌شه.
-- [Misremember](https://playchive.ir/fa/misremember.html) (ماجرایی و کاوشی): بازی ماجرایی اول‌شخص توی خونه‌ای که یه چیزی از روی خاطره‌هات دوباره ساخته. توی اتاق‌ها بگرد، چیزها رو امتحان کن و با نگه داشتن Space چشم‌هات رو ببند. کل بازی توی یه صفحه اجرا می‌شه.
-- [Rocks'n'Diamonds](https://playchive.ir/fa/rocksndiamonds.html) (پازل اکشن): پازل اکشن کلاسیک؛ زمین را بکن، الماس جمع کن و از سنگ‌های در حال سقوط جا خالی بده.
-- [Beats into Shapes](https://playchive.ir/fa/beats-into-shapes.html) (ریتم): بازی ریتم سه‌لاینه با چهار موسیقی اصلی.
-- [2048](https://playchive.ir/fa/2048.html) (پازل آرکید): همان پازل عددی معروف: مربع‌ها را ادغام کن تا به ۲۰۴۸ برسی. بهترین امتیازت در مرورگر می‌ماند.
-- [JavaScript Tetris](https://playchive.ir/fa/javascript-tetris.html) (پازل آرکید): تتریس سبک و سریع؛ فقط باز کن و بازی کن.
-- [A Dark Room](https://playchive.ir/fa/adarkroom.html) (ماجراجویی و کاوش): ماجراجویی متنی که با یک آتش کوچک در اتاقی تاریک شروع می‌شود و کم‌کم دنیایی می‌سازد.
-- [Digger Remastered](https://playchive.ir/fa/digger.html) (اکشن): نسخهٔ بازسازی‌شدهٔ بازی حفاری و اکشن سال ۱۹۸۳؛ تونل بزن، طلا جمع کن و از هیولاها دور بمان.
-- [ECWolf](https://playchive.ir/fa/ecwolf.html) (اکشن): موتور سازگار با Wolfenstein 3D. اینجا فقط خود موتور هست و فایل‌های داده‌ی قانونی را باید خودت انتخاب کنی.
-- [Pacman](https://playchive.ir/fa/pacman.html) (آرکید): پک‌من کلاسیک با مجوز MIT و دوازده مرحله؛ نقطه‌ها را بخور و از روح‌های باهوش فرار کن.
+- [Blasphemer](https://playchive.ir/fa/blasphemer.html) (شوتر فانتزی): تفنگ را زمین بگذار و با کمان و جادوی کهن وارد یک شوتر فانتزی تاریک شو؛ کامل و آماده روی موتور Chocolate Heretic.
+- [C-Dogs SDL](https://playchive.ir/fa/cdogs.html) (اکشن): درها را بشکن و میان باران گلوله بدو؛ اکشن کلاسیک از نمای بالا با کمپین‌های متنوع، دوئل و پشتیبانی کامل از دسته و لمس.
+- [GNU FreeDink](https://playchive.ir/fa/freedink.html) (ماجراجویی و کاوش): با شمشیر و جادوی آتش وارد دنیای عجیب و پرشوخی Dink Smallwood شو؛ ماجراجویی دوبعدی کامل با ذخیرهٔ محلی.
+- [OpenTyrian2000](https://playchive.ir/fa/opentyrian.html) (اکشن): جنگنده‌ات را مجهز کن، سپرها را ارتقا بده و دل به موج سفینه‌های دشمن بزن؛ شوتر فضایی محبوب دههٔ نود.
+- [LibreQuake](https://playchive.ir/fa/librequake.html) (اکشن): پرش‌های سریع در دژهای سنگی و تله‌پورت‌های مرموز؛ شوتر سه‌بعدی تندوتیز با فیزیک کلاسیک موتور Quake.
+- [OpenTTD](https://playchive.ir/fa/openttd.html) (استراتژی): امپراتوری حمل‌ونقلت را بساز؛ از ریل و قطار تا فرودگاه و کشتی، شهرها را به هم وصل کن و شبکه را سودآور نگه دار.
+- [FreeRCT](https://playchive.ir/fa/freerct.html) (استراتژی): ترن‌هوایی طراحی کن، غرفه بگذار و حالِ مهمان‌های شهربازی را خوب نگه دار؛ شبیه‌ساز آزاد و کامل ساخت پارک تفریحی.
+- [Neverball](https://playchive.ir/fa/neverball.html) (تجربی): به‌جای توپ، کل زمین سه‌بعدی زیر پایش را کج کن؛ سکه‌ها را جمع کن و پیش از تمام شدن وقت به خط پایان برس.
+- [Armawebtron](https://playchive.ir/fa/armawebtron.html) (آرکید): در میدان نئونی با سرعت بالا بران و دیوارهای نورانی بکش تا سه حریف هوش مصنوعی را در ده راند غافلگیر کنی.
+- [TuxRacer.js](https://playchive.ir/fa/tuxracer.html) (مسابقه‌ای): با تاکس روی شکم از بیست پیست برفی سرازیر شو، از میان دروازه‌ها بگذر و سر راه شاه‌ماهی جمع کن.
+- [Starter Kit Racing](https://playchive.ir/fa/starter-kit-racing.html) (مسابقه‌ای سه‌بعدی): پشت فرمان کامیونت رالی بنشین و در پیست خاکیِ میان جنگل و پیچ‌های تند، بهترین زمان دور خودت را ثبت کن.
+- [Astray](https://playchive.ir/fa/astray.html) (پازل فیزیکی): یک گوی فولادی را در هزارتوهای آجری و تاریک هدایت کن؛ هر خروجی که پیدا کنی، درِ ماز بزرگ‌تری باز می‌شود.
+- [HexGL](https://playchive.ir/fa/hexgl.html) (مسابقه‌ای): مسابقهٔ ضدجاذبه با WebGL در پیست Cityscape؛ پیچ‌های تند، پدهای شتاب و سرعت خالص مستقیم در مرورگر.
+- [micropolisJS](https://playchive.ir/fa/micropolis.html) (استراتژی): محله‌بندی کن، نیروگاه و خط ریل بکش و در برابر آتش‌سوزی و بحران‌ها بودجهٔ شهر را سرپا نگه دار؛ پورت مرورگری شبیه‌ساز کلاسیک شهرسازی سال ۱۹۸۹.
+- [Heroine Dusk](https://playchive.ir/fa/heroine-dusk.html) (ماجراجویی و کاوش): چند روزی است آفتاب نتابیده؛ در دخمه‌های ۱۶ رنگ و تاریک با اسکلت‌ها و جادوگران بجنگ و روشنایی را به سرزمین برگردان.
+- [Space Huggers](https://playchive.ir/fa/space-huggers.html) (اکشن): پایگاه‌های بیگانه را روی نقشهٔ کاملاً تخریب‌پذیر به آتش بکش و تنهایی یا تا چهار دستهٔ بازی محلی مأموریت‌ها را پاکسازی کن.
+- [Tailuge Billiards](https://playchive.ir/fa/billiards.html) (ورزشی): بیلیارد سه‌بعدی با فیزیک واقعی چرخش و برخورد توپ؛ ایت‌بال، ناین‌بال، اسنوکر و کاروم سه‌باند مستقیم در مرورگر.
+- [Radius Raid](https://playchive.ir/fa/radius-raid.html) (اکشن): از میان ۱۳ نوع دشمن سرسخت لایی بکش، پنج اسلحه و پاورآپ را جمع کن و رکورد جدید بزن؛ شوتر فضایی سریع و خوش‌دست.
+- [Saltline](https://playchive.ir/fa/saltline.html) (شوتر اول‌شخص): در بندری بارانی میان کانتینرها بخز، سه رلهٔ مخابراتی را قطع کن و از دست پهپادها و سگ‌های رباتیک جان سالم به در ببر.
+- [Graveyard Shift](https://playchive.ir/fa/graveyard-shift.html) (بقا در برابر زامبی): در یک غذاخوریِ بارانی دوام بیاور؛ پنجره‌ها را تخته‌کوب کن، از دیوار اسلحه بخر، برق را وصل کن و موج‌های زامبی را رد کن.
+- [Emberhold](https://playchive.ir/fa/emberhold.html) (اکشن فانتزی تاریک): در سلولی بی‌نام بیدار شو، با جاخالی و ضربه‌های سبک و سنگین بجنگ و از دل دژ سنگی تاریک مسیرت را باز کن.
+- [Undertow](https://playchive.ir/fa/undertow.html) (اکشن بندری): پشت فرمان یدک‌کش بندری در طوفان شبانه بایست؛ بار را قلاب کن، فشار طناب را کنترل کن و حواست به رادیو باشد.
+- [Misremember](https://playchive.ir/fa/misremember.html) (ماجرایی و کاوشی): در خانه‌ای بگرد که از تکه‌های لرزان خاطره ساخته شده؛ اتاق‌ها را بکاو و برای بستن چشم‌هایت کلید Space را نگه دار.
+- [Rocks'n'Diamonds](https://playchive.ir/fa/rocksndiamonds.html) (پازل اکشن): در خاک تونل بزن، الماس‌ها را جمع کن و پیش از ریزش تخته‌سنگ‌ها راه فرارت را باز نگه دار.
+- [Beats into Shapes](https://playchive.ir/fa/beats-into-shapes.html) (ریتم): هم‌زمان با ضرب‌آهنگ چهار قطعهٔ اختصاصی، روی سه خط بکوب و شکل‌های نورانی را توی کارگاه بتراش.
+- [2048](https://playchive.ir/fa/2048.html) (پازل آرکید): کاشی‌های عدددار را در جدول ۴×۴ بلغزان و جفت‌ها را ادغام کن تا به ۲۰۴۸ برسی؛ هنوز هم همان‌قدر اعتیادآور.
+- [JavaScript Tetris](https://playchive.ir/fa/javascript-tetris.html) (پازل آرکید): بدون منوی اضافه و معطلی؛ به محض کلیک، قطعه‌های رنگارنگ تتریس روی صفحه سرازیر می‌شوند.
+- [A Dark Room](https://playchive.ir/fa/adarkroom.html) (ماجراجویی و کاوش): در اتاقی سرد آتشی روشن کن و ببین چطور یک بازی متنی آرام، کم‌کم به ساخت روستا و سفر در بیابان کشیده می‌شود.
+- [Digger Remastered](https://playchive.ir/fa/digger.html) (اکشن): زیر زمین تونل بکن، زمردها را بردار و کیسه‌های طلا را روی سر هیولاهایی بینداز که دنبالت‌اند.
+- [Ancient Aliens](https://playchive.ir/fa/ancient-aliens.html) (اکشن): در سی‌ودو نقشهٔ رنگارنگ و سینث‌ویو پر از بشقاب‌پرنده و معبدهای فضایی بجنگ؛ اجرا با PrBoom+ روی Freedoom Phase 2.
+- [Eviternity](https://playchive.ir/fa/eviternity.html) (ماجراجویی و کاوش): سفری شش‌فصلی در جهان‌های چشم‌نواز با بافت‌های OTEX و نبردهای نفس‌گیر Doom II؛ آماده برای اجرا در مرورگر.
+- [Back to Saturn X: E1](https://playchive.ir/fa/btsx-e1.html) (ماجراجویی و کاوش): بیست‌وهفت مرحلهٔ علمی‌تخیلی و خوش‌ساخت با موسیقی الکترونیک و طراحی کلاسیک Doom II، آماده با PrBoom+ محلی.
+- [ECWolf](https://playchive.ir/fa/ecwolf.html) (اکشن): اپیزود اول شیرور Wolfenstein 3D همین‌جا آمادهٔ بازی است؛ اگر فایل قانونی .wl6 یا .sod خودت را هم داری محلی بارگذاری کن.
+- [Pacman](https://playchive.ir/fa/pacman.html) (آرکید): در دوازده هزارتوی کلاسیک نقطه‌ها را بخور و از دست چهار روح باهوش جاخالی بده؛ سبک و آماده در مرورگر.
 
 ### ورودی‌های مرجع (اجرا نمی‌شوند)
 
 این‌ها در PLAYCHIVE اجرا نمی‌شوند. یا پروژهٔ بیرونی‌اند و فقط لینک می‌دهیم، یا فایل قانونی خودت را می‌خواهند.
 
-- Freedoom: Phase 1: کمپین کامل و آزاد سازگار با Doom، با چهار اپیزود. محتوایش رایگان است و داخل هاب Doom اجرا می‌شود.
-- Freedoom: Phase 2: کمپین ۳۲مرحله‌ای آزاد برای قوانین Doom II، با هیولاهای بیشتر. داخل هاب Doom اجرا می‌شود.
-- FreeDM: Arena Archive: آرشیو آزاد ۳۲نقشه برای دث‌مچ. می‌توانی نقشه‌ها را محلی بگردی. داخل هاب Doom اجرا می‌شود.
-- Hacx: Twitch ’n Kill: کمپین سایبرپانک ۲۱مرحله‌ای روی موتور Doom. محتوای رایگانش همراه هاب Doom است.
-- [Ancient Aliens](https://www.moddb.com/games/doom-ii/addons/ancient-aliens): مگاوَد ۳۲نقشه‌ای با حال‌وهوای سینث‌ویو و موسیقی اختصاصی. پروژهٔ بیرونی است و فقط برای مرجع اینجاست.
-- [Eviternity](https://www.moddb.com/mods/eviternity): مگاوَد شش‌فصلی برای Doom II با دنیاهای بصری متفاوت. پروژهٔ بیرونی است و فقط برای مرجع اینجاست.
-- [Back to Saturn X: E1](https://www.moddb.com/mods/back-to-saturn-x): اپیزود علمی‌تخیلی صیقل‌خورده با هنر و موسیقی اختصاصی. پروژهٔ بیرونی است و فقط برای مرجع اینجاست.
-- [The Adventures of Square](http://adventuresofsquare.com/): تبدیل کامل رنگارنگ با بستهٔ GZDoom اختصاصی. پروژهٔ بیرونی است و فقط برای مرجع اینجاست.
-- The Plutonia Experiment: کمپین سخت Final Doom با نبردهای فشرده. برای اجرا باید فایل قانونی خودت را داشته باشی.
-- TNT: Evilution: کمپین Final Doom با فضاهای صنعتی و مسیرهای بزرگ‌تر. برای اجرا باید فایل قانونی خودت را داشته باشی.
-- Community WAD shelf: قفسهٔ محلی برای نقشه‌ها و آزمایش‌های سازگار. فایل‌هایت را خودت می‌آوری و داخل مرورگرت می‌مانند.
-- [OpenResident](https://github.com/XProger/OpenResident): موتور متن‌باز C که برای پورت مرورگری آینده بررسی می‌شود. پروژهٔ بیرونی است و فقط برای مرجع اینجاست.
-- [SuperTuxKart](https://supertuxkart.net/Download): کارت‌ریسینگ سه‌بعدی و متن‌باز با انرژی آرکیدهای قدیمی. پروژهٔ بیرونی است و PLAYCHIVE میزبانش نیست.
-- [Vibeslops / Claude of Duty](https://vibeslops.luckeysystems.com/): شوتر اول‌شخص با Three.js که پروژهٔ اصلی میزبانی‌اش می‌کند. PLAYCHIVE فقط لینک می‌دهد.
-- [Contemporary Conflict: Global Flashpoint](https://ovz-game-production.up.railway.app/): آلفای یک شوتر مرورگری که محتوایش را از سرویس خود پروژه می‌گیرد. فقط لینک بیرونی است.
-- [Surfd](https://surfd.net/): پلتفرم سرف به سبک Counter-Strike با زمان‌سنجی و چک‌پوینت. پروژهٔ بیرونی است و فقط لینک می‌دهیم.
-- [webXash / Half-Life browser ports](https://x8bitrain.github.io/webXash/): نسخه‌های مرورگری Half-Life روی GoldSrc. پروژهٔ بیرونی است و PLAYCHIVE میزبانش نیست.
-- [PixelSutf Half-Life web build](https://pixelsuft.github.io/hl/): پروژهٔ مرورگری دیگری از Half-Life روی Xash. پروژهٔ بیرونی است و فقط لینک می‌دهیم.
-- [Halo: Combat Evolved web port](https://mitchellhynes.com/halo): پورت مرورگری که داده‌های قانونی بازی را محلی می‌خواند. پروژهٔ بیرونی است و فقط لینک می‌دهیم.
-- [Halo CE Mobile](https://hcemobile.com/): پروژهٔ غیررسمی و لمس‌پسند Halo CE که دیسک خودت را وارد می‌کند. فقط لینک بیرونی است.
-- [Quake browser port](https://q1.pieter.com/): تجربهٔ Quake در مرورگر، میزبانی‌شده توسط Pieter.com. PLAYCHIVE فقط به منبع اصلی لینک می‌دهد.
-- [Quake II browser port](https://q2.pieter.com/): پورت مرورگری Quake II که بیرون از PLAYCHIVE میزبانی می‌شود. فقط لینک بیرونی است.
-- [Quake III browser port](https://q3.pieter.com/): تجربهٔ Quake III Arena در مرورگر با ترکیبی از اجزای متن‌باز و اختصاصی. فقط لینک بیرونی است.
-- [Return to Castle Wolfenstein web port](https://rtcw.pieter.com/): نسخهٔ مرورگری Return to Castle Wolfenstein که دادهٔ بزرگی دانلود می‌کند. فقط لینک بیرونی است.
-- [Urban Terror browser port](https://ut.pieter.com/): پورت مرورگری Urban Terror (نه Unreal Tournament). پروژهٔ بیرونی است و فقط لینک می‌دهیم.
-- [GTA: Vice City WASM port](https://joncodeofficial.github.io/gta-vice-city-wasm/): کلاینت مرورگری Vice City که به نسخهٔ قانونی و شخصی خودت نیاز دارد. فقط لینک بیرونی است.
-- [PES 6 Web Online Port](https://pes6.optijuegos.net/): پورت مرورگری نسخهٔ PSP بازی Pro Evolution Soccer 6 با ذخیره و آنلاین اختیاری. فقط لینک بیرونی است.
-- [Skate 3 Rust Engine web project](https://skate.aaddpp.lol/): آزمایش موتور متن‌باز برای Skate 3 با کد GPL-3.0. پروژهٔ بیرونی است و فقط لینک می‌دهیم.
-- [Diablo Web](https://johnimril.github.io/diablo_web/): پورت مرورگری Diablo با شروع شیرور محدود و فایل اختیاری خودت. فقط لینک بیرونی است.
-- [WebWars](https://webwars.link/): پورت مرورگری Hedgewars با حالت هات‌سیت و دروازهٔ آنلاین آزمایشی. فقط لینک بیرونی است.
-- [OpenLara](https://xproger.info/projects/OpenLara/): بازسازی متن‌باز موتور Tomb Raider با مجوز BSD و دموی WebGL رسمی. فقط لینک بیرونی است.
-- [CorsixTH](https://github.com/CorsixTH/CorsixTH): بازسازی موتور Theme Hospital با مجوز سبک MIT. پروژهٔ بیرونی است و فقط لینک می‌دهیم.
-- [Freeciv-web](https://freeciv.github.io/freeciv-web/): بازی استراتژی به سبک Civilization با کلاینت HTML5 و WebGL. پروژهٔ بیرونی است و فقط لینک می‌دهیم.
-- [Endless Sky](https://endless-sky.github.io/): بازی متن‌باز فضایی و تجارتی شبیه Elite. پروژهٔ بیرونی است و فقط لینک می‌دهیم.
+- Freedoom: Phase 1: چهار اپیزود کامل از اکشن تند و آزاد روی موتور Doom؛ شات‌گان را بردار، پایگاه‌های آلوده را پاک کن و وارد نقشه‌های کلاسیک شو.
+- Freedoom: Phase 2: سی‌ودو مرحلهٔ نفس‌گیر با قوانین Doom II، شات‌گان دولول و دژهای صنعتی؛ هم خودش یک کمپین کامل است، هم پایهٔ نقشه‌های تازه.
+- FreeDM: Arena Archive: سی‌ودو میدان فشرده و کلاسیک برای تمرین و گشت‌زنی تک‌نفره در مرورگر؛ اینجا لابی آنلاین یا بات اضافه نشده است.
+- Hacx: Twitch ’n Kill: در بیست‌ویک مأموریت سایبرپانکی با ربات‌های سرکش بجنگ؛ نسخهٔ رایگان و غیرتجاری سال ۱۹۹۷ که آماده روی Freedoom Phase 2 اجرا می‌شود.
+- [The Adventures of Square](http://adventuresofsquare.com/): یک بازی رنگارنگ و کارتونی با سلاح‌های عجیب و صداگذاری اختصاصی روی موتور GZDoom؛ برای دانلود و اجرا به صفحهٔ رسمی برو.
+- The Plutonia Experiment: چالش مشهور و بی‌رحم Final Doom با ۳۲ نقشهٔ فشرده؛ فایل IWAD قانونی خودت را محلی انتخاب کن تا اینجا اجرا شود.
+- TNT: Evilution: انبارهای صنعتی، مسیرهای بزرگ و صحنه‌های به‌یادماندنی Final Doom؛ نسخهٔ قانونی TNT را از دستگاهت بارگذاری کن و بازی کن.
+- Community WAD shelf: هر IWAD سازگار را با حداکثر سه PWAD از دستگاه خودت بیاور؛ فایل‌ها همین‌جا در نشست مرورگر اجرا می‌شوند و جایی آپلود نمی‌شوند.
+- [OpenResident](https://github.com/XProger/OpenResident): پژوهش متن‌باز برای موتور بازی‌های بقا با دوربین ثابت؛ به‌عنوان آزمایش فنی WebGL2 اینجاست و دادهٔ تجاری همراه ندارد.
+- [SuperTuxKart](https://supertuxkart.net/Download): دریفت بکش، بمب پرت کن و در پیست‌های سه‌بعدی رنگارنگ مسابقه بده؛ نسخهٔ کامل و رایگان دسکتاپ را از صفحهٔ رسمی بگیر.
+- [Contemporary Conflict: Global Flashpoint](https://ovz-game-production.up.railway.app/): نسخهٔ آلفای یک شوتر چندنفره که فایل‌هایش را از سرور پروژه می‌گیرد؛ برای آشنایی به نشانی اصلی لینک شده است.
+- [Surfd](https://surfd.net/): روی رمپ‌های شیب‌دار سر بخور و رکورد زمان بزن؛ پلتفرم سرف مرورگری که مستقیماً روی وب‌سایت Surfd اجرا می‌شود.
+- [webXash / Half-Life browser ports](https://x8bitrain.github.io/webXash/): اجرای دموهای GoldSrc و فایل‌های قانونی Half-Life در مرورگر از طریق پروژهٔ بیرونی webXash.
+- [PixelSutf Half-Life web build](https://pixelsuft.github.io/hl/): پورت دیگری از Xash3D برای اجرای Half-Life در مرورگر که روی میزبان اصلی قرار دارد و به دادهٔ قانونی خودت نیاز دارد.
+- [Halo: Combat Evolved web port](https://mitchellhynes.com/halo): تجربهٔ Halo در مرورگر با خواندن محلی فایل دیسک خودت؛ لینک مستقیم به پروژهٔ مستقل سازنده.
+- [Halo CE Mobile](https://hcemobile.com/): پروژهٔ غیررسمی و لمس‌پسند Halo CE روی مرورگر و موبایل که فایل دیسک شخصی خودت را روی میزبان اصلی می‌خواند.
+- [Quake browser port](https://q1.pieter.com/): ورود فوری به نبردهای Quake در مرورگر روی سرویس زندهٔ Pieter.com؛ این ورودی مستقیماً به سایت میزبان می‌رود.
+- [Quake II browser port](https://q2.pieter.com/): نبرد در پایگاه‌های Stroggos از داخل مرورگر روی میزبان بیرونی Pieter.com؛ اینجا فقط لینک مرجع آن را می‌بینی.
+- [Quake III browser port](https://q3.pieter.com/): پرش با راکت و دوئل با ریل‌گان در میدان‌های Quake III Arena؛ اجرا به‌صورت بیرونی در سایت Pieter.com.
+- [Return to Castle Wolfenstein web port](https://rtcw.pieter.com/): مأموریت‌های Return to Castle Wolfenstein در مرورگر روی میزبان بیرونی Pieter.com که داده‌هایش را همان‌جا می‌گیرد.
+- [Urban Terror browser port](https://ut.pieter.com/): تیراندازی تاکتیکی و سریع Urban Terror در مرورگر روی `ut.pieter.com` (دقت کن این پروژه Unreal Tournament نیست).
+- [GTA: Vice City WASM port](https://joncodeofficial.github.io/gta-vice-city-wasm/): گشت‌وگذار در خیابان‌های آفتابی Vice City داخل مرورگر؛ کافی است در صفحهٔ اصلی پروژه، فایل‌های قانونی خودت را انتخاب کنی.
+- [PES 6 Web Online Port](https://pes6.optijuegos.net/): فوتبال خاطره‌انگیز PES 6 با امکان بازی آنلاین و ذخیره روی میزبان بیرونی OptiJuegos.
+- [Skate 3 Rust Engine web project](https://skate.aaddpp.lol/): آزمایش بازسازی موتور Skate 3 با Rust و Bevy روی وب؛ پروژهٔ بیرونی در حال توسعه که فقط به آن لینک داده‌ایم.
+- [Diablo Web](https://johnimril.github.io/diablo_web/): به سیاه‌چال‌های Diablo سر بزن؛ روی صفحهٔ اصلی پروژه می‌توانی بخش رایگان را بازی کنی یا فایل MPQ خودت را بدهی.
+- [WebWars](https://webwars.link/): نبرد نوبتی جوجه‌تیغه‌ها با سلاح‌های خنده‌دار و زمین‌های تخریب‌پذیر در پورت مرورگری WebWars.
+- [OpenLara](https://xproger.info/projects/OpenLara/): آکروبات و کاوش مقبره‌های باستانی با ۶۰ فریم در دموی WebGL رسمی OpenLara؛ روی صفحهٔ سازنده می‌توانی مراحل خودت را هم اجرا کنی.
+- [CorsixTH](https://github.com/CorsixTH/CorsixTH): بازسازی متن‌باز موتور کلاسیک Theme Hospital با مجوز MIT؛ برای اجرا همراه با فایل‌های اصلی به صفحهٔ رسمی پروژه برو.
+- [Freeciv-web](https://freeciv.github.io/freeciv-web/): از عصر حجر تا فضا تمدن بساز و با رقبا بجنگ؛ نسخهٔ مرورگری Freeciv که به سرورهای اصلی پروژه متکی است.
+- [Endless Sky](https://endless-sky.github.io/): تجارت فضایی، نبرد میان ستاره‌ها و ارتقای سفینه در کهکشانی آزاد؛ نسخهٔ کامل را از وب‌سایت رسمی Endless Sky دنبال کن.
 
 ## پرسش‌های پرتکرار
 
@@ -89,7 +90,7 @@ PLAYCHIVE یک هاب گزینش‌شده با ۲۹ بازی قابل‌اجرا
 
 ### واقعاً رایگان است؟ تبلیغ یا ثبت‌نام ندارد؟
 
-بله. بازی‌های آماده رایگان‌اند و هر کدام محتوای لازم برای اجرا را همراه خودشان دارند. ثبت‌نام، تبلیغ یا خرید درون‌برنامه‌ای در کار نیست. فقط ECWolf استثناست: موتورش اینجاست، ولی فایل‌های داده‌ی قانونی را باید خودت انتخاب کنی.
+بله. بازی‌های آماده رایگان‌اند و محتوای لازم برای اجرا همراه خودشان است. ثبت‌نام، تبلیغ یا خرید درون‌برنامه‌ای در کار نیست. ECWolf هم اپیزود اول شیرور Wolfenstein 3D را برای بازی فوری همراه دارد و فایل‌های کامل .wl6 یا .sod به صورت محلی اضافه می‌شوند.
 
 ### روی گوشی و با دسته هم کار می‌کند؟
 

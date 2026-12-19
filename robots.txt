@@ -69,3 +69,4 @@ User-agent: Applebot
 Allow: /
 
 Sitemap: https://playchive.ir/sitemap.xml
+Sitemap: https://playchive.ir/sitemap-blog.xml

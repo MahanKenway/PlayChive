@@ -57,11 +57,11 @@ def unescape(s):
 
 pages = sorted(p for p in ROOT.glob("**/*.html")
                if not any(part in {".git", "third_party", "dist", "armawebtron", "docs", "node_modules", "linuxdoom-1.10",
-                                   "tuxracer", "neon-rift", "shadow-station", "agent-assets"} for part in p.relative_to(ROOT).parts[:-1])
+                                   "tuxracer", "micropolis", "heroine-dusk", "space-huggers", "billiards", "radius-raid", "agent-assets"} for part in p.relative_to(ROOT).parts[:-1])
                and not p.name.startswith("google"))
 
-# directories like neon-rift/ contain game assets, not pages; only top level pages plus these folders matter
-pages = [p for p in pages if len(p.relative_to(ROOT).parts) == 1 or p.relative_to(ROOT).parts[0] in {"fa", "agent", "privacy", "about"}]
+# directories like micropolis/ contain game assets, not pages; only top level pages plus these folders matter
+pages = [p for p in pages if len(p.relative_to(ROOT).parts) == 1 or p.relative_to(ROOT).parts[0] in {"fa", "blog", "agent", "privacy", "about"}]
 
 canonicals: dict[str, Path] = {}
 noindex_pages: list[str] = []
@@ -158,13 +158,17 @@ for p in pages:
             err(f"{rel}: hreflang set does not include itself")
 
 # ----------------------------------------------------------------------- sitemap
-sm = ET.parse(ROOT / "sitemap.xml").getroot()
+sm_roots = [ET.parse(ROOT / "sitemap.xml").getroot()]
+blog_sm_path = ROOT / "sitemap-blog.xml"
+if blog_sm_path.exists():
+    sm_roots.append(ET.parse(blog_sm_path).getroot())
 ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9",
       "i": "http://www.google.com/schemas/sitemap-image/1.1"}
-locs = [u.find("s:loc", ns).text for u in sm.findall("s:url", ns)]
+url_nodes = [u for sm in sm_roots for u in sm.findall("s:url", ns)]
+locs = [u.find("s:loc", ns).text for u in url_nodes]
 if len(set(locs)) != len(locs):
     err("sitemap: duplicate <loc>")
-for u in sm.findall("s:url", ns):
+for u in url_nodes:
     loc = u.find("s:loc", ns).text
     lp = local_for(loc)
     if lp is None or not lp.exists():
@@ -269,7 +273,7 @@ if "text/markdown" not in worker_src or "wantsMarkdown" not in worker_src:
     err("worker/index.ts: Markdown for Agents negotiation is missing")
 for p in pages:
     rel_md = p.relative_to(ROOT).as_posix()
-    if rel_md == "openresident.html":
+    if rel_md in noindex_pages:
         continue
     rel_md = rel_md[: -len("index.html")] + "index.md" if rel_md.endswith("index.html") else rel_md[: -len(".html")] + ".md"
     if not (ROOT / "md" / rel_md).is_file():

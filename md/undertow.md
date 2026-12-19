@@ -1,12 +1,12 @@
 # Play Undertow Online Free in Your Browser | PLAYCHIVE
 
-> A harbour tug game in a night storm. Free to play in your browser, no install or account.
+> Take the helm of a harbour tug in a howling night storm—hook heavy cargo, mind the towline tension and. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/undertow.html
 
 ## About Undertow
 
-A harbour tug game in a night storm. Throttle and steer through the swell, hook onto a load, tow it while the rope strains, and answer the radio. It has chapters and a Storm Shift mode, and the whole game, including its models and sound, runs from one local page with keyboard and mouse.
+Take the helm of a harbour tug in a howling night storm—hook heavy cargo, mind the towline tension and answer the radio.
 
 - **Genre:** Harbour Action
 - **Developer:** Built on the Saltline engine (used with the author's permission)

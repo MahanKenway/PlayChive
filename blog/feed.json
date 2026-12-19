@@ -1,0 +1,86 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "PLAYCHIVE Journal",
+  "home_page_url": "https://playchive.ir/blog/",
+  "feed_url": "https://playchive.ir/blog/feed.json",
+  "language": "en",
+  "items": [
+    {
+      "id": "https://playchive.ir/blog/open-source-browser-games-no-download/",
+      "url": "https://playchive.ir/blog/open-source-browser-games-no-download/",
+      "title": "Best Free Open-Source Browser Games With No Download",
+      "summary": "A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero installs, zero accounts, zero ads.",
+      "date_published": "2026-12-18T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "Mahan Tavakoli"
+        }
+      ],
+      "tags": [
+        "open-source",
+        "browser-games",
+        "no-download",
+        "curated"
+      ]
+    },
+    {
+      "id": "https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/",
+      "url": "https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/",
+      "title": "OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?",
+      "summary": "Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick the right browser strategy game first.",
+      "date_published": "2026-12-17T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "Mahan Tavakoli"
+        }
+      ],
+      "tags": [
+        "strategy",
+        "city-builder",
+        "openttd",
+        "freerct",
+        "micropolis"
+      ]
+    },
+    {
+      "id": "https://playchive.ir/blog/tailuge-billiards-physics-guide/",
+      "url": "https://playchive.ir/blog/tailuge-billiards-physics-guide/",
+      "title": "Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics",
+      "summary": "Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip spin, speed control, and position play.",
+      "date_published": "2026-12-16T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "Mahan Tavakoli"
+        }
+      ],
+      "tags": [
+        "sports",
+        "billiards",
+        "physics",
+        "guide"
+      ]
+    },
+    {
+      "id": "https://playchive.ir/blog/how-webassembly-runs-classic-engines/",
+      "url": "https://playchive.ir/blog/how-webassembly-runs-classic-engines/",
+      "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+      "summary": "A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL into fast, sandboxed WebAssembly browser runtimes.",
+      "date_published": "2026-12-15T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "Mahan Tavakoli"
+        }
+      ],
+      "tags": [
+        "webassembly",
+        "emscripten",
+        "retro-engines",
+        "preservation"
+      ]
+    }
+  ]
+}

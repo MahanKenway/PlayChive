@@ -5,6 +5,7 @@
 // No authentication, no writes, no outbound requests: the catalog is bundled from data/games.json.
 
 import catalog from "../data/games.json";
+import blogIndex from "../data/blog-index.json";
 
 export const SITE = "https://playchive.ir";
 export const MCP_URL = `${SITE}/mcp`;
@@ -43,6 +44,26 @@ type Game = {
   artwork: string | null;
 };
 const GAMES: Game[] = (catalog as { games: Game[] }).games;
+
+type BlogPost = {
+  slug: string;
+  lang: "en" | "fa";
+  title: string;
+  description: string;
+  excerpt: string;
+  date: string;
+  updated: string;
+  category: string;
+  tags: string[];
+  games: string[];
+  wordCount: number;
+  readMinutes: number;
+  url: string;
+};
+const BLOG = blogIndex as {
+  posts: { en: BlogPost[]; fa: BlogPost[] };
+  topicGaps: { id: string; name: string; genre: string; playUrl: string }[];
+};
 
 const abs = (p: string | null) => (p ? (/^https?:\/\//.test(p) ? p : `${SITE}/${p.replace(/^\//, "")}`) : null);
 const summary = (g: Game) => ({
@@ -103,6 +124,50 @@ const TOOLS = [
     description: "All genres in the catalog with the number of games and how many are playable in the browser.",
     inputSchema: { type: "object", properties: {}, additionalProperties: false },
     annotations: { title: "List genres", ...READ_ONLY },
+  },
+  {
+    name: "search_blog",
+    title: "Search blog posts",
+    description: "Search published PLAYCHIVE Journal articles in English or Persian by keyword, category, or linked game id.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        query: { type: "string", maxLength: 100 },
+        lang: { type: "string", enum: ["en", "fa"], default: "en" },
+        gameId: { type: "string", maxLength: 100 },
+        limit: { type: "integer", minimum: 1, maximum: 20, default: 10 },
+      },
+      additionalProperties: false,
+    },
+    annotations: { title: "Search blog posts", ...READ_ONLY },
+  },
+  {
+    name: "get_blog_post",
+    title: "Get blog post metadata",
+    description: "Fetch metadata and canonical URL for a specific PLAYCHIVE Journal article by slug and language.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        slug: { type: "string", maxLength: 120 },
+        lang: { type: "string", enum: ["en", "fa"], default: "en" },
+      },
+      required: ["slug"],
+      additionalProperties: false,
+    },
+    annotations: { title: "Get blog post metadata", ...READ_ONLY },
+  },
+  {
+    name: "suggest_blog_topics",
+    title: "Suggest uncovered blog topics",
+    description: "Returns playable games that do not yet have a dedicated Journal guide, plus existing article slugs to prevent duplicate topics (ideal for Cue AI).",
+    inputSchema: {
+      type: "object",
+      properties: {
+        limit: { type: "integer", minimum: 1, maximum: 30, default: 10 },
+      },
+      additionalProperties: false,
+    },
+    annotations: { title: "Suggest uncovered blog topics", ...READ_ONLY },
   },
 ];
 
@@ -165,6 +230,38 @@ function callTool(name: string, args: Json) {
       m.set(g.genre, e);
     }
     return toolResult({ genres: [...m.values()].sort((a, b) => a.genre.localeCompare(b.genre)) });
+  }
+  if (name === "search_blog") {
+    const extra = allowed(["query", "lang", "gameId", "limit"]);
+    if (extra) return bad(`Unknown argument: ${extra}`);
+    const lang = args.lang === "fa" ? "fa" : "en";
+    const q = typeof args.query === "string" ? args.query.trim().toLowerCase() : "";
+    const gid = typeof args.gameId === "string" ? args.gameId.trim().toLowerCase() : "";
+    const limit = typeof args.limit === "number" && Number.isInteger(args.limit) ? Math.min(20, Math.max(1, args.limit)) : 10;
+    const hits = BLOG.posts[lang].filter(
+      (p) =>
+        (!gid || p.games.some((g) => g.toLowerCase() === gid)) &&
+        (!q || `${p.title} ${p.description} ${p.category} ${p.tags.join(" ")}`.toLowerCase().includes(q)),
+    );
+    return toolResult({ total: hits.length, lang, posts: hits.slice(0, limit) });
+  }
+  if (name === "get_blog_post") {
+    const extra = allowed(["slug", "lang"]);
+    if (extra) return bad(`Unknown argument: ${extra}`);
+    if (typeof args.slug !== "string" || !args.slug) return bad("slug is required");
+    const lang = args.lang === "fa" ? "fa" : "en";
+    const post = BLOG.posts[lang].find((p) => p.slug === args.slug);
+    return post ? toolResult(post) : bad(`No ${lang} post with slug '${args.slug}'.`);
+  }
+  if (name === "suggest_blog_topics") {
+    const extra = allowed(["limit"]);
+    if (extra) return bad(`Unknown argument: ${extra}`);
+    const limit = typeof args.limit === "number" && Number.isInteger(args.limit) ? Math.min(30, Math.max(1, args.limit)) : 10;
+    return toolResult({
+      uncoveredPlayableGames: BLOG.topicGaps.slice(0, limit),
+      totalGaps: BLOG.topicGaps.length,
+      existingArticles: BLOG.posts.en.map((p) => ({ slug: p.slug, title: p.title, games: p.games })),
+    });
   }
   throw new RpcError(-32602, `Unknown tool: ${name}`);
 }

@@ -1,3 +1,5 @@
+import { faDigits, getLang, onLangChange, t } from './i18n.js';
+
 const IKOL_A2A_URL = 'https://ikol.mahankenway.workers.dev/a2a';
 const A2A_VERSION = '1.0';
 const MAX_PROMPT_LENGTH = 500;
@@ -42,9 +44,11 @@ function extractReply(payload) {
 function createGameCard(game) {
   const card = document.createElement('article');
   card.className = 'ikol-result-card';
-  const title = textNode('h4', game.name ?? game.title ?? 'PLAYCHIVE game');
-  const meta = textNode('p', [game.genre, game.playable === false ? 'Catalog entry' : 'Playable in browser'].filter(Boolean).join(' · '), 'ikol-result-meta');
-  const description = textNode('p', game.description ?? '', 'ikol-result-description');
+  const title = textNode('h4', game.name ?? game.title ?? t('PLAYCHIVE game'));
+  const genre = game.genre ? t(game.genre) : '';
+  const avail = t(game.playable === false ? 'Catalog entry' : 'Playable in browser');
+  const meta = textNode('p', [genre, avail].filter(Boolean).join(' · '), 'ikol-result-meta');
+  const description = textNode('p', game.description ? t(game.description) : '', 'ikol-result-description');
   card.append(title, meta, description);
 
   const url = game.playUrl ?? game.url;
@@ -54,7 +58,7 @@ function createGameCard(game) {
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.className = 'ikol-result-link';
-    link.textContent = game.playable === false ? 'Open catalog link ↗' : 'Open on PLAYCHIVE ↗';
+    link.textContent = t(game.playable === false ? 'Open catalog link ↗' : 'Open on PLAYCHIVE ↗');
     card.append(link);
   }
   return card;
@@ -71,11 +75,15 @@ export function initIkolUI() {
   const promptDeck = document.getElementById('ikol-prompts');
   let requestController = null;
   let requestId = 0;
+  let statusKey = 'READY / READ-ONLY';
+  let statusState = '';
 
   if (!dialog || !form || !input || !output || !status) return { open: () => {} };
 
-  const setStatus = (message, state = '') => {
-    status.textContent = message;
+  const setStatus = (messageKey, state = '') => {
+    statusKey = messageKey;
+    statusState = state;
+    status.textContent = t(messageKey);
     status.dataset.state = state;
   };
 
@@ -96,7 +104,8 @@ export function initIkolUI() {
     if (text) output.append(textNode('p', text, 'ikol-reply-text'));
     const games = Array.isArray(data?.games) ? data.games : (data?.name ? [data] : []);
     if (games.length) {
-      const heading = textNode('p', `CATALOG MATCHES / ${String(games.length).padStart(2, '0')}`, 'ikol-results-label');
+      const countStr = String(games.length).padStart(2, '0');
+      const heading = textNode('p', `${t('CATALOG MATCHES')} / ${getLang() === 'fa' ? faDigits(countStr) : countStr}`, 'ikol-results-label');
       const deck = document.createElement('div');
       deck.className = 'ikol-results';
       games.slice(0, 8).forEach((game) => deck.append(createGameCard(game)));
@@ -104,7 +113,7 @@ export function initIkolUI() {
     }
     if (!text && !games.length) {
       output.dataset.state = 'empty';
-      output.append(textNode('p', 'Ikol returned no readable result. Try a shorter question.', 'ikol-empty'));
+      output.append(textNode('p', t('Ikol returned no readable result. Try a shorter question.'), 'ikol-empty'));
     }
   };
 
@@ -132,7 +141,7 @@ export function initIkolUI() {
       setStatus('IKOL ONLINE / READ-ONLY', 'ready');
     } catch (error) {
       if (error?.name === 'AbortError' || currentRequest !== requestId) return;
-      output.replaceChildren(textNode('p', 'Ikol is temporarily unavailable. You can still browse and launch every local game.', 'ikol-error'));
+      output.replaceChildren(textNode('p', t('Ikol is temporarily unavailable. You can still browse and launch every local game.'), 'ikol-error'));
       output.dataset.state = 'error';
       setStatus('CONNECTION UNAVAILABLE', 'error');
     } finally {
@@ -140,13 +149,23 @@ export function initIkolUI() {
     }
   };
 
-  QUICK_PROMPTS.forEach((prompt) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'ikol-prompt';
-    button.textContent = prompt;
-    button.addEventListener('click', () => { input.value = prompt; ask(prompt); });
-    promptDeck?.append(button);
+  const renderPrompts = () => {
+    if (!promptDeck) return;
+    promptDeck.replaceChildren();
+    QUICK_PROMPTS.forEach((prompt) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'ikol-prompt';
+      const localized = t(prompt);
+      button.textContent = localized;
+      button.addEventListener('click', () => { const text = t(prompt); input.value = text; ask(text); });
+      promptDeck.append(button);
+    });
+  };
+  renderPrompts();
+  onLangChange(() => {
+    renderPrompts();
+    setStatus(statusKey, statusState);
   });
 
   trigger?.addEventListener('click', () => open());
@@ -157,8 +176,11 @@ export function initIkolUI() {
 
   return {
     openForGame(game) {
-      const title = game?.title ?? 'this game';
-      open(`Tell me more about ${title}. Include how it plays, controls, and whether it runs locally on PLAYCHIVE.`);
+      const title = game?.title ?? (getLang() === 'fa' ? 'این بازی' : 'this game');
+      const prompt = getLang() === 'fa'
+        ? `دربارهٔ ${title} بیشتر توضیح بده؛ سبک بازی، کنترل‌ها و اینکه روی PLAYCHIVE محلی اجرا می‌شود یا نه.`
+        : `Tell me more about ${title}. Include how it plays, controls, and whether it runs locally on PLAYCHIVE.`;
+      open(prompt);
     },
     open,
     ask,

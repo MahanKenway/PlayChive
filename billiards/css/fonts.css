@@ -1,0 +1,17 @@
+:root {
+  --font-family-primary: "Exo", sans-serif;
+  --font-family-mono: "Exo", monospace;
+}
+
+body,
+html,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-family-primary);
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: auto;
+  text-rendering: optimizespeed;
+  font-smooth: never;
+}

@@ -1,12 +1,12 @@
 # Play JavaScript Tetris Online Free in Your Browser | PLAYCHIVE
 
-> A compact canvas version of the block-stacking classic that begins on launch. Free to play in your browser, no install or account.
+> No menus, no filler—pure falling tetrominoes on a crisp canvas the instant you hit Launch. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/javascript-tetris.html
 
 ## About JavaScript Tetris
 
-A compact canvas version of the block-stacking classic that begins on launch. Rotate, shift and drop pieces using keyboard, gamepad or PSP-style touch controls, with no ROM, account, upload or external playable data.
+No menus, no filler—pure falling tetrominoes on a crisp canvas the instant you hit Launch.
 
 - **Genre:** Arcade Puzzle
 - **Developer:** Jake Gordon & Richard Birkby
@@ -35,10 +35,10 @@ JavaScript Tetris is developed by Jake Gordon & Richard Birkby. License and attr
 
 ### More playable games on PLAYCHIVE
 
-- [Hextris](https://playchive.ir/hextris.html) (Arcade Puzzle)
 - [2048](https://playchive.ir/2048.html) (Arcade Puzzle)
 - [A Dark Room](https://playchive.ir/adarkroom.html) (Exploration)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
-- [ECWolf](https://playchive.ir/ecwolf.html) (Action)
+- [Ancient Aliens](https://playchive.ir/ancient-aliens.html) (Action)
+- [Eviternity](https://playchive.ir/eviternity.html) (Exploration)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

@@ -1,12 +1,12 @@
 # Play Saltline Online Free in Your Browser | PLAYCHIVE
 
-> A browser first-person shooter set in a rainy container port. Free to play in your browser, no install or account.
+> Cut three comms relays across a rain-swept container port while hunter drones and robo-hounds sweep the docks. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/saltline.html
 
 ## About Saltline
 
-A browser first-person shooter set in a rainy container port. Cut three uplink relays while drones and robot dogs hunt you. Models, sounds and textures are generated in code, so the whole game runs from one local page with keyboard and mouse, no upload, account or external game data.
+Cut three comms relays across a rain-swept container port while hunter drones and robo-hounds sweep the docks.
 
 - **Genre:** First-Person Shooter
 - **Developer:** Claude Fable 5.2 (run set up by Felix Rieseberg)

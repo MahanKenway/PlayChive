@@ -1,4 +1,4 @@
-import { applyLang, getLang, onLangChange, setText, sourceText } from './i18n.js?v=1';
+import { applyLang, getLang, onLangChange, setText, sourceText, t } from './i18n.js';
 // Header interactions: sliding nav indicator, scroll condense and progress, brand
 // morph, scramble text, magnetic buttons, offline progress ring and the eye easter egg.
 // Pure CSS and Web Animations. Existing element ids stay wired to their own modules.
@@ -111,7 +111,7 @@ function initBrand(header) {
 
 function initMagnet(header) {
   if (reduced() || !window.matchMedia('(hover: hover)').matches) return;
-  header.querySelectorAll('.pc-ibtn, .pc-search, .pc-theme').forEach((el) => {
+  header.querySelectorAll('.pc-ibtn, .pc-search, .pc-ikol, .pc-theme').forEach((el) => {
     let raf = 0;
     el.addEventListener('pointermove', (e) => {
       const r = el.getBoundingClientRect();
@@ -202,8 +202,8 @@ function initEye(header) {
       clicks = []; found += 1;
       try { localStorage.setItem(SECRET_KEY, String(found)); } catch { /* ignore */ }
       crt.classList.remove('is-go'); void crt.offsetWidth; crt.classList.add('is-go');
-      say(`Secret found // ${String(Math.min(found, 99)).padStart(2, '0')}`);
-    } else if (clicks.length === 1) say('// the eye sees you');
+      say(t(`Secret found // ${String(Math.min(found, 99)).padStart(2, '0')}`));
+    } else if (clicks.length === 1) say(t('// the eye sees you'));
   });
 }
 

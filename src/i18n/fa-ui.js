@@ -7,6 +7,8 @@ export const UI = {
   'Collections': 'مجموعه‌ها',
   'Library': 'کتابخانه',
   'About': 'درباره',
+  'Journal': 'وبلاگ',
+  'Related guides': 'راهنماهای مرتبط',
   'Online': 'آنلاین',
   'Search games': 'جست‌وجوی بازی',
   'Audio off': 'صدا خاموش',

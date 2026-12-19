@@ -1,0 +1,14 @@
+Dwasm (PrBoom+ / PrBoomX) WebAssembly runtime
+Engine source: https://github.com/GMH-Code/Dwasm
+Live upstream project: https://dwasm.m-h.org.uk/
+Engine lineage: PrBoom+ / PrBoomX, GNU GPL v2-or-later (see COPYING.txt).
+
+Bundled files in dwasm/:
+- index.js
+- index.wasm
+- index.data
+- COPYING.txt
+
+Used by PLAYCHIVE to run explicitly redistributable Doom II community megawads
+and Boom/MBF-compatible campaigns (Back to Saturn X: E1, Ancient Aliens,
+Eviternity) paired with the libre Freedoom Phase 2 base IWAD.

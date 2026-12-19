@@ -123,32 +123,6 @@ grep -q 'data-key="ArrowDown"' tuxracer.html
 grep -q 'data-runtime-fullscreen' tuxracer.html
 ! grep -q 'type="file"' tuxracer.html
 
-test -f neon-rift.html
-test -f neon-rift/index.html
-test -f assets/screenshots/neon-rift-runtime.webp
-grep -q "neon-rift.html" src/catalog.js
-grep -q "neon-rift-runtime.webp" src/catalog.js
-grep -q "neon-rift.html" sitemap.xml
-grep -q 'src="src/runtime-shell.js"' neon-rift.html
-grep -q 'data-key="ArrowUp"' neon-rift.html
-grep -q 'data-runtime-fullscreen\|id="fullscreen"' neon-rift.html
-! grep -q 'type="file"' neon-rift.html
-test -f shadow-station.html
-test -f shadow-station/index.html
-test -f third_party/openresident-web/obsidian_relay.cpp
-test -f assets/screenshots/obsidian-relay-runtime.webp
-grep -q "id: 'obsidian-relay'" src/catalog.js
-grep -q "shadow-station.html" src/catalog.js
-grep -q "obsidian-relay-runtime.webp" src/catalog.js
-grep -q "shadow-station.html" sitemap.xml
-grep -q "Compile Obsidian Relay original survival runtime" .github/workflows/build-and-deploy.yml
-grep -q 'src="src/runtime-shell.js"' shadow-station.html
-grep -q 'data-key="ArrowUp"' shadow-station.html
-grep -q 'data-key="Space"' shadow-station.html
-grep -q 'data-runtime-fullscreen' shadow-station.html
-grep -q 'obsidian_relay_init' shadow-station/index.html
-! grep -q 'type="file"' shadow-station.html
-
 test -f assets/retroplay-mark.png
 test -f assets/gamecube-tab-mark.png
 test -f assets/favicon-tab.png
@@ -156,8 +130,7 @@ test -f assets/favicon.ico
 grep -q 'favicon.ico?v=gamecube-1' index.html
 grep -q 'gamecube-tab-mark.png' .gitignore || true
 test -f assets/icon-192.png
-grep -q 'neon-rift.html' .github/workflows/build-and-deploy.yml
-for removed in orbit-lander skyline-sprint comet-breaker vector-putt; do
+for removed in orbit-lander skyline-sprint comet-breaker vector-putt neon-rift shadow-station hextris; do
   ! grep -R -q "$removed" src/catalog.js sitemap.xml .github/workflows/build-and-deploy.yml
   ! test -e "$removed.html"
 done
@@ -215,16 +188,6 @@ grep -q "fullscreenchange" hexgl.html
 grep -q "gamepadconnected" hexgl.html
 ! grep -q 'type="file"' hexgl.html
 
-test -f hextris.html
-test -x scripts/build-hextris-web.sh
-grep -q "hextris.html" src/catalog.js
-grep -q "hextris-runtime.webp" src/catalog.js
-grep -q "Package Hextris fully bundled arcade-puzzle runtime" .github/workflows/build-and-deploy.yml
-grep -q "hextris.html" sitemap.xml
-grep -q "fullscreenchange" hextris.html
-grep -q "gamepadconnected" hextris.html
-! grep -q 'type="file"' hextris.html
-
 test -f rocksndiamonds.html
 test -x scripts/build-rocksndiamonds-web.sh
 grep -q "rocksndiamonds.html" src/catalog.js
@@ -268,6 +231,18 @@ grep -q 'Package 2048 fully bundled arcade-puzzle runtime' .github/workflows/bui
 grep -q 'Package JavaScript Tetris fully bundled arcade-puzzle runtime' .github/workflows/build-and-deploy.yml
 grep -q 'Compile Digger Remastered fully bundled action runtime' .github/workflows/build-and-deploy.yml
 grep -q '2048.html javascript-tetris.html adarkroom.html digger.html' .github/workflows/build-and-deploy.yml
+
+for runtime in micropolis heroine-dusk space-huggers billiards radius-raid; do
+  test -f "$runtime.html"
+  test -f "$runtime/index.html"
+  test -f "assets/screenshots/$runtime-runtime.webp"
+  grep -q "$runtime.html" src/catalog.js
+  grep -q "$runtime-runtime.webp" src/catalog.js
+  grep -q "$runtime.html" sitemap.xml
+  grep -q 'src="src/runtime-shell.js"' "$runtime.html"
+  grep -q 'data-runtime-fullscreen' "$runtime.html"
+  ! grep -q 'type="file"' "$runtime.html"
+done
 
 grep -q 'Mahan Tavakoli' index.html
 grep -q 'ماهان توکلی' index.html

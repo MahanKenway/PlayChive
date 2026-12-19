@@ -1,12 +1,12 @@
 # Play Emberhold Online Free in Your Browser | PLAYCHIVE
 
-> A dark-fantasy action game in a stone fortress. Free to play in your browser, no install or account.
+> Wake in a forgotten cell, master parries, rolls and heavy strikes, and fight deeper through a brooding stone. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/emberhold.html
 
 ## About Emberhold
 
-A dark-fantasy action game in a stone fortress. Fight with light and heavy attacks, roll, lock on to enemies, drink from your ember flask, and level up beside a lamp. It starts in a nameless cell, and the whole game, including its models and sound, runs from one local page with keyboard and mouse.
+Wake in a forgotten cell, master parries, rolls and heavy strikes, and fight deeper through a brooding stone fortress.
 
 - **Genre:** Dark Fantasy Action
 - **Developer:** Author not named in the file (used with permission)

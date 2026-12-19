@@ -10,6 +10,7 @@
 import { handleMcp, handleCard, CARD_PATHS } from "./mcp";
 import { handleAgentCard, A2A_CARD_PATHS } from "./a2a";
 import { handleFavorites, handleDiscovery, protectedResource, OAUTH_PATHS, type OAuthEnv } from "./oauth";
+import { handleBlogApi, isBlogApiPath, type BlogEnv } from "./blog-api";
 
 const ORIGIN = "https://mahankenway.github.io";
 const BASE_PATH = "/PlayChive"; // GitHub Pages project path
@@ -114,7 +115,7 @@ function finalize(upstreamHeaders: Headers, host: string, path = ""): Headers {
 const FORWARDED_HEADERS = ["accept", "accept-encoding", "range", "if-none-match", "if-modified-since"];
 
 export default {
-  async fetch(request: Request, env: OAuthEnv = {}): Promise<Response> {
+  async fetch(request: Request, env: OAuthEnv & BlogEnv = {}): Promise<Response> {
     const url = new URL(request.url);
 
     // One canonical host: send www.* and plain http to https on the apex domain
@@ -129,6 +130,7 @@ export default {
 
     // Read-only MCP server (JSON-RPC over POST) and its discovery card.
     if (url.pathname === "/mcp") return handleMcp(request);
+    if (isBlogApiPath(url.pathname)) return handleBlogApi(request, env, url.pathname);
     if (url.pathname === "/api/favorites") return handleFavorites(request, env);
     if (OAUTH_PATHS.includes(url.pathname) && (request.method === "GET" || request.method === "HEAD")) {
       return handleDiscovery(request, env);

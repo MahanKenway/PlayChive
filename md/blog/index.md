@@ -1,0 +1,6 @@
+# PLAYCHIVE Journal
+
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/) (2026-12-18): A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero installs, zero accounts, zero ads.
+- [OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?](https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/) (2026-12-17): Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick the right browser strategy game first.
+- [Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics](https://playchive.ir/blog/tailuge-billiards-physics-guide/) (2026-12-16): Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip spin, speed control, and position play.
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/) (2026-12-15): A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL into fast, sandboxed WebAssembly browser runtimes.

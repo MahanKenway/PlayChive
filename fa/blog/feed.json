@@ -1,0 +1,86 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "وبلاگ PLAYCHIVE",
+  "home_page_url": "https://playchive.ir/fa/blog/",
+  "feed_url": "https://playchive.ir/fa/blog/feed.json",
+  "language": "fa",
+  "items": [
+    {
+      "id": "https://playchive.ir/fa/blog/open-source-browser-games-no-download/",
+      "url": "https://playchive.ir/fa/blog/open-source-browser-games-no-download/",
+      "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+      "summary": "معرفی گلچینی از بهترین بازی‌های رایگان و متن‌باز که بدون نصب، بدون ثبت‌نام و بدون تبلیغ، مستقیم داخل مرورگر روی PLAYCHIVE اجرا می‌شوند.",
+      "date_published": "2026-12-18T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "ماهان توکلی"
+        }
+      ],
+      "tags": [
+        "متن‌باز",
+        "بازی تحت مرورگر",
+        "بدون دانلود",
+        "معرفی"
+      ]
+    },
+    {
+      "id": "https://playchive.ir/fa/blog/openttd-vs-freerct-vs-micropolisjs/",
+      "url": "https://playchive.ir/fa/blog/openttd-vs-freerct-vs-micropolisjs/",
+      "title": "مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟",
+      "summary": "مقایسهٔ واقعی و خلاصهٔ سه بازی استراتژی و ساخت‌وساز متن‌باز روی PLAYCHIVE از نظر ریتم، پیچیدگی، سرعت اجرا و حال‌وهوا.",
+      "date_published": "2026-12-17T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "ماهان توکلی"
+        }
+      ],
+      "tags": [
+        "استراتژی",
+        "شهرسازی",
+        "openttd",
+        "freerct",
+        "micropolis"
+      ]
+    },
+    {
+      "id": "https://playchive.ir/fa/blog/tailuge-billiards-physics-guide/",
+      "url": "https://playchive.ir/fa/blog/tailuge-billiards-physics-guide/",
+      "title": "راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند",
+      "summary": "نکات کاربردی برای بازی کردن ایت‌بال، ناین‌بال، اسنوکر و کاروم سه‌باند در Tailuge Billiards با تمرکز بر کنترل سرعت، چرخش توپ و جای‌گیری برای ضربهٔ بعدی.",
+      "date_published": "2026-12-16T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "ماهان توکلی"
+        }
+      ],
+      "tags": [
+        "ورزشی",
+        "بیلیارد",
+        "فیزیک",
+        "آموزش"
+      ]
+    },
+    {
+      "id": "https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/",
+      "url": "https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/",
+      "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+      "summary": "نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر.",
+      "date_published": "2026-12-15T09:00:00Z",
+      "date_modified": "2026-12-18T09:00:00Z",
+      "authors": [
+        {
+          "name": "ماهان توکلی"
+        }
+      ],
+      "tags": [
+        "webassembly",
+        "emscripten",
+        "موتور بازی",
+        "آرشیو"
+      ]
+    }
+  ]
+}

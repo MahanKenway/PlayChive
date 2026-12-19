@@ -1,12 +1,12 @@
 # Play Starter Kit Racing Online Free in Your Browser | PLAYCHIVE
 
-> A complete existing Three.js driving game from mrdoob’s Starter Kit Racing. Free to play in your browser, no install or account.
+> Floor a chunky rally truck around timber bends, dirt jumps and pine forests in mrdoob’s snappy Three.js. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/starter-kit-racing.html
 
 ## About Starter Kit Racing
 
-A complete existing Three.js driving game from mrdoob’s Starter Kit Racing. Accelerate a physical truck around a fully local track with real glTF road, forest, tent and vehicle meshes, lighting, smoke trails and lap timing—fully local with keyboard, PSP touch controls, gamepad support and fullscreen, without an account, upload, server or remote playable content.
+Floor a chunky rally truck around timber bends, dirt jumps and pine forests in mrdoob’s snappy Three.js time-trial playground.
 
 - **Genre:** 3D Racing
 - **Developer:** mrdoob / Kenney
@@ -36,9 +36,9 @@ Starter Kit Racing is developed by mrdoob / Kenney. License and attribution: MIT
 ### More playable games on PLAYCHIVE
 
 - [Astray](https://playchive.ir/astray.html) (Physics Maze)
-- [Neon Rift](https://playchive.ir/neon-rift.html) (Racing)
-- [Obsidian Relay](https://playchive.ir/shadow-station.html) (Survival)
 - [HexGL](https://playchive.ir/hexgl.html) (Racing)
-- [Hextris](https://playchive.ir/hextris.html) (Arcade Puzzle)
+- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
+- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

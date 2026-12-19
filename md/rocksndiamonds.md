@@ -1,12 +1,12 @@
 # Play Rocks'n'Diamonds Online Free in Your Browser | PLAYCHIVE
 
-> A complete rock-and-gem action puzzle compiled from the official Rocks’n’Diamonds source. Free to play in your browser, no install or account.
+> Tunnel through soft dirt, scoop up sparkling gems and dodge tumbling boulders in the beloved arcade puzzle. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/rocksndiamonds.html
 
 ## About Rocks'n'Diamonds
 
-A complete rock-and-gem action puzzle compiled from the official Rocks’n’Diamonds source. Dig, collect gems and evade hazards through the bundled classic level sets from first load with keyboard, gamepad or PSP-style touch controls — no upload, original game data or network service required.
+Tunnel through soft dirt, scoop up sparkling gems and dodge tumbling boulders in the beloved arcade puzzle classic.
 
 - **Genre:** Rock & Gem Action Puzzle
 - **Developer:** Artsoft Entertainment / Holger Schemel

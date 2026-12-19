@@ -61,6 +61,24 @@ jobs:
         done
         test -s dist/assets/licenses/HACX-README.txt || { echo "FATAL: Hacx README missing"; exit 1; }
 
+    - name: Download checksum-verified idgames megawads (Dwasm)
+      run: |
+        mkdir -p dist/assets/wads/ancient-aliens dist/assets/wads/eviternity dist/assets/wads/btsx-e1
+        curl -fsSL --retry 2 "https://youfailit.net/pub/idgames/levels/doom2/Ports/megawads/aaliens.zip" -o aaliens.zip
+        printf '%s  %s\n' '1c9d1e256a44bab531c8017e5a590cdcc51ac4411f154446c694589054ec2884' aaliens.zip | sha256sum -c -
+        unzip -o -j aaliens.zip aaliens_v1_2.wad -d dist/assets/wads/ancient-aliens/
+        curl -fsSL --retry 2 "https://youfailit.net/pub/idgames/levels/doom2/Ports/megawads/eviternity.zip" -o eviternity.zip
+        printf '%s  %s\n' 'ad2f8b73108df7e4d3843d46a9e903238ac7e321ae9281f8c61f67fb92983656' eviternity.zip | sha256sum -c -
+        unzip -o -j eviternity.zip Eviternity.wad -d dist/assets/wads/eviternity/
+        curl -fsSL --retry 2 "https://youfailit.net/pub/idgames/levels/doom2/megawads/btsx_e1.zip" -o btsx_e1.zip
+        printf '%s  %s\n' '9f6d2fba63e20e2fddd5a1012813da1087b751f9311d3d8bf4757f69373c2c9a' btsx_e1.zip | sha256sum -c -
+        unzip -o -j btsx_e1.zip btsx_e1a.wad btsx_e1b.wad btsx_e1.deh -d dist/assets/wads/btsx-e1/
+        rm -f aaliens.zip eviternity.zip btsx_e1.zip
+        test -s dist/assets/wads/ancient-aliens/aaliens_v1_2.wad
+        test -s dist/assets/wads/eviternity/Eviternity.wad
+        test -s dist/assets/wads/btsx-e1/btsx_e1a.wad
+        test -s dist/assets/wads/btsx-e1/btsx_e1b.wad
+
     - name: Patch source files
       working-directory: linuxdoom-1.10
       run: python3 patch_web.py
@@ -106,25 +124,6 @@ jobs:
         test -f dist/openresident/openresident-probe.wasm || { echo "FATAL: OpenResident probe WASM not produced"; exit 1; }
         ls -lh dist/openresident/openresident-probe.*
 
-    - name: Compile Obsidian Relay original survival runtime
-      run: |
-        mkdir -p dist/shadow-station
-        em++ third_party/openresident-web/obsidian_relay.cpp third_party/openresident-web/render_web.cpp \
-          -Ithird_party/openresident-web/include \
-          -O2 -DNDEBUG -D__EMSCRIPTEN__=1 \
-          -s WASM=1 \
-          -s MODULARIZE=1 \
-          -s EXPORT_ES6=1 \
-          -s EXPORT_NAME=ObsidianRelay \
-          -s MIN_WEBGL_VERSION=2 \
-          -s MAX_WEBGL_VERSION=2 \
-          -s FULL_ES3=1 \
-          -s EXPORTED_FUNCTIONS='["_obsidian_relay_init","_obsidian_relay_resize","_obsidian_relay_set_action","_obsidian_relay_interact","_obsidian_relay_restart","_obsidian_relay_tick","_obsidian_relay_health","_obsidian_relay_cells","_obsidian_relay_phase","_obsidian_relay_prompt","_obsidian_relay_shutdown"]' \
-          -s EXPORTED_RUNTIME_METHODS='["cwrap"]' \
-          -o dist/shadow-station/obsidian-relay.js
-        test -f dist/shadow-station/obsidian-relay.wasm || { echo "FATAL: Obsidian Relay WASM not produced"; exit 1; }
-        ls -lh dist/shadow-station/obsidian-relay.*
-
     - name: Compile C-Dogs SDL independent runtime
       run: ./scripts/build-cdogs-web.sh
 
@@ -165,9 +164,6 @@ jobs:
 
     - name: Package HexGL fully bundled 3D racing runtime
       run: ./scripts/build-hexgl-web.sh
-
-    - name: Package Hextris fully bundled arcade-puzzle runtime
-      run: ./scripts/build-hextris-web.sh
 
     - name: Compile Rocks'n'Diamonds fully bundled rock-and-gem runtime
       run: ./scripts/build-rocksndiamonds-web.sh
@@ -211,8 +207,9 @@ jobs:
 
     - name: Copy frontend files
       run: |
-        cp index.html pacman.html neon-rift.html shadow-station.html tuxracer.html armawebtron.html astray.html starter-kit-racing.html cdogs.html freedink.html opentyrian.html librequake.html openttd.html freerct.html neverball.html blasphemer.html hexgl.html hextris.html saltline.html graveyard-shift.html emberhold.html undertow.html misremember.html rocksndiamonds.html beats-into-shapes.html 2048.html javascript-tetris.html adarkroom.html digger.html ecwolf.html openresident.html coi-serviceworker.js offline-worker.js manifest.json robots.txt sitemap.xml llms.txt agent-manifest.json google*.html verify-platform.txt llms-full.txt openapi.json auth.md 130c06551e96f52003eb8c0a4570ee51.txt dist/ 2>/dev/null || true
-        cp -r styles src data agent agent-skills fa saltline misremember undertow emberhold graveyard-shift neon-rift shadow-station tuxracer armawebtron starter-kit-racing runtimes privacy about md dist/ 2>/dev/null || true
+        cp index.html pacman.html micropolis.html heroine-dusk.html space-huggers.html billiards.html radius-raid.html tuxracer.html armawebtron.html astray.html starter-kit-racing.html cdogs.html freedink.html opentyrian.html librequake.html openttd.html freerct.html neverball.html blasphemer.html hexgl.html saltline.html graveyard-shift.html emberhold.html undertow.html misremember.html rocksndiamonds.html beats-into-shapes.html 2048.html javascript-tetris.html adarkroom.html digger.html ancient-aliens.html eviternity.html btsx-e1.html ecwolf.html openresident.html coi-serviceworker.js offline-worker.js manifest.json robots.txt sitemap.xml sitemap-blog.xml llms.txt llms-blog.txt agent-manifest.json google*.html verify-platform.txt llms-full.txt openapi.json auth.md 130c06551e96f52003eb8c0a4570ee51.txt dist/ 2>/dev/null || true
+        cp -r styles src data agent agent-skills fa blog dwasm saltline misremember undertow emberhold graveyard-shift micropolis heroine-dusk space-huggers billiards radius-raid tuxracer armawebtron starter-kit-racing runtimes privacy about md dist/ 2>/dev/null || true
+        mkdir -p dist/ecwolf && cp -r ecwolf/shareware dist/ecwolf/ 2>/dev/null || true
         mkdir -p dist/assets
         # Copy nested catalog artwork as well as existing icons. The WADs are
         # downloaded above into dist/assets and remain untouched because the
@@ -311,12 +308,23 @@ jobs:
         for f in changed:
             if f == "index.html":
                 urls.add(f"https://{HOST}/")
+            elif f == "blog/index.html":
+                urls.add(f"https://{HOST}/blog/")
+            elif f == "fa/blog/index.html":
+                urls.add(f"https://{HOST}/fa/blog/")
+            elif f.startswith("blog/") and f.endswith("/index.html") and f.count("/") == 2:
+                urls.add(f"https://{HOST}/{f[:-10]}")
+            elif f.startswith("fa/blog/") and f.endswith("/index.html") and f.count("/") == 3:
+                urls.add(f"https://{HOST}/{f[:-10]}")
             elif f.endswith("/index.html") and f.count("/") == 1:
                 urls.add(f"https://{HOST}/{f[:-10]}")
             elif f.endswith(".html") and "/" not in f and not f.startswith("google"):
                 urls.add(f"https://{HOST}/{f}")
         if "sitemap.xml" in changed or "llms.txt" in changed:
             urls.add(f"https://{HOST}/sitemap.xml")
+        if "sitemap-blog.xml" in changed or "llms-blog.txt" in changed:
+            urls.add(f"https://{HOST}/sitemap-blog.xml")
+            urls.add(f"https://{HOST}/llms-blog.txt")
         urls = sorted(urls)
         print("changed URLs:", urls)
         if not urls:

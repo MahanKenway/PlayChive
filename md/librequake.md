@@ -1,12 +1,12 @@
 # Play LibreQuake Online Free in Your Browser | PLAYCHIVE
 
-> A first-person action campaign using the classic Quake engine in its own Qwasm WebAssembly module. Free to play in your browser, no install or account.
+> Leap through brutalist Gothic vaults and slipgates in a fast 3D shooter built from scratch for classic. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/librequake.html
 
 ## About LibreQuake
 
-A first-person action campaign using the classic Quake engine in its own Qwasm WebAssembly module. It bundles independent LibreQuake Lite data, keeps saves in the browser and has PSP-style touch controls without using original Quake assets or sharing Doom’s WAD loader and game loop.
+Leap through brutalist Gothic vaults and slipgates in a fast 3D shooter built from scratch for classic Quake-engine physics.
 
 - **Genre:** Action
 - **Developer:** LibreQuake project / Qwasm
@@ -37,8 +37,8 @@ LibreQuake is developed by LibreQuake project / Qwasm. License and attribution: 
 
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
+- [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
-- [ECWolf](https://playchive.ir/ecwolf.html) (Action)
-- [OpenTTD](https://playchive.ir/openttd.html) (Strategy)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

@@ -1,0 +1,592 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-18",
+  "posts": {
+    "en": [
+      {
+        "slug": "open-source-browser-games-no-download",
+        "lang": "en",
+        "title": "Best Free Open-Source Browser Games With No Download",
+        "description": "A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero installs, zero accounts, zero ads.",
+        "excerpt": "From sprawling rail networks in OpenTTD to destructible roguelike action in Space Huggers, here are the standout open-source worlds that launch straight inside a browser tab.",
+        "date": "2026-12-18",
+        "updated": "2026-12-18",
+        "category": "Guides",
+        "tags": [
+          "open-source",
+          "browser-games",
+          "no-download",
+          "curated"
+        ],
+        "games": [
+          "openttd",
+          "librequake",
+          "micropolisjs",
+          "space-huggers",
+          "tailuge-billiards",
+          "heroine-dusk",
+          "hexgl"
+        ],
+        "wordCount": 450,
+        "readMinutes": 3,
+        "url": "https://playchive.ir/blog/open-source-browser-games-no-download/"
+      },
+      {
+        "slug": "openttd-vs-freerct-vs-micropolisjs",
+        "lang": "en",
+        "title": "OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?",
+        "description": "Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick the right browser strategy game first.",
+        "excerpt": "All three build living worlds right in your browser, yet each rewards a completely different mindset. Here is how they compare before you lay your first track, coaster, or zone.",
+        "date": "2026-12-17",
+        "updated": "2026-12-18",
+        "category": "Comparisons",
+        "tags": [
+          "strategy",
+          "city-builder",
+          "openttd",
+          "freerct",
+          "micropolis"
+        ],
+        "games": [
+          "openttd",
+          "freerct",
+          "micropolisjs"
+        ],
+        "wordCount": 371,
+        "readMinutes": 2,
+        "url": "https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/"
+      },
+      {
+        "slug": "tailuge-billiards-physics-guide",
+        "lang": "en",
+        "title": "Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics",
+        "description": "Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip spin, speed control, and position play.",
+        "excerpt": "Good cue play has less to do with hitting hard and more to do with knowing where the cue ball ends up after contact. Here is how to build control in Tailuge Billiards.",
+        "date": "2026-12-16",
+        "updated": "2026-12-18",
+        "category": "Guides",
+        "tags": [
+          "sports",
+          "billiards",
+          "physics",
+          "guide"
+        ],
+        "games": [
+          "tailuge-billiards"
+        ],
+        "wordCount": 327,
+        "readMinutes": 2,
+        "url": "https://playchive.ir/blog/tailuge-billiards-physics-guide/"
+      },
+      {
+        "slug": "how-webassembly-runs-classic-engines",
+        "lang": "en",
+        "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+        "description": "A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL into fast, sandboxed WebAssembly browser runtimes.",
+        "excerpt": "No plugins, no installers, and no remote cloud-streaming servers—here is how 1990s C and C++ game engines execute natively right on your device inside a browser tab.",
+        "date": "2026-12-15",
+        "updated": "2026-12-18",
+        "category": "Architecture",
+        "tags": [
+          "webassembly",
+          "emscripten",
+          "retro-engines",
+          "preservation"
+        ],
+        "games": [
+          "blasphemer",
+          "cdogs-sdl",
+          "gnu-freedink",
+          "openttd",
+          "librequake",
+          "ecwolf"
+        ],
+        "wordCount": 330,
+        "readMinutes": 2,
+        "url": "https://playchive.ir/blog/how-webassembly-runs-classic-engines/"
+      }
+    ],
+    "fa": [
+      {
+        "slug": "open-source-browser-games-no-download",
+        "lang": "fa",
+        "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+        "description": "معرفی گلچینی از بهترین بازی‌های رایگان و متن‌باز که بدون نصب، بدون ثبت‌نام و بدون تبلیغ، مستقیم داخل مرورگر روی PLAYCHIVE اجرا می‌شوند.",
+        "excerpt": "از شبکه‌های پیچیدهٔ راه‌آهن در OpenTTD تا اکشن تخریب‌پذیر Space Huggers؛ فهرستی واقعی از جهان‌های متن‌باز که همین الان توی یک تب مرورگر باز می‌شوند.",
+        "date": "2026-12-18",
+        "updated": "2026-12-18",
+        "category": "راهنماها",
+        "tags": [
+          "متن‌باز",
+          "بازی تحت مرورگر",
+          "بدون دانلود",
+          "معرفی"
+        ],
+        "games": [
+          "openttd",
+          "librequake",
+          "micropolisjs",
+          "space-huggers",
+          "tailuge-billiards",
+          "heroine-dusk",
+          "hexgl"
+        ],
+        "wordCount": 477,
+        "readMinutes": 3,
+        "url": "https://playchive.ir/fa/blog/open-source-browser-games-no-download/"
+      },
+      {
+        "slug": "openttd-vs-freerct-vs-micropolisjs",
+        "lang": "fa",
+        "title": "مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟",
+        "description": "مقایسهٔ واقعی و خلاصهٔ سه بازی استراتژی و ساخت‌وساز متن‌باز روی PLAYCHIVE از نظر ریتم، پیچیدگی، سرعت اجرا و حال‌وهوا.",
+        "excerpt": "هر سه بازی روی مرورگر یک دنیای زنده می‌سازند، ولی هر کدام ذهنیت متفاوتی می‌طلبند. قبل از کشیدن اولین ریل یا ترن هوایی، ببین کدام بیشتر به سلیقهٔ تو می‌خورد.",
+        "date": "2026-12-17",
+        "updated": "2026-12-18",
+        "category": "مقایسه‌ها",
+        "tags": [
+          "استراتژی",
+          "شهرسازی",
+          "openttd",
+          "freerct",
+          "micropolis"
+        ],
+        "games": [
+          "openttd",
+          "freerct",
+          "micropolisjs"
+        ],
+        "wordCount": 297,
+        "readMinutes": 2,
+        "url": "https://playchive.ir/fa/blog/openttd-vs-freerct-vs-micropolisjs/"
+      },
+      {
+        "slug": "tailuge-billiards-physics-guide",
+        "lang": "fa",
+        "title": "راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند",
+        "description": "نکات کاربردی برای بازی کردن ایت‌بال، ناین‌بال، اسنوکر و کاروم سه‌باند در Tailuge Billiards با تمرکز بر کنترل سرعت، چرخش توپ و جای‌گیری برای ضربهٔ بعدی.",
+        "excerpt": "در بیلیارد واقعی ضربهٔ محکم برنده نمی‌شود؛ کنترل سرعت و شناخت دقیق مسیر برگشت توپ سفید مهم‌تر است. این راهنما کمک می‌کند توی Tailuge Billiards دقیق‌تر بازی کنی.",
+        "date": "2026-12-16",
+        "updated": "2026-12-18",
+        "category": "راهنماها",
+        "tags": [
+          "ورزشی",
+          "بیلیارد",
+          "فیزیک",
+          "آموزش"
+        ],
+        "games": [
+          "tailuge-billiards"
+        ],
+        "wordCount": 305,
+        "readMinutes": 2,
+        "url": "https://playchive.ir/fa/blog/tailuge-billiards-physics-guide/"
+      },
+      {
+        "slug": "how-webassembly-runs-classic-engines",
+        "lang": "fa",
+        "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+        "description": "نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر.",
+        "excerpt": "بدون پلاگین، بدون نصب و بدون سرور استریم ویدیو؛ ببین کدهای C و C++ دههٔ ۹۰ چطور مستقیم روی پردازندهٔ دستگاه خودت و داخل یک تب مرورگر اجرا می‌شوند.",
+        "date": "2026-12-15",
+        "updated": "2026-12-18",
+        "category": "معماری و فناوری",
+        "tags": [
+          "webassembly",
+          "emscripten",
+          "موتور بازی",
+          "آرشیو"
+        ],
+        "games": [
+          "blasphemer",
+          "cdogs-sdl",
+          "gnu-freedink",
+          "openttd",
+          "librequake",
+          "ecwolf"
+        ],
+        "wordCount": 309,
+        "readMinutes": 2,
+        "url": "https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/"
+      }
+    ]
+  },
+  "backlinks": {
+    "openttd": {
+      "en": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "Best Free Open-Source Browser Games With No Download",
+          "url": "blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "openttd-vs-freerct-vs-micropolisjs",
+          "title": "OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?",
+          "url": "blog/openttd-vs-freerct-vs-micropolisjs/"
+        },
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+          "url": "blog/how-webassembly-runs-classic-engines/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+          "url": "fa/blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "openttd-vs-freerct-vs-micropolisjs",
+          "title": "مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟",
+          "url": "fa/blog/openttd-vs-freerct-vs-micropolisjs/"
+        },
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+          "url": "fa/blog/how-webassembly-runs-classic-engines/"
+        }
+      ]
+    },
+    "librequake": {
+      "en": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "Best Free Open-Source Browser Games With No Download",
+          "url": "blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+          "url": "blog/how-webassembly-runs-classic-engines/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+          "url": "fa/blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+          "url": "fa/blog/how-webassembly-runs-classic-engines/"
+        }
+      ]
+    },
+    "micropolisjs": {
+      "en": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "Best Free Open-Source Browser Games With No Download",
+          "url": "blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "openttd-vs-freerct-vs-micropolisjs",
+          "title": "OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?",
+          "url": "blog/openttd-vs-freerct-vs-micropolisjs/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+          "url": "fa/blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "openttd-vs-freerct-vs-micropolisjs",
+          "title": "مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟",
+          "url": "fa/blog/openttd-vs-freerct-vs-micropolisjs/"
+        }
+      ]
+    },
+    "space-huggers": {
+      "en": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "Best Free Open-Source Browser Games With No Download",
+          "url": "blog/open-source-browser-games-no-download/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+          "url": "fa/blog/open-source-browser-games-no-download/"
+        }
+      ]
+    },
+    "tailuge-billiards": {
+      "en": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "Best Free Open-Source Browser Games With No Download",
+          "url": "blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "tailuge-billiards-physics-guide",
+          "title": "Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics",
+          "url": "blog/tailuge-billiards-physics-guide/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+          "url": "fa/blog/open-source-browser-games-no-download/"
+        },
+        {
+          "slug": "tailuge-billiards-physics-guide",
+          "title": "راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند",
+          "url": "fa/blog/tailuge-billiards-physics-guide/"
+        }
+      ]
+    },
+    "heroine-dusk": {
+      "en": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "Best Free Open-Source Browser Games With No Download",
+          "url": "blog/open-source-browser-games-no-download/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+          "url": "fa/blog/open-source-browser-games-no-download/"
+        }
+      ]
+    },
+    "hexgl": {
+      "en": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "Best Free Open-Source Browser Games With No Download",
+          "url": "blog/open-source-browser-games-no-download/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "open-source-browser-games-no-download",
+          "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
+          "url": "fa/blog/open-source-browser-games-no-download/"
+        }
+      ]
+    },
+    "freerct": {
+      "en": [
+        {
+          "slug": "openttd-vs-freerct-vs-micropolisjs",
+          "title": "OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?",
+          "url": "blog/openttd-vs-freerct-vs-micropolisjs/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "openttd-vs-freerct-vs-micropolisjs",
+          "title": "مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟",
+          "url": "fa/blog/openttd-vs-freerct-vs-micropolisjs/"
+        }
+      ]
+    },
+    "blasphemer": {
+      "en": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+          "url": "blog/how-webassembly-runs-classic-engines/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+          "url": "fa/blog/how-webassembly-runs-classic-engines/"
+        }
+      ]
+    },
+    "cdogs-sdl": {
+      "en": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+          "url": "blog/how-webassembly-runs-classic-engines/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+          "url": "fa/blog/how-webassembly-runs-classic-engines/"
+        }
+      ]
+    },
+    "gnu-freedink": {
+      "en": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+          "url": "blog/how-webassembly-runs-classic-engines/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+          "url": "fa/blog/how-webassembly-runs-classic-engines/"
+        }
+      ]
+    },
+    "ecwolf": {
+      "en": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "How WebAssembly Runs Classic C and C++ Games Inside Your Browser",
+          "url": "blog/how-webassembly-runs-classic-engines/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "how-webassembly-runs-classic-engines",
+          "title": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+          "url": "fa/blog/how-webassembly-runs-classic-engines/"
+        }
+      ]
+    }
+  },
+  "topicGaps": [
+    {
+      "id": "opentyrian2000",
+      "name": "OpenTyrian2000",
+      "genre": "Action",
+      "playUrl": "opentyrian.html"
+    },
+    {
+      "id": "neverball",
+      "name": "Neverball",
+      "genre": "Experimental",
+      "playUrl": "neverball.html"
+    },
+    {
+      "id": "armawebtron",
+      "name": "Armawebtron",
+      "genre": "Arcade",
+      "playUrl": "armawebtron.html"
+    },
+    {
+      "id": "tuxracer-js",
+      "name": "TuxRacer.js",
+      "genre": "Racing",
+      "playUrl": "tuxracer.html"
+    },
+    {
+      "id": "starter-kit-racing",
+      "name": "Starter Kit Racing",
+      "genre": "3D Racing",
+      "playUrl": "starter-kit-racing.html"
+    },
+    {
+      "id": "astray",
+      "name": "Astray",
+      "genre": "Physics Maze",
+      "playUrl": "astray.html"
+    },
+    {
+      "id": "radius-raid",
+      "name": "Radius Raid",
+      "genre": "Action",
+      "playUrl": "radius-raid.html"
+    },
+    {
+      "id": "saltline",
+      "name": "Saltline",
+      "genre": "First-Person Shooter",
+      "playUrl": "saltline.html"
+    },
+    {
+      "id": "graveyard-shift",
+      "name": "Graveyard Shift",
+      "genre": "Zombie Survival",
+      "playUrl": "graveyard-shift.html"
+    },
+    {
+      "id": "emberhold",
+      "name": "Emberhold",
+      "genre": "Dark Fantasy Action",
+      "playUrl": "emberhold.html"
+    },
+    {
+      "id": "undertow",
+      "name": "Undertow",
+      "genre": "Harbour Action",
+      "playUrl": "undertow.html"
+    },
+    {
+      "id": "misremember",
+      "name": "Misremember",
+      "genre": "Narrative Exploration",
+      "playUrl": "misremember.html"
+    },
+    {
+      "id": "rocksndiamonds",
+      "name": "Rocks'n'Diamonds",
+      "genre": "Rock & Gem Action Puzzle",
+      "playUrl": "rocksndiamonds.html"
+    },
+    {
+      "id": "beats-into-shapes",
+      "name": "Beats into Shapes",
+      "genre": "Rhythm",
+      "playUrl": "beats-into-shapes.html"
+    },
+    {
+      "id": "2048",
+      "name": "2048",
+      "genre": "Arcade Puzzle",
+      "playUrl": "2048.html"
+    },
+    {
+      "id": "javascript-tetris",
+      "name": "JavaScript Tetris",
+      "genre": "Arcade Puzzle",
+      "playUrl": "javascript-tetris.html"
+    },
+    {
+      "id": "adarkroom",
+      "name": "A Dark Room",
+      "genre": "Exploration",
+      "playUrl": "adarkroom.html"
+    },
+    {
+      "id": "digger-remastered",
+      "name": "Digger Remastered",
+      "genre": "Action",
+      "playUrl": "digger.html"
+    },
+    {
+      "id": "ancient-aliens",
+      "name": "Ancient Aliens",
+      "genre": "Action",
+      "playUrl": "ancient-aliens.html"
+    },
+    {
+      "id": "eviternity",
+      "name": "Eviternity",
+      "genre": "Exploration",
+      "playUrl": "eviternity.html"
+    },
+    {
+      "id": "back-to-saturn-x-e1",
+      "name": "Back to Saturn X: E1",
+      "genre": "Exploration",
+      "playUrl": "btsx-e1.html"
+    },
+    {
+      "id": "pacman-mit",
+      "name": "Pacman",
+      "genre": "Arcade",
+      "playUrl": "https://github.com/mumuy/pacman"
+    }
+  ]
+}

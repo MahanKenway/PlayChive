@@ -1,12 +1,12 @@
 # Play Beats into Shapes Online Free in Your Browser | PLAYCHIVE
 
-> A full rhythm-forge game running from the official Godot Web release in its own local WebGL 2 runtime. Free to play in your browser, no install or account.
+> Hammer left, center and right lanes on the beat to forge glowing geometry across four original electronic. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/beats-into-shapes.html
 
 ## About Beats into Shapes
 
-A full rhythm-forge game running from the official Godot Web release in its own local WebGL 2 runtime. Hit left, centre and right lanes to forge shapes in time with four bundled original tracks; browser-local progress, fullscreen, gamepad and PSP-style touch controls are ready without an upload, account or remote playable data.
+Hammer left, center and right lanes on the beat to forge glowing geometry across four original electronic tracks.
 
 - **Genre:** Rhythm
 - **Developer:** CoCoSol & Edmond · Youth Hacking 4 Freedom 2024
@@ -39,6 +39,6 @@ Beats into Shapes is developed by CoCoSol & Edmond · Youth Hacking 4 Freedom 20
 - [JavaScript Tetris](https://playchive.ir/javascript-tetris.html) (Arcade Puzzle)
 - [A Dark Room](https://playchive.ir/adarkroom.html) (Exploration)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
-- [ECWolf](https://playchive.ir/ecwolf.html) (Action)
+- [Ancient Aliens](https://playchive.ir/ancient-aliens.html) (Action)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

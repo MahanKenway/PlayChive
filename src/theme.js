@@ -69,11 +69,9 @@ export function initTheme() {
   });
 
   const stopMagnet = initMagnet();
-  const stopStatusRotation = initStatusRotation();
 
   return () => {
     stopMagnet?.();
-    stopStatusRotation?.();
   };
 }
 

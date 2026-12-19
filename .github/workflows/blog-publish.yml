@@ -1,0 +1,122 @@
+name: Validate & Publish PLAYCHIVE Journal
+
+on:
+  pull_request:
+    paths:
+      - "content/blog/**"
+      - "scripts/build-blog.py"
+      - "scripts/validate-blog-pr.py"
+      - "styles/blog.css"
+      - "src/blog.js"
+  push:
+    branches: [ main, master ]
+    paths:
+      - "content/blog/**"
+      - "scripts/build-blog.py"
+      - "scripts/validate-blog-pr.py"
+      - "styles/blog.css"
+      - "src/blog.js"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [ cue-blog ]
+
+concurrency:
+  group: blog-ci
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  blog-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow for OG card fallback (optional)
+        continue-on-error: true
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+
+      - name: Build static bilingual blog
+        run: python3 scripts/build-blog.py
+
+      - name: Run Cue / PR blog quality gate
+        run: python3 scripts/validate-blog-pr.py
+
+      - name: Check SEO and GEO invariants
+        run: python3 scripts/check-seo.py
+
+      - name: Check JS syntax
+        run: node --check src/blog.js src/blog-links.js src/catalog.js
+
+      - name: Upload built blog artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: playchive-blog-static
+          path: |
+            blog/
+            fa/blog/
+            md/blog/
+            md/fa/blog/
+            assets/blog/
+            data/blog-index.json
+            data/blog-search-en.json
+            data/blog-search-fa.json
+            src/blog-links.js
+            sitemap-blog.xml
+            llms-blog.txt
+          retention-days: 7
+
+      - name: Notify IndexNow about changed blog URLs
+        if: github.event_name == 'push' || github.event_name == 'repository_dispatch'
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, urllib.request
+          KEY = "130c06551e96f52003eb8c0a4570ee51"
+          HOST = "playchive.ir"
+          changed = subprocess.run(
+              ["git", "diff", "--name-only", "HEAD^", "HEAD"],
+              capture_output=True, text=True
+          ).stdout.split()
+          urls = set()
+          for f in changed:
+              if f.startswith("content/blog/en/") and f.endswith(".md"):
+                  slug = f.rsplit("/", 1)[-1][:-3]
+                  urls.add(f"https://{HOST}/blog/{slug}/")
+              elif f.startswith("content/blog/fa/") and f.endswith(".md"):
+                  slug = f.rsplit("/", 1)[-1][:-3]
+                  urls.add(f"https://{HOST}/fa/blog/{slug}/")
+          if urls:
+              urls.update({
+                  f"https://{HOST}/blog/",
+                  f"https://{HOST}/fa/blog/",
+                  f"https://{HOST}/sitemap-blog.xml",
+                  f"https://{HOST}/llms-blog.txt",
+              })
+          urls = sorted(urls)
+          print("IndexNow blog URLs:", urls)
+          if not urls:
+              raise SystemExit(0)
+          body = json.dumps({
+              "host": HOST,
+              "key": KEY,
+              "keyLocation": f"https://{HOST}/{KEY}.txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=body,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+          )
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print("IndexNow status:", r.status)
+          PY

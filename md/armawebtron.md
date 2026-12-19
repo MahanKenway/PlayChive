@@ -1,12 +1,12 @@
 # Play Armawebtron Online Free in Your Browser | PLAYCHIVE
 
-> A complete existing open-source 3D lightcycle arena game, bundled from the GPL Armawebtron browser project. Free to play in your browser, no install or account.
+> Carve glowing lightwalls at breakneck speed against three AI rivals across ten intense arena rounds—one. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/armawebtron.html
 
 ## About Armawebtron
 
-A complete existing open-source 3D lightcycle arena game, bundled from the GPL Armawebtron browser project. It launches immediately into the official Classic local preset with three AI rivals, ten rounds, neon trails, browser-local configuration, PSP touch controls, gamepad support and fullscreen—no account, upload or network server required.
+Carve glowing lightwalls at breakneck speed against three AI rivals across ten intense arena rounds—one wrong turn means derezzing.
 
 - **Genre:** Arcade
 - **Developer:** Glen Harpring / Armawebtron contributors
@@ -39,6 +39,6 @@ Armawebtron is developed by Glen Harpring / Armawebtron contributors. License an
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
 - [Starter Kit Racing](https://playchive.ir/starter-kit-racing.html) (3D Racing)
 - [Astray](https://playchive.ir/astray.html) (Physics Maze)
-- [Neon Rift](https://playchive.ir/neon-rift.html) (Racing)
+- [HexGL](https://playchive.ir/hexgl.html) (Racing)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

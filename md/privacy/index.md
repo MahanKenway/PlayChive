@@ -14,7 +14,7 @@ PLAYCHIVE / Trust & privacy
 
 PLAYCHIVE does not require an account, collect a name or email address, or operate a first-party advertising profile. Game preferences, theme, audio settings, library pins, and local save data are stored in your browser using local storage. They remain on your device until you clear them or the browser removes them.
 
-The site may request public game assets, open-source runtime files, fonts, and official project links from GitHub Pages, Google Fonts, or upstream hosts. Those hosts may receive ordinary technical request data such as an IP address, user agent, and timestamp under their own policies. PLAYCHIVE does not combine those requests into a personal profile.
+The site may request public game assets, open-source runtime files, fonts, and official project links from GitHub Pages or upstream hosts. Those hosts may receive ordinary technical request data such as an IP address, user agent, and timestamp under their own policies. PLAYCHIVE does not combine those requests into a personal profile.
 
 ## Uploaded files
 

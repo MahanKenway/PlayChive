@@ -1,138 +1,158 @@
 {
   "/": {
-    "hash": "67a125d74ced529f44fd620e6cf75e9d3d09e0ac69f43290bb9d0d33227769e1",
-    "lastmod": "2026-11-19"
+    "hash": "b8d2c4ef0c8b553337ddb2db1bec423cf698e798657c2d44c1fe8f9dbbc58b6f",
+    "lastmod": "2026-12-18"
   },
   "2048.html": {
-    "hash": "f190229d48c852aaef971ff78c0600a4fb535484efe042cbf10d2e600a19d65f",
-    "lastmod": "2026-11-09"
+    "hash": "ab52f2fb326a5221de6189a1a5362d5ecc54c62d5a0d51bd7b829c85dbaa73e0",
+    "lastmod": "2026-12-18"
   },
   "about/": {
-    "hash": "87bdbf9518dea72c997b91b40fab7f76a6ae1b7cc3a57ed2fe4f224d32754a46",
-    "lastmod": "2026-11-09"
+    "hash": "320fa1f9d6843a7f017469c8a2e4e7c6f2dc607f464ba52186f00b3f49597ed9",
+    "lastmod": "2026-12-18"
   },
   "adarkroom.html": {
-    "hash": "9dd5e2b7a1b473c33277b0cded250af9d5657605b888f881034ea7353991da2d",
-    "lastmod": "2026-11-09"
+    "hash": "c94c1bb1e99e242e6ba239280fb3ab2efc2fddead4d8fc2da8fca7ba8de7c9d0",
+    "lastmod": "2026-12-18"
   },
   "agent/": {
-    "hash": "e7fcc1097a6c5a05f548fd35e48cc91541a75a6fd5168a470462ac770883c29d",
-    "lastmod": "2026-11-19"
+    "hash": "a48d5d792b93ca900f093d1acb79da59df69bcee0a7e30028d58caa2c996d03c",
+    "lastmod": "2026-12-18"
+  },
+  "ancient-aliens.html": {
+    "hash": "616029efdb54cdd3cc0d661d77fc704bb2fa27bb41d9a4aae4f1330d51c16607",
+    "lastmod": "2026-12-18"
   },
   "armawebtron.html": {
-    "hash": "525aad5261b98b983c56f8760a8d69f952f2213f68b2edc1540d07b9b61ccd33",
-    "lastmod": "2026-11-09"
+    "hash": "99f2dc8170d2db16396b9e90894184bf3f6c817e287b45ee0882acca5cee5078",
+    "lastmod": "2026-12-18"
   },
   "astray.html": {
-    "hash": "080eeecfd7dd16f8d58cf8cf1d6fea656c5719b169c6d22cd9deb73b31ad2705",
-    "lastmod": "2026-11-16"
+    "hash": "c6c430bf0819d4f8709fa1f3d03e3a5652800c538c60fb30c5566176b5511fa7",
+    "lastmod": "2026-12-18"
   },
   "beats-into-shapes.html": {
-    "hash": "7142bae95d68700128bd7b6f91448046e7f03c1f3d4c2a67c05cc3914aa7d2b4",
-    "lastmod": "2026-11-09"
+    "hash": "79e5d27f7dfcfd72b483c9fafe6e25340a771f767ac4f4b35983ac62510fdeef",
+    "lastmod": "2026-12-18"
+  },
+  "billiards.html": {
+    "hash": "e5d07572330ae7a7f940bd8e588af4d15f3430148d21b28b19f5b4dafa7df474",
+    "lastmod": "2026-12-18"
   },
   "blasphemer.html": {
-    "hash": "580974349e553032d4e121f13c6505cd73d3cb7130cfe85970f353855eaece0a",
-    "lastmod": "2026-11-09"
+    "hash": "875e0d59b7d44c7543ea7e549c756cd07343fc6ac075c54b8633683d37c15ce0",
+    "lastmod": "2026-12-18"
+  },
+  "btsx-e1.html": {
+    "hash": "935b74a0364c8fb97a325e282c988df9c5c7c3686a8c8e6e33c3cc9aabeb7582",
+    "lastmod": "2026-12-18"
   },
   "cdogs.html": {
-    "hash": "3758812c849d445da91fffbf38402720f079efa5e8fccdf83d12eb3ce60458e4",
-    "lastmod": "2026-11-09"
+    "hash": "55d38720fa110411e2190d3f9452511d59eb9c75eddf5025ab873454c988ceb1",
+    "lastmod": "2026-12-18"
   },
   "digger.html": {
-    "hash": "9a9ec42ddb24b06604f5611b4cb9e216c3a54a024ac7b4e32b1c8c9d1dffb492",
-    "lastmod": "2026-11-09"
+    "hash": "5d92e32b866c00332445feb9b6f1fdfb9220923edf152605453d1dcfcda2ac33",
+    "lastmod": "2026-12-18"
   },
   "ecwolf.html": {
-    "hash": "2a783124d264e491dc9b6ae96a0368490db9b5d8ecac68d52235d7446b2ff855",
-    "lastmod": "2026-11-09"
+    "hash": "f6e166a9c41f241cdfe1e7d81f7e68eab428104c1be5df01da7a169a05ec59e3",
+    "lastmod": "2026-12-18"
   },
   "emberhold.html": {
-    "hash": "2df5073e8cb913ff62dd7f442e0a29ed7ada43188503d7a4e4c02631f4f6801b",
-    "lastmod": "2026-11-19"
+    "hash": "b91dfeb569c5c0798bc71cf164d09e32c7b58990009c621aedfe816b2a5e8a98",
+    "lastmod": "2026-12-18"
+  },
+  "eviternity.html": {
+    "hash": "5d2371b7e95205a52087c4e5c5d75fede5f0ff98d5fe806d3e3caa374c7a7a8e",
+    "lastmod": "2026-12-18"
   },
   "fa/": {
-    "hash": "1e2bf7a8e7b7b623a07bb4f2ed3629e47884316880800dd3a25f987785dde70b",
-    "lastmod": "2026-11-19"
+    "hash": "ffc66bdf4a1ea1ae9150a456385d8fd3cab3f04761f2892c86a7ba3ecb9f19c4",
+    "lastmod": "2026-12-18"
   },
   "freedink.html": {
-    "hash": "895e12fc328a0aaa2f8b0996c1e9b93e22d4d4dea148b4c66ab4421ba44040bb",
-    "lastmod": "2026-11-09"
+    "hash": "28f69735ff37cadec28d7ab494e9ef3900d1bf1173b61e7031b9af05887923c3",
+    "lastmod": "2026-12-18"
   },
   "freerct.html": {
-    "hash": "2cf02f83879e81237dffba9da0a04c188bba5cfcf8497799ef8cf2be2f282dbf",
-    "lastmod": "2026-11-09"
+    "hash": "43f79056f21e15923d596ec088c4dc497c8b0c4a2f925ce751728579d6901a33",
+    "lastmod": "2026-12-18"
   },
   "graveyard-shift.html": {
-    "hash": "ed88fbc9f8dddc8e6615120803d897c1cc0d95cc6dffbc8e9d6e004c40962904",
-    "lastmod": "2026-11-19"
+    "hash": "2b3c0c37d6d63ccd99fb1bb0436b179614428c8fdee871a774e9c870582e6f2d",
+    "lastmod": "2026-12-18"
+  },
+  "heroine-dusk.html": {
+    "hash": "73c79c120ec1a99db353e996d2fc041db8968c6cc1fb3c4e7235fce3f646bfea",
+    "lastmod": "2026-12-18"
   },
   "hexgl.html": {
-    "hash": "c78e4b167546834002f0d9f702d89c48df1d94fa8a4b0111fdc77501da768891",
-    "lastmod": "2026-11-19"
-  },
-  "hextris.html": {
-    "hash": "e88455cc966851bc6b3cef1d3cd1d9ce0e780aec8135bfc86d4094c14d273b02",
-    "lastmod": "2026-11-19"
+    "hash": "2afe1b5c1304048908342aa77e43e81a68ef825adaa56ae2e50da80a74e17c8d",
+    "lastmod": "2026-12-18"
   },
   "javascript-tetris.html": {
-    "hash": "50326d82bc73823862c69eabbb1a8f0f1d0437394e30290f7cbc349736a342c5",
-    "lastmod": "2026-11-09"
+    "hash": "c274695d82291fab53733ddb68843e0cb38face3c34af53f872c9ab5196476ab",
+    "lastmod": "2026-12-18"
   },
   "librequake.html": {
-    "hash": "3d8699712a9b80e2d35331fc5c44b7da1cc6c2419f8309c476f573765e853e6a",
-    "lastmod": "2026-11-09"
+    "hash": "307b50bb07b34f5fb7b7d0e9259c23cf0d9f62c573ddb6c7542491bbc2990464",
+    "lastmod": "2026-12-18"
+  },
+  "micropolis.html": {
+    "hash": "b107e94e082179c913646a41fd7d983e75fe654f9974540b859b53884b876f85",
+    "lastmod": "2026-12-18"
   },
   "misremember.html": {
-    "hash": "56daea69d224acb002fe02ed7e5df03c9a8158bdbbae6046756508ba7e4e28f3",
-    "lastmod": "2026-11-19"
-  },
-  "neon-rift.html": {
-    "hash": "a108e5a8cff552943a7a1f2b0744886f22417e6cdcb996f4a286ef76dbfd8fd8",
-    "lastmod": "2026-11-16"
+    "hash": "d7066f80f1e9d2f561027017cafb1f30985b0d956737988b20437b426feb1f38",
+    "lastmod": "2026-12-18"
   },
   "neverball.html": {
-    "hash": "0ca05ff5138e6ebb1fb219060341ccc5ef4f39e54fcdefedff47ffd27ff4f71e",
-    "lastmod": "2026-11-09"
+    "hash": "4220cdb5de91871225dbd1ab8411fada99b757999f31284a0d55edc7e1fdef07",
+    "lastmod": "2026-12-18"
   },
   "openttd.html": {
-    "hash": "164c3abf4e37719d7e9ab0d5bc50f4291d37a2e7bbd4cba8818d6bb2353da732",
-    "lastmod": "2026-11-09"
+    "hash": "a6f68001e4bc4e733d75f792bddc69bcb1e828941423268c1a562b13d2a05e24",
+    "lastmod": "2026-12-18"
   },
   "opentyrian.html": {
-    "hash": "fbca358a902616614a59a2c78c47c53c40dcc1db1b03b3e4fda144c41700ceba",
-    "lastmod": "2026-11-09"
+    "hash": "37302d3d1dde38f6be720edbbd34ad0c23fd37b1c02a32c57fda7f3d5c96de2d",
+    "lastmod": "2026-12-18"
   },
   "pacman.html": {
-    "hash": "bcf711aaca1896fcfed55cc98899bf7222f24e476feaa606d1f8a9e04447601f",
-    "lastmod": "2026-11-09"
+    "hash": "f1c05dedb48d7f98865f6fa33bcd1d6a4704a5d343ed30cbc2c5874b70d8fcdb",
+    "lastmod": "2026-12-18"
   },
   "privacy/": {
-    "hash": "4142a2a2346dd891ecfd423b8b2a91a6b073e0a9f53474b6dca498cb979b206f",
-    "lastmod": "2026-11-09"
+    "hash": "ad409ab9e45eba8c90ff1028616938a77bc2a773ff0976a30b01ac1a0f1841e4",
+    "lastmod": "2026-12-18"
+  },
+  "radius-raid.html": {
+    "hash": "be96c9ca71f188ef07c11dbbf4680a695d7e5b49b58d7bbbd06c588099c6d3d9",
+    "lastmod": "2026-12-18"
   },
   "rocksndiamonds.html": {
-    "hash": "71214a10112234c22acb218c584612be7ef179f82757f84c3394780f153eb753",
-    "lastmod": "2026-11-09"
+    "hash": "2365009cbecf62781882d1b3098fa5d2fb2d3ff56f2500b7290e705dbf7aa282",
+    "lastmod": "2026-12-18"
   },
   "saltline.html": {
-    "hash": "55125ac00930541f9999736cba60d72f2e2ec8c6a2b7f2970e63b597cd6d9faf",
-    "lastmod": "2026-11-19"
+    "hash": "0887f91055a7b5f5f228f2c8e2686609a79cfb2f82532415247c09c3e8322707",
+    "lastmod": "2026-12-18"
   },
-  "shadow-station.html": {
-    "hash": "e15e41f5055b1b1d18c81c7a4aa2a80c564315ce564889b2937ae77b33567d72",
-    "lastmod": "2026-11-19"
+  "space-huggers.html": {
+    "hash": "60c3ece7eca7b3e058bb69d168f0f1b78dd77708e79d86e5b85d28cff22bb1d9",
+    "lastmod": "2026-12-18"
   },
   "starter-kit-racing.html": {
-    "hash": "94dd7d94dc1b739bc320b6622f2ff69fd29e4c51e863361944f9dc603f54e92d",
-    "lastmod": "2026-11-09"
+    "hash": "041909bce2ae89516efe8f947d17a39188272a94fd7f1bfba09319c2a013b208",
+    "lastmod": "2026-12-18"
   },
   "tuxracer.html": {
-    "hash": "50129a74ff38c896860a3569a48bd75385ecf6ef455d72e45e05bec580b0ccd5",
-    "lastmod": "2026-11-09"
+    "hash": "b6ac0edf81854d183e1e58cf2c569e9aa4e97aa2b30c7b6e1c89398fb854fbc3",
+    "lastmod": "2026-12-18"
   },
   "undertow.html": {
-    "hash": "d44026cb3c50f47670a4b13ec3f9af95690b8ef130cd35bf13d2ac8568db79fd",
-    "lastmod": "2026-11-19"
+    "hash": "60326daf0a1c64ea9916c81e8835fa3e7038893e1bf8ce91969f786c99f27d6d",
+    "lastmod": "2026-12-18"
   }
 }

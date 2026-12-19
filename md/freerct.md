@@ -1,12 +1,12 @@
 # Play FreeRCT Online Free in Your Browser | PLAYCHIVE
 
-> A complete clean-room theme-park strategy game in its own FreeRCT WebAssembly runtime. Free to play in your browser, no install or account.
+> Sketch winding roller coasters, place food stalls and keep thrill-seekers smiling in a clean-room theme-park. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/freerct.html
 
 ## About FreeRCT
 
-A complete clean-room theme-park strategy game in its own FreeRCT WebAssembly runtime. It bundles its own libre graphics, rides, scenery and scenarios, keeps saves in the browser and offers PSP-style touch controls without asking players to upload RollerCoaster Tycoon or OpenRCT2 files.
+Sketch winding roller coasters, place food stalls and keep thrill-seekers smiling in a clean-room theme-park builder packed with original rides.
 
 - **Genre:** Strategy
 - **Developer:** FreeRCT project
@@ -36,9 +36,9 @@ FreeRCT is developed by FreeRCT project. License and attribution: GPL-2.0-only e
 ### More playable games on PLAYCHIVE
 
 - [OpenTTD](https://playchive.ir/openttd.html) (Strategy)
+- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
 - [Neverball](https://playchive.ir/neverball.html) (Experimental)
 - [Armawebtron](https://playchive.ir/armawebtron.html) (Arcade)
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
-- [Starter Kit Racing](https://playchive.ir/starter-kit-racing.html) (3D Racing)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

@@ -1,12 +1,12 @@
 # Play Neverball Online Free in Your Browser | PLAYCHIVE
 
-> A complete 3D physics-puzzle game in its own Neverball WebAssembly runtime. Free to play in your browser, no install or account.
+> Don’t steer the ball—tilt the entire 3D obstacle course beneath it to snag coins and beat the clock across. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/neverball.html
 
 ## About Neverball
 
-A complete 3D physics-puzzle game in its own Neverball WebAssembly runtime. It bundles the libre base game and Easy level set, keeps saves in the browser, includes PSP-style touch controls and never asks the player to upload data or download a campaign.
+Don’t steer the ball—tilt the entire 3D obstacle course beneath it to snag coins and beat the clock across floating sky tracks.
 
 - **Genre:** Experimental
 - **Developer:** Neverball project
@@ -39,6 +39,6 @@ Neverball is developed by Neverball project. License and attribution: GPLv2-or-l
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
 - [Starter Kit Racing](https://playchive.ir/starter-kit-racing.html) (3D Racing)
 - [Astray](https://playchive.ir/astray.html) (Physics Maze)
-- [Neon Rift](https://playchive.ir/neon-rift.html) (Racing)
+- [HexGL](https://playchive.ir/hexgl.html) (Racing)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

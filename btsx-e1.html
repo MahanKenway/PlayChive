@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141117" />
+  <link rel="icon" href="assets/favicon.ico?v=gamecube-1" type="image/x-icon" />
+  <style>
+    :root { --sand:#e5e2d8; --ink:#17151b; --plum:#1d1624; --ember:#d4633b; --gold:#e7c16a; --line:rgba(23,21,27,.24); --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    * { box-sizing:border-box; } body { min-height:100vh; margin:0; color:var(--ink); background:var(--sand); font:14px/1.5 Arial,sans-serif; }
+    body::before { content:''; position:fixed; inset:0; pointer-events:none; opacity:.58; background:radial-gradient(circle at 16% 15%,rgba(212,99,59,.14),transparent 28%),repeating-linear-gradient(90deg,rgba(29,22,36,.055) 0 1px,transparent 1px 34px),repeating-linear-gradient(0deg,rgba(29,22,36,.055) 0 1px,transparent 1px 34px); }
+    main { position:relative; width:min(1140px,calc(100% - 36px)); margin:0 auto; padding:26px 0 48px; } header { display:flex; justify-content:space-between; align-items:center; gap:20px; padding-bottom:16px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .brand { color:var(--ink); font:600 30px/.9 Arial,sans-serif; letter-spacing:-.11em; text-decoration:none; }.brand b { color:#6c5c6a; font-weight:500; }.back,.utility { border:1px solid var(--line); padding:9px 12px; color:var(--ink); background:rgba(255,255,255,.3); font:10px var(--mono); letter-spacing:.08em; text-decoration:none; text-transform:uppercase; }.eyebrow { margin:44px 0 12px; color:#645966; font:10px var(--mono); text-transform:uppercase; letter-spacing:.11em; }.eyebrow span { color:var(--ink); padding-right:13px; margin-right:13px; border-right:1px solid var(--line); }
+    h1 { max-width:860px; margin:0; font-size:clamp(40px,7vw,78px); line-height:.9; letter-spacing:-.08em; font-weight:500; }.intro { max-width:800px; margin:22px 0 32px; color:#4f4954; font-size:16px; }
+    .panel { display:grid; grid-template-columns:minmax(0,1fr) 290px; gap:22px; padding:18px; border:1px solid var(--line); background:rgba(255,253,245,.42); box-shadow:12px 14px 0 rgba(29,22,36,.08); }.screen { position:relative; min-width:0; display:grid; place-items:center; overflow:hidden; background:#09070b; border:1px solid #594450; box-shadow:inset 0 0 0 1px rgba(231,193,106,.2); }.screen::after { content:''; position:absolute; inset:0; pointer-events:none; opacity:.1; background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(231,193,106,.35) 3px); }.screen:fullscreen { width:100vw; height:100vh; border:0; background:#050406; }.screen:fullscreen canvas { width:100vw !important; height:100vh !important; max-height:none; aspect-ratio:auto; object-fit:contain; background:#000; cursor:none; }
+    canvas { display:block; width:100%; max-height:70vh; aspect-ratio:4/3; object-fit:contain; image-rendering:pixelated; background:#09070b; outline:none; cursor:crosshair; }.standby { position:absolute; z-index:2; display:grid; place-items:center; gap:9px; width:min(76%,420px); padding:22px; border:1px solid rgba(231,193,106,.5); background:rgba(16,12,20,.86); color:#f7ebd0; text-align:center; font:12px/1.5 var(--mono); letter-spacing:.07em; text-transform:uppercase; }.standby strong { font-size:17px; letter-spacing:.12em; }.standby span { color:#e7c16a; font-size:10px; }.screen.is-running .standby { display:none; }
+    .result { display:grid; align-content:start; gap:12px; padding:7px; }.result > span { color:#8d452c; font:10px var(--mono); text-transform:uppercase; letter-spacing:.1em; }.status { min-height:92px; padding:12px; border:1px solid rgba(29,22,36,.35); background:var(--plum); color:#f7ebd0; font:11px/1.45 var(--mono); white-space:pre-wrap; }.facts { margin:0; display:grid; gap:0; border-top:1px solid var(--line); }.facts div { padding:10px 0; border-bottom:1px solid var(--line); }.facts dt { color:#726773; font:9px var(--mono); text-transform:uppercase; }.facts dd { margin:4px 0 0; font-size:12px; }.utility { cursor:pointer; }
+    .controls { display:none; margin-top:20px; align-items:center; justify-content:space-between; gap:20px; user-select:none; touch-action:none; }.dpad,.actions { display:grid; gap:7px; }.dpad { grid-template-columns:repeat(3,48px); grid-template-rows:repeat(3,48px); }.actions { grid-template-columns:repeat(3,48px); grid-template-rows:repeat(3,48px); align-items:center; }.pad-btn { display:grid; place-items:center; width:48px; height:48px; border:1px solid rgba(231,193,106,.82); border-radius:50%; color:#f7ebd0; background:rgba(29,22,36,.95); box-shadow:0 3px 0 rgba(0,0,0,.32); font:700 12px var(--mono); touch-action:none; }.pad-btn--menu { width:103px; grid-column:1 / span 2; border-color:rgba(212,99,59,.88); border-radius:24px; font-size:10px; letter-spacing:.08em; }.pad-btn:active,.pad-btn.is-active { transform:translateY(2px); background:#5a3242; box-shadow:0 1px 0 rgba(0,0,0,.3); }.dpad .pad-btn:nth-child(1) { grid-column:2; }.dpad .pad-btn:nth-child(2) { grid-row:2; grid-column:1; }.dpad .pad-btn:nth-child(3) { grid-row:2; grid-column:2; }.dpad .pad-btn:nth-child(4) { grid-row:2; grid-column:3; }.touch-note { margin:0; color:#695f6b; font:10px var(--mono); text-align:center; }
+    .notice { margin:26px 0 0; padding:15px 18px; border-left:3px solid var(--ember); background:rgba(212,99,59,.1); color:#4f4954; font-size:13px; }.notice strong { color:var(--ink); }.notice a { color:inherit; }
+    @media (max-width:760px) { main { width:min(100% - 24px,680px); padding-top:18px; }.panel { grid-template-columns:1fr; }.controls { display:flex; }.intro { font-size:14px; } canvas { max-height:54vh; } }
+  </style>
+  <meta name="application-name" content="PLAYCHIVE" />
+<!-- seo:begin -->
+  <script>if(location.hostname==='mahankenway.github.io'){location.replace('https://playchive.ir'+location.pathname.replace(/^\/PlayChive(?=\/|$)/,'')+location.search+location.hash)}</script>
+  <title>Play Back to Saturn X: E1 Free in Your Browser | PLAYCHIVE</title>
+  <meta name="description" content="Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly. Free to play in your browser, no install or account." />
+  <link rel="canonical" href="https://playchive.ir/btsx-e1.html" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PLAYCHIVE" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Play Back to Saturn X: E1 Free in Your Browser | PLAYCHIVE" />
+  <meta property="og:description" content="Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly. Free to play in your browser, no install or account." />
+  <meta property="og:url" content="https://playchive.ir/btsx-e1.html" />
+  <meta property="og:image" content="https://playchive.ir/assets/screenshots/back-to-saturn-x-gameplay.webp" />
+  <meta property="og:image:alt" content="Back to Saturn X: E1 gameplay in the PLAYCHIVE browser runtime" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Play Back to Saturn X: E1 Free in Your Browser | PLAYCHIVE" />
+  <meta name="twitter:description" content="Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly. Free to play in your browser, no install or account." />
+  <meta name="twitter:image" content="https://playchive.ir/assets/screenshots/back-to-saturn-x-gameplay.webp" />
+  <meta name="twitter:image:alt" content="Back to Saturn X: E1 gameplay in the PLAYCHIVE browser runtime" />
+  <style>.seo-about{margin:34px 0 0;padding:20px 22px;border:1px solid rgba(21,24,20,.24);background:rgba(255,255,251,.5);color:#2b2f29;font:14px/1.65 Arial,sans-serif}.seo-about h2{margin:0 0 10px;font-size:20px;letter-spacing:-.02em}.seo-about h3{margin:22px 0 8px;font-size:15px}.seo-about dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:14px 0}.seo-about dt{color:#596057;font-weight:700}.seo-about dd{margin:0}.seo-about details{margin:6px 0;padding:8px 0;border-top:1px solid rgba(21,24,20,.14)}.seo-about summary{cursor:pointer;font-weight:700}.seo-about ul{margin:8px 0;padding-left:20px}.seo-about a{color:#385b20}</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://playchive.ir/btsx-e1.html#game",
+      "name": "Back to Saturn X: E1",
+      "url": "https://playchive.ir/btsx-e1.html",
+      "description": "Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly Doom II firefights.",
+      "image": "https://playchive.ir/assets/screenshots/back-to-saturn-x-gameplay.webp",
+      "screenshot": "https://playchive.ir/assets/screenshots/back-to-saturn-x-gameplay.webp",
+      "genre": "Exploration",
+      "gamePlatform": "Web browser",
+      "applicationCategory": "Game",
+      "operatingSystem": "Any modern web browser",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "BTSX team"
+      },
+      "publisher": {
+        "@id": "https://playchive.ir/#org"
+      },
+      "isPartOf": {
+        "@id": "https://playchive.ir/#website"
+      },
+      "mainEntityOfPage": "https://playchive.ir/btsx-e1.html",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://playchive.ir/btsx-e1.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PLAYCHIVE",
+          "item": "https://playchive.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Back to Saturn X: E1",
+          "item": "https://playchive.ir/btsx-e1.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Back to Saturn X: E1 free to play on PLAYCHIVE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Back to Saturn X: E1 runs free in your browser. PLAYCHIVE bundles the engine and the game content it needs, distributed under their own open or freeware terms (GPL-2.0 PrBoom+ WASM · unmodified author distribution notice retained). There is no sign-up and no file upload step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to install anything to play Back to Saturn X: E1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Back to Saturn X: E1 runs directly in a modern desktop or mobile browser such as Chrome, Edge, Firefox or Safari, using WebAssembly or HTML5. No account is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play Back to Saturn X: E1 on a phone or with a controller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mode. Where the runtime allows it, phones get PSP-style on-screen controls, and desktop browsers accept keyboard, mouse and a connected gamepad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who makes Back to Saturn X: E1 and what is its license?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Back to Saturn X: E1 is developed by BTSX team. License and attribution: GPL-2.0 PrBoom+ WASM · unmodified author distribution notice retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- seo:end -->
+</head>
+<body>
+  <main>
+    <header><a class="brand" href="./" aria-label="Return to PLAYCHIVE">PLAY<b>CHIVE</b></a><a class="back" href="./">← World index</a></header>
+    <p class="eyebrow"><span>// R-BX</span>PrBoom+ / WebAssembly</p>
+    <h1>Get out of<br />my stations.</h1>
+    <p class="intro">Back to Saturn X Episode 1 runs directly here in PrBoom+ WebAssembly (Dwasm) over Freedoom Phase 2, bundling both official PWAD files and DeHackEd patch with no upload required.</p>
+    <section class="panel" aria-label="Back to Saturn X: E1 runtime">
+      <div id="screen" class="screen"><canvas id="canvas" width="640" height="480" tabindex="0" aria-label="Back to Saturn X E1 game canvas"></canvas><div id="standby" class="standby"><strong>BTSX Episode 1</strong><span>Preparing PrBoom+ runtime…</span></div></div>
+      <div class="result"><span>Runtime status</span><output id="result" class="status">Preparing Back to Saturn X: E1…</output><dl class="facts"><div><dt>Runtime</dt><dd>Dwasm (PrBoom+ / PrBoomX)</dd></div><div><dt>Campaign</dt><dd>25 maps + 2 secrets</dd></div><div><dt>Base IWAD</dt><dd>Freedoom Phase 2</dd></div><div><dt>Input</dt><dd>Keyboard / touch / mouse-look</dd></div></dl><button id="btn-fullscreen" class="utility" type="button">Fullscreen</button></div>
+    </section>
+    <div class="controls" aria-label="Touch controls">
+      <div class="dpad"><button class="pad-btn" data-key="ArrowUp">▲</button><button class="pad-btn" data-key="ArrowLeft">◀</button><button class="pad-btn" data-key="ArrowDown">▼</button><button class="pad-btn" data-key="ArrowRight">▶</button></div>
+      <p class="touch-note">D-pad: move / turn<br />△ use · □ weapon · ○ fire · × menu</p>
+      <div class="actions"><span></span><button class="pad-btn" data-key="Space">△</button><span></span><button class="pad-btn" data-key="BracketRight">□</button><button class="pad-btn" data-key="ControlLeft">○</button><button class="pad-btn" data-key="Escape">×</button><button class="pad-btn pad-btn--menu" data-key="Tab">MAP</button></div>
+    </div>
+    <p class="notice"><strong>Unmodified release + GPL engine:</strong> Back to Saturn X E1 (`v1.1.6`) is distributed verbatim under the authors’ permission notice alongside its original text file and Freedoom Phase 2. Engine powered by Dwasm (GPL-2.0-or-later). <a href="assets/licenses/btsx_e1.txt">BTSX E1 release notice</a> · <a href="dwasm/COPYING.txt">Engine GPL license</a> · <a href="dwasm/SOURCE-NOTICE.txt">Engine source notice</a>.</p>
+    <!-- seo:content:begin -->
+<section class="seo-about" aria-labelledby="seo-about-title">
+<h2 id="seo-about-title">About Back to Saturn X: E1</h2>
+<p>Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly Doom II firefights.</p>
+<dl>
+<dt>Genre</dt><dd>Exploration</dd>
+<dt>Developer</dt><dd>BTSX team</dd>
+<dt>License</dt><dd>GPL-2.0 PrBoom+ WASM · unmodified author distribution notice retained</dd>
+<dt>Runtime</dt><dd>Bundled independent runtime</dd>
+<dt>Controls</dt><dd>keyboard, on-screen touch controls, gamepad, fullscreen mode</dd>
+<dt>Content status</dt><dd>Free / bundled</dd>
+</dl>
+<h3>Back to Saturn X: E1: frequently asked questions</h3>
+<details><summary>Is Back to Saturn X: E1 free to play on PLAYCHIVE?</summary><p>Yes. Back to Saturn X: E1 runs free in your browser. PLAYCHIVE bundles the engine and the game content it needs, distributed under their own open or freeware terms (GPL-2.0 PrBoom+ WASM · unmodified author distribution notice retained). There is no sign-up and no file upload step.</p></details>
+<details><summary>Do I need to install anything to play Back to Saturn X: E1?</summary><p>No. Back to Saturn X: E1 runs directly in a modern desktop or mobile browser such as Chrome, Edge, Firefox or Safari, using WebAssembly or HTML5. No account is required.</p></details>
+<details><summary>Can I play Back to Saturn X: E1 on a phone or with a controller?</summary><p>PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mode. Where the runtime allows it, phones get PSP-style on-screen controls, and desktop browsers accept keyboard, mouse and a connected gamepad.</p></details>
+<details><summary>Who makes Back to Saturn X: E1 and what is its license?</summary><p>Back to Saturn X: E1 is developed by BTSX team. License and attribution: GPL-2.0 PrBoom+ WASM · unmodified author distribution notice retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.</p></details>
+<h3>More playable games on PLAYCHIVE</h3><ul>
+<li><a href="freedink.html">GNU FreeDink</a> (Exploration)</li>
+<li><a href="heroine-dusk.html">Heroine Dusk</a> (Exploration)</li>
+<li><a href="adarkroom.html">A Dark Room</a> (Exploration)</li>
+<li><a href="eviternity.html">Eviternity</a> (Exploration)</li>
+<li><a href="ecwolf.html">ECWolf</a> (Action)</li>
+</ul><p><a href="./">Browse the full PLAYCHIVE catalog</a></p></section>
+<!-- seo:content:end -->
+</main>
+  <script type="module">
+    import { initPrboomRuntime } from './src/prboom-runtime.js';
+    initPrboomRuntime({
+      title: 'Back to Saturn X: E1',
+      pwads: [
+        'assets/wads/btsx-e1/btsx_e1a.wad',
+        'assets/wads/btsx-e1/btsx_e1b.wad',
+      ],
+      deh: 'assets/wads/btsx-e1/btsx_e1.deh',
+      complevel: 2,
+    });
+  </script>
+</body>
+</html>

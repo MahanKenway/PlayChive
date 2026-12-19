@@ -1,12 +1,12 @@
 # Play C-Dogs SDL Online Free in Your Browser | PLAYCHIVE
 
-> A top-down retro action game running in its own C-Dogs SDL WebAssembly module. Free to play in your browser, no install or account.
+> Kick down doors, dodge crossfire and blast through top-down retro campaigns and dogfight arenas with full. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/cdogs.html
 
 ## About C-Dogs SDL
 
-A top-down retro action game running in its own C-Dogs SDL WebAssembly module. It includes the libre upstream campaign and dogfight data, has PSP-style mobile controls and never shares Doom’s WAD loader or game loop.
+Kick down doors, dodge crossfire and blast through top-down retro campaigns and dogfight arenas with full controller and touch support.
 
 - **Genre:** Action
 - **Developer:** C-Dogs SDL project
@@ -37,8 +37,8 @@ C-Dogs SDL is developed by C-Dogs SDL project. License and attribution: GPL-2.0 
 
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
 - [LibreQuake](https://playchive.ir/librequake.html) (Action)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
+- [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
-- [ECWolf](https://playchive.ir/ecwolf.html) (Action)
-- [GNU FreeDink](https://playchive.ir/freedink.html) (Exploration)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

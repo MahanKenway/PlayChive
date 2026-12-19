@@ -1,25 +1,25 @@
-# ECWolf in Your Browser (WebAssembly Engine) | PLAYCHIVE
+# Play ECWolf Online Free in Your Browser | PLAYCHIVE
 
-> A Wolfenstein-compatible ECWolf WebAssembly engine with PSP-style controls, browser-local storage and stable. Bring your own lawful game data; nothing is.
+> Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/ecwolf.html
 
 ## About ECWolf
 
-A Wolfenstein-compatible ECWolf WebAssembly engine with PSP-style controls, browser-local storage and stable fullscreen. PLAYCHIVE ships only the engine resources: select a complete lawful compatible game-data set locally to launch it, with no original game files uploaded or bundled.
+Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6 or .sod files locally.
 
 - **Genre:** Action
 - **Developer:** ECWolf project / ECWolf JS
-- **License:** GPL engine resources · original game data not distributed
-- **Runtime:** Local-data independent runtime
+- **License:** GPL engine resources · 1992 Shareware Ep. 1 (.wl1) with VENDOR.DOC
+- **Runtime:** Bundled independent runtime
 - **Controls:** keyboard, on-screen touch controls, gamepad, fullscreen mode
-- **Content status:** Engine bundled / data local
+- **Content status:** Free / Shareware Ep. 1 bundled
 
 ### ECWolf: frequently asked questions
 
 ### Is ECWolf free to play on PLAYCHIVE?
 
-The ECWolf engine is free and runs in your browser, but PLAYCHIVE does not distribute the original game data. You select your own lawfully obtained files locally and they stay in your browser.
+Yes. ECWolf runs free in your browser. PLAYCHIVE bundles the engine and the game content it needs, distributed under their own open or freeware terms (GPL engine resources · 1992 Shareware Ep. 1 (.wl1) with VENDOR.DOC). There is no sign-up and no file upload step.
 
 ### Do I need to install anything to play ECWolf?
 
@@ -31,14 +31,14 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 ### Who makes ECWolf and what is its license?
 
-ECWolf is developed by ECWolf project / ECWolf JS. License and attribution: GPL engine resources · original game data not distributed. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
+ECWolf is developed by ECWolf project / ECWolf JS. License and attribution: GPL engine resources · 1992 Shareware Ep. 1 (.wl1) with VENDOR.DOC. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
 ### More playable games on PLAYCHIVE
 
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
 - [LibreQuake](https://playchive.ir/librequake.html) (Action)
-- [Digger Remastered](https://playchive.ir/digger.html) (Action)
-- [Pacman](https://playchive.ir/pacman.html) (Arcade)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
+- [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

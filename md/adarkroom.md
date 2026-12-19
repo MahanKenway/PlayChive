@@ -1,12 +1,12 @@
 # Play A Dark Room Online Free in Your Browser | PLAYCHIVE
 
-> A minimalist survival adventure that unfolds from its first fire into a wider world. Free to play in your browser, no install or account.
+> Spark a fire in a cold room and watch a quiet minimalist clicker bloom into village management and. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/adarkroom.html
 
 ## About A Dark Room
 
-A minimalist survival adventure that unfolds from its first fire into a wider world. Story, sound, translations and saves are local to the browser, with direct touch interaction, fullscreen and no account, upload or remote game data.
+Spark a fire in a cold room and watch a quiet minimalist clicker bloom into village management and wilderness expeditions.
 
 - **Genre:** Exploration
 - **Developer:** Michael Townsend & contributors
@@ -36,9 +36,9 @@ A Dark Room is developed by Michael Townsend & contributors. License and attribu
 ### More playable games on PLAYCHIVE
 
 - [GNU FreeDink](https://playchive.ir/freedink.html) (Exploration)
+- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
+- [Eviternity](https://playchive.ir/eviternity.html) (Exploration)
+- [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
-- [ECWolf](https://playchive.ir/ecwolf.html) (Action)
-- [Pacman](https://playchive.ir/pacman.html) (Arcade)
-- [Blasphemer](https://playchive.ir/blasphemer.html) (Fantasy shooter)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

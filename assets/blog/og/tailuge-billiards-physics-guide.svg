@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(22,24,21,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#e7e6e0"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#f3f2ed" fill-opacity="0.72" stroke="#161815" stroke-width="1.5"/>
+  <rect x="44" y="44" width="1112" height="6" fill="#b9c82d"/>
+  <text x="72" y="118" font-family="DejaVu Sans Mono, monospace" font-size="22" font-weight="700" fill="#4c5049" letter-spacing="3">PLAYCHIVE JOURNAL  /  GUIDES</text>
+  <text x="72" y="252" font-family="DejaVu Sans, sans-serif" font-size="60" font-weight="700" fill="#161815"><tspan x="72" dy="0">Tailuge Billiards Guide:</tspan><tspan x="72" dy="72">Angles, Spin, and</tspan><tspan x="72" dy="72">Three-Cushion…</tspan></text>
+  <line x1="72" y1="490" x2="1128" y2="490" stroke="rgba(22,24,21,0.22)" stroke-width="1"/>
+  <text x="72" y="538" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#4c5049">playchive.ir/blog/tailuge-billiards-physics-guide/</text>
+  <text x="1128" y="538" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#161815">2026-12-16</text>
+</svg>

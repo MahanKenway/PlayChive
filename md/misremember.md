@@ -1,12 +1,12 @@
 # Play Misremember Online Free in Your Browser | PLAYCHIVE
 
-> A first-person narrative game set in a home that something has rebuilt from what you remember of it. Free to play in your browser, no install or account.
+> Explore a house stitched together from shifting memories—inspect familiar rooms, touch what remains and hold. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/misremember.html
 
 ## About Misremember
 
-A first-person narrative game set in a home that something has rebuilt from what you remember of it. Walk through the rooms, use what you find, and hold Space to close your eyes. The whole game, including its models and sound, runs from one local page with keyboard and mouse.
+Explore a house stitched together from shifting memories—inspect familiar rooms, touch what remains and hold Space to shut your eyes.
 
 - **Genre:** Narrative Exploration
 - **Developer:** Author not named in the file (used with permission)

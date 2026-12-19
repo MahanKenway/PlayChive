@@ -7,7 +7,7 @@
  * a typewriter effect and a green cursor blink — purely aesthetic.
  * ─────────────────────────────────────────────────────────────────
  */
-import { COLLECTIONS } from './catalog.js?v=retroplay-20261109-r3';
+import { COLLECTIONS } from './catalog.js';
 
 export class LoadingScreen {
   #el;     // outer .screen element

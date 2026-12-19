@@ -11,7 +11,7 @@
  *   - Subtrees marked data-no-i18n (and the no-JS #static-catalog list) are left alone.
  * Persisted in localStorage as "playchive:lang"; the inline script in <head> applies it before first paint.
  */
-import { FA, FA_PATTERNS } from './i18n/fa.js?v=1';
+import { FA, FA_PATTERNS } from './i18n/fa.js';
 
 const KEY = 'playchive:lang';
 const ATTRS = ['aria-label', 'title', 'placeholder', 'alt'];

@@ -1,12 +1,12 @@
 # Play HexGL Online Free in Your Browser | PLAYCHIVE
 
-> A fast, futuristic 3D WebGL racer in its own fully local runtime. Free to play in your browser, no install or account.
+> An anti-gravity WebGL racer on the Cityscape track—tight turns, boost pads and pure speed straight in your. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/hexgl.html
 
 ## About HexGL
 
-A fast, futuristic 3D WebGL racer in its own fully local runtime. It bundles the Cityscape course, ship, texture, geometry and audio assets, launches straight into a race without uploads or external game data, and includes fullscreen, gamepad and PSP-style touch controls.
+An anti-gravity WebGL racer on the Cityscape track—tight turns, boost pads and pure speed straight in your browser.
 
 - **Genre:** Racing
 - **Developer:** BKcore / Thibaut Despoulain
@@ -36,9 +36,9 @@ HexGL is developed by BKcore / Thibaut Despoulain. License and attribution: MIT 
 ### More playable games on PLAYCHIVE
 
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
-- [Neon Rift](https://playchive.ir/neon-rift.html) (Racing)
-- [Hextris](https://playchive.ir/hextris.html) (Arcade Puzzle)
-- [Saltline](https://playchive.ir/saltline.html) (First-Person Shooter)
-- [Graveyard Shift](https://playchive.ir/graveyard-shift.html) (Zombie Survival)
+- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
+- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
+- [Tailuge Billiards](https://playchive.ir/billiards.html) (Sports)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

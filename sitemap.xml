@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://playchive.ir/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://playchive.ir/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://playchive.ir/fa/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://playchive.ir/" />
@@ -22,222 +22,257 @@
   </url>
   <url>
     <loc>https://playchive.ir/blasphemer.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/blasphemer-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/cdogs.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/cdogs-sdl-browser.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/freedink.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/freedink-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/opentyrian.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/opentyrian-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/librequake.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/librequake-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/openttd.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/openttd-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/freerct.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/freerct-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/neverball.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/neverball-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/armawebtron.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/armawebtron-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/tuxracer.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/tuxracer-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/starter-kit-racing.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/starter-kit-racing-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/astray.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/astray-runtime.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://playchive.ir/neon-rift.html</loc>
-    <lastmod>2026-11-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://playchive.ir/assets/screenshots/neon-rift-runtime.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://playchive.ir/shadow-station.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <image:image><image:loc>https://playchive.ir/assets/screenshots/obsidian-relay-runtime.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://playchive.ir/hexgl.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/hexgl-runtime.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://playchive.ir/hextris.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://playchive.ir/micropolis.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://playchive.ir/assets/screenshots/hextris-runtime.webp</image:loc></image:image>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/micropolis-runtime.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://playchive.ir/heroine-dusk.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/heroine-dusk-runtime.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://playchive.ir/space-huggers.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/space-huggers-runtime.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://playchive.ir/billiards.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/billiards-runtime.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://playchive.ir/radius-raid.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/radius-raid-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/saltline.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/saltline-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/graveyard-shift.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/graveyard-shift-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/emberhold.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/emberhold-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/undertow.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/undertow-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/misremember.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/misremember-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/rocksndiamonds.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/rocksndiamonds-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/beats-into-shapes.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/beats-into-shapes-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/2048.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/2048-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/javascript-tetris.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/javascript-tetris-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/adarkroom.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/adarkroom-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/digger.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/digger-runtime.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://playchive.ir/ancient-aliens.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/ancient-aliens-gameplay.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://playchive.ir/eviternity.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/eviternity-gameplay.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://playchive.ir/btsx-e1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://playchive.ir/assets/screenshots/back-to-saturn-x-gameplay.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://playchive.ir/ecwolf.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/ecwolf-runtime.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/pacman.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://playchive.ir/assets/screenshots/pacman-gameplay.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://playchive.ir/agent/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://playchive.ir/privacy/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://playchive.ir/about/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

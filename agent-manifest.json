@@ -429,9 +429,57 @@
       "agentStateSelector": "#game-status"
     },
     {
-      "id": "neon-rift",
-      "name": "Neon Rift",
-      "url": "neon-rift.html",
+      "id": "micropolisjs",
+      "name": "micropolisJS",
+      "url": "micropolis.html",
+      "playable": true,
+      "runtime": "Bundled independent runtime",
+      "controls": [
+        "keyboard",
+        "mouse",
+        "fullscreen"
+      ],
+      "launchMethod": "direct-link",
+      "status": "Free / bundled",
+      "actions": [
+        "launch",
+        "pause",
+        "resume",
+        "restart",
+        "fullscreen",
+        "return-to-hub",
+        "press-key"
+      ],
+      "agentStateSelector": "#game-status"
+    },
+    {
+      "id": "heroine-dusk",
+      "name": "Heroine Dusk",
+      "url": "heroine-dusk.html",
+      "playable": true,
+      "runtime": "Bundled independent runtime",
+      "controls": [
+        "keyboard",
+        "touch",
+        "fullscreen"
+      ],
+      "launchMethod": "direct-link",
+      "status": "Free / bundled",
+      "actions": [
+        "launch",
+        "pause",
+        "resume",
+        "restart",
+        "fullscreen",
+        "return-to-hub",
+        "press-key"
+      ],
+      "agentStateSelector": "#game-status"
+    },
+    {
+      "id": "space-huggers",
+      "name": "Space Huggers",
+      "url": "space-huggers.html",
       "playable": true,
       "runtime": "Bundled independent runtime",
       "controls": [
@@ -454,15 +502,39 @@
       "agentStateSelector": "#game-status"
     },
     {
-      "id": "obsidian-relay",
-      "name": "Obsidian Relay",
-      "url": "shadow-station.html",
+      "id": "tailuge-billiards",
+      "name": "Tailuge Billiards",
+      "url": "billiards.html",
       "playable": true,
-      "runtime": "Bundled OpenResident WebGL2/WASM runtime",
+      "runtime": "Bundled independent runtime",
       "controls": [
         "keyboard",
+        "mouse",
         "touch",
-        "gamepad",
+        "fullscreen"
+      ],
+      "launchMethod": "direct-link",
+      "status": "Free / bundled",
+      "actions": [
+        "launch",
+        "pause",
+        "resume",
+        "restart",
+        "fullscreen",
+        "return-to-hub",
+        "press-key"
+      ],
+      "agentStateSelector": "#game-status"
+    },
+    {
+      "id": "radius-raid",
+      "name": "Radius Raid",
+      "url": "radius-raid.html",
+      "playable": true,
+      "runtime": "Bundled independent runtime",
+      "controls": [
+        "keyboard",
+        "mouse",
         "fullscreen"
       ],
       "launchMethod": "direct-link",
@@ -492,31 +564,6 @@
       ],
       "launchMethod": "direct-link",
       "status": "Free / bundled · non-commercial package",
-      "actions": [
-        "launch",
-        "pause",
-        "resume",
-        "restart",
-        "fullscreen",
-        "return-to-hub",
-        "press-key"
-      ],
-      "agentStateSelector": "#game-status"
-    },
-    {
-      "id": "hextris",
-      "name": "Hextris",
-      "url": "hextris.html",
-      "playable": true,
-      "runtime": "Bundled independent runtime",
-      "controls": [
-        "keyboard",
-        "touch",
-        "gamepad",
-        "fullscreen"
-      ],
-      "launchMethod": "direct-link",
-      "status": "Free / bundled",
       "actions": [
         "launch",
         "pause",
@@ -824,20 +871,6 @@
       "controls": [],
       "launchMethod": "external-project-or-local-import",
       "status": "Free full game / download required",
-      "actions": [
-        "open-project"
-      ],
-      "agentStateSelector": null
-    },
-    {
-      "id": "vibeslops",
-      "name": "Vibeslops / Claude of Duty",
-      "url": "https://vibeslops.luckeysystems.com/",
-      "playable": false,
-      "runtime": "External web experiment",
-      "controls": [],
-      "launchMethod": "external-project-or-local-import",
-      "status": "External link · rights review",
       "actions": [
         "open-project"
       ],

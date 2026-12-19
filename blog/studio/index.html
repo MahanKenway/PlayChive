@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#e7e6e0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <script>(function(){try{var t=localStorage.getItem('retroplay:theme');if(t!=='light'&&t!=='dark'){t='light'}document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0f130e':'#e7e6e0')}catch(e){}})();</script>
+  <title>PLAYCHIVE Journal Studio</title>
+  <link rel="icon" href="../../assets/favicon.ico?v=gamecube-1" type="image/x-icon" />
+  <link rel="stylesheet" href="../../styles/blog.css?v=2" />
+  <link rel="stylesheet" href="../../styles/blog-studio.css?v=1" />
+</head>
+<body class="st-body">
+  <header class="b-header">
+    <div class="b-header-inner">
+      <a class="b-brand" href="../../blog/" aria-label="PLAYCHIVE Journal">
+        <span class="b-wordmark"><span>PLAY</span><em>CHIVE</em></span>
+        <small>JOURNAL STUDIO · CUE</small>
+      </a>
+      <nav class="b-nav" aria-label="ناوبری استودیو">
+        <a href="../../">بازی‌ها</a>
+        <a href="../../blog/">وبلاگ EN</a>
+        <a href="../../fa/blog/">وبلاگ فا</a>
+        <a href="./" class="is-active" aria-current="page">استودیو</a>
+      </nav>
+      <div class="b-tools">
+        <span class="st-conn-badge" id="st-conn-badge" data-state="local">حالت محلی</span>
+        <button type="button" class="b-theme-btn" id="blog-theme-toggle" aria-label="تغییر تم">
+          <span class="b-theme-dot" aria-hidden="true"></span>
+          <span class="b-theme-label" data-label-light="روشن" data-label-dark="تیره">روشن</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="st-main">
+    <!-- Top control bar -->
+    <section class="st-head">
+      <div>
+        <p class="b-meta"><span class="b-meta-accent">استودیو دوزبانه</span> · <span>ویرایشگر / آپلودر هم‌زمان EN + FA</span> · <span>مخصوص Cue و مدیر</span></p>
+        <h1>انتشار و مدیریت مقاله‌های وبلاگ</h1>
+        <p class="st-sub">متن انگلیسی را پیست کن، نسخهٔ فارسی را کنارش آپلود یا تایپ کن، پیش‌نمایش زنده و سئو را ببین و مستقیم منتشر یا به‌صورت Draft PR / فایل Markdown ذخیره کن.</p>
+      </div>
+      <div class="st-head-actions">
+        <button type="button" class="retro-button retro-button-ghost retro-button-compact" id="st-open-auth">اتصال کلید Cue</button>
+        <button type="button" class="retro-button retro-button-ghost retro-button-compact" id="st-open-library">مقاله‌ها و ایده‌ها</button>
+      </div>
+    </section>
+
+    <!-- Cue / Admin Connection Panel (collapsible) -->
+    <section class="st-panel st-auth-panel" id="st-auth-panel" hidden>
+      <div class="st-panel-head">
+        <h2>اتصال با دسترسی کامل برای Cue</h2>
+        <button type="button" class="b-tool-btn" id="st-close-auth">بستن</button>
+      </div>
+      <p class="st-help">برای ارسال مستقیم به GitHub (ساخت Draft PR یا انتشار مستقیم روی <code>main</code>) و مدیریت پیش‌نویس‌های KV، مقدار <code>CUE_STUDIO_TOKEN</code> را وارد کن. این کلید فقط در <code>sessionStorage</code> مرورگر می‌ماند و هیچ‌جا در کد ذخیره نمی‌شود.</p>
+      <div class="st-auth-row">
+        <label class="st-field">
+          <span>آدرس سرور / API</span>
+          <input type="url" id="st-api-base" dir="ltr" placeholder="https://playchive.ir" />
+        </label>
+        <label class="st-field">
+          <span>توکن دسترسی (CUE_STUDIO_TOKEN)</span>
+          <input type="password" id="st-token" dir="ltr" autocomplete="off" placeholder="Paste Bearer token…" />
+        </label>
+        <div class="st-auth-btns">
+          <button type="button" class="retro-button retro-button-compact" id="st-connect-btn">اتصال و بررسی</button>
+          <button type="button" class="retro-button retro-button-ghost retro-button-compact" id="st-disconnect-btn" hidden>قطع اتصال</button>
+        </div>
+      </div>
+      <div class="st-status-line" id="st-auth-status" role="status" aria-live="polite"></div>
+      <div class="st-cue-link-box" id="st-cue-link-box">
+        <p class="st-mini-label">لینک ستاپ خودکار (این یک لینک را مستقیم به Cue بده تا خودش را تنظیم کند)</p>
+        <div class="st-copy-row">
+          <code dir="ltr" id="st-setup-url-preview">https://playchive.ir/blog/cue-setup.md</code>
+          <button type="button" class="b-tool-btn" id="st-copy-setup-md">کپی لینک ستاپ (MD)</button>
+          <button type="button" class="b-tool-btn" id="st-copy-setup-json">کپی لینک ستاپ (JSON)</button>
+        </div>
+        <p class="st-mini-label">فرمت لینک اختصاصی استودیو (کلید را هیچ‌جا عمومی نفرست)</p>
+        <div class="st-copy-row">
+          <code dir="ltr" id="st-cue-url-preview">https://playchive.ir/blog/studio/#token=&lt;YOUR_CUE_STUDIO_TOKEN&gt;</code>
+          <button type="button" class="b-tool-btn" id="st-copy-cue-url">کپی لینک</button>
+          <button type="button" class="b-tool-btn" id="st-copy-cue-api">کپی راهنمای API</button>
+        </div>
+        <p class="st-hint">وقتی این لینک با <code>#token=...</code> باز شود، مرورگر کلید را همان لحظه می‌خواند و از نوار آدرس پاک می‌کند تا در لاگ سرور ثبت نشود.</p>
+      </div>
+    </section>
+
+    <!-- Status / toast bar -->
+    <div class="st-toast" id="st-toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Shared article metadata -->
+    <section class="st-meta-bar">
+      <label class="st-field">
+        <span>اسلاگ (آدرس انگلیسی مقاله)</span>
+        <input type="text" id="st-slug" dir="ltr" placeholder="e.g. micropolisjs-beginner-guide" />
+      </label>
+      <label class="st-field">
+        <span>تاریخ انتشار</span>
+        <input type="date" id="st-date" dir="ltr" />
+      </label>
+      <label class="st-field st-field-check">
+        <span>مقالهٔ ویژه (کاور اصلی)</span>
+        <input type="checkbox" id="st-featured" />
+      </label>
+      <div class="st-view-tabs" role="tablist" aria-label="حالت نمایش">
+        <button type="button" class="b-filter-btn" data-view="edit">ویرایش</button>
+        <button type="button" class="b-filter-btn is-active" data-view="split">دوتایی</button>
+        <button type="button" class="b-filter-btn" data-view="preview">پیش‌نمایش</button>
+      </div>
+    </section>
+
+    <!-- Game picker & embed bar -->
+    <section class="st-games-bar">
+      <div class="st-games-top">
+        <div>
+          <span class="st-mini-label">بازی‌های متصل به این مقاله</span>
+          <span class="st-games-count" id="st-games-count">۰ انتخاب‌شده</span>
+        </div>
+        <div class="st-games-tools">
+          <input type="search" id="st-game-search" placeholder="جست‌وجو بازی…" />
+          <button type="button" class="b-tool-btn" id="st-insert-compare" title="درج جدول مقایسه در ویرایشگر فعال">+ جدول مقایسه</button>
+          <button type="button" class="b-tool-btn" id="st-toggle-gaps">فقط بازی‌های بدون مقاله</button>
+        </div>
+      </div>
+      <div class="st-game-chips" id="st-selected-games"></div>
+      <div class="st-game-grid" id="st-game-grid"></div>
+    </section>
+
+    <!-- Live SEO & Parity meter -->
+    <section class="st-checks" id="st-checks" aria-label="بررسی سئو و همگامی دوزبانه">
+      <div class="st-check-item" id="chk-slug">اسلاگ</div>
+      <div class="st-check-item" id="chk-games">بازی‌ها</div>
+      <div class="st-check-item" id="chk-en-words">انگلیسی: ۰ کلمه</div>
+      <div class="st-check-item" id="chk-fa-words">فارسی: ۰ کلمه</div>
+      <div class="st-check-item" id="chk-en-title">تیتر EN</div>
+      <div class="st-check-item" id="chk-fa-title">تیتر FA</div>
+      <div class="st-check-item" id="chk-en-desc">توضیح EN</div>
+      <div class="st-check-item" id="chk-fa-desc">توضیح FA</div>
+    </section>
+
+    <!-- Side-by-side Bilingual Workspace: EN + FA -->
+    <section class="st-workspace" id="st-workspace" data-view="split" dir="ltr">
+      <!-- ENGLISH PANE -->
+      <article class="st-pane" data-lang="en" dir="ltr">
+        <div class="st-pane-head">
+          <div>
+            <strong>English (LTR)</strong>
+            <small>Paste text or drop .md file</small>
+          </div>
+          <label class="st-upload-btn">
+            <input type="file" accept=".md,.markdown,.txt" id="st-upload-en" hidden />
+            Upload .md
+          </label>
+        </div>
+
+        <div class="st-dropzone" data-drop="en">
+          <div class="st-pane-meta">
+            <input type="text" id="en-title" placeholder="Article title (30-65 chars ideal)" />
+            <div class="st-meta-2col">
+              <input type="text" id="en-category" placeholder="Category (e.g. Guides)" />
+              <input type="text" id="en-tags" placeholder="Tags (comma-separated)" />
+            </div>
+            <input type="text" id="en-description" placeholder="SEO meta description (70-165 chars)" />
+            <input type="text" id="en-excerpt" placeholder="Short lead excerpt shown on cards" />
+            <input type="text" id="en-takeaway" placeholder="Key takeaway / BLUF (1-2 sentences)" />
+          </div>
+          <div class="st-editor-split">
+            <textarea id="en-markdown" spellcheck="true" placeholder="Write or paste English Markdown here…&#10;&#10;Use [[game:openttd]] for a live playable card or [[compare:openttd,freerct,micropolisjs]] for a live table."></textarea>
+            <div class="st-preview b-prose" id="en-preview" aria-label="English live preview"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PERSIAN PANE -->
+      <article class="st-pane" data-lang="fa" dir="rtl">
+        <div class="st-pane-head">
+          <div>
+            <strong>فارسی (RTL)</strong>
+            <small>پیست متن یا آپلود فایل .md</small>
+          </div>
+          <label class="st-upload-btn">
+            <input type="file" accept=".md,.markdown,.txt" id="st-upload-fa" hidden />
+            آپلود فایل .md
+          </label>
+        </div>
+
+        <div class="st-dropzone" data-drop="fa">
+          <div class="st-pane-meta">
+            <input type="text" id="fa-title" placeholder="تیتر مقاله (ایده‌آل ۳۰ تا ۶۵ کاراکتر)" />
+            <div class="st-meta-2col">
+              <input type="text" id="fa-category" placeholder="دسته‌بندی (مثلاً راهنماها)" />
+              <input type="text" id="fa-tags" placeholder="برچسب‌ها (با ویرگول جدا کن)" />
+            </div>
+            <input type="text" id="fa-description" placeholder="توضیح سئو (۷۰ تا ۱۶۵ کاراکتر)" />
+            <input type="text" id="fa-excerpt" placeholder="خلاصهٔ کوتاه روی کارت مقاله" />
+            <input type="text" id="fa-takeaway" placeholder="خلاصهٔ سریع (۱ تا ۲ جمله)" />
+          </div>
+          <div class="st-editor-split">
+            <textarea id="fa-markdown" spellcheck="true" placeholder="متن فارسی مقاله را اینجا بنویس یا پیست کن…&#10;&#10;از [[game:openttd]] برای کارت بازی قابل‌اجرا و [[compare:openttd,freerct,micropolisjs]] برای جدول مقایسه استفاده کن."></textarea>
+            <div class="st-preview b-prose" id="fa-preview" aria-label="پیش‌نمایش زنده فارسی"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Bottom Publish / Export Action Bar -->
+    <section class="st-action-bar">
+      <div class="st-action-group">
+        <button type="button" class="retro-button" id="st-publish-main">انتشار مستقیم روی سایت</button>
+        <button type="button" class="retro-button retro-button-ghost" id="st-submit-pr">ارسال Draft PR</button>
+        <button type="button" class="retro-button retro-button-ghost" id="st-save-kv">ذخیره پیش‌نویس در سرور</button>
+      </div>
+      <div class="st-action-group">
+        <button type="button" class="b-tool-btn" id="st-dl-pair">دانلود هر دو فایل .md</button>
+        <button type="button" class="b-tool-btn" id="st-copy-json">کپی JSON برای Cue</button>
+        <button type="button" class="b-tool-btn" id="st-clear-all">پاک کردن فرم</button>
+      </div>
+    </section>
+
+    <!-- Library Drawer: Published Posts, KV Drafts, and Topic Gaps -->
+    <section class="st-panel st-library" id="st-library-panel" hidden>
+      <div class="st-panel-head">
+        <h2>مدیریت مقاله‌ها، پیش‌نویس‌ها و ایده‌های جدید</h2>
+        <button type="button" class="b-tool-btn" id="st-close-library">بستن</button>
+      </div>
+      <div class="st-lib-grid">
+        <div>
+          <h3 class="st-mini-label">پیش‌نویس‌های Cue روی سرور (KV)</h3>
+          <div class="st-lib-list" id="st-kv-drafts">برای دیدن پیش‌نویس‌ها، کلید Cue را وصل کن.</div>
+        </div>
+        <div>
+          <h3 class="st-mini-label">مقاله‌های منتشرشده</h3>
+          <div class="st-lib-list" id="st-published-list"></div>
+        </div>
+        <div>
+          <h3 class="st-mini-label">بازی‌های بدون مقاله (شروع سریع)</h3>
+          <div class="st-lib-list" id="st-gaps-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../src/blog-studio.js?v=1" defer></script>
+</body>
+</html>

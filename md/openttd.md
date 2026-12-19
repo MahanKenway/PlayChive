@@ -1,12 +1,12 @@
 # Play OpenTTD Online Free in Your Browser | PLAYCHIVE
 
-> A complete transport-strategy game in its own OpenTTD WebAssembly runtime. Free to play in your browser, no install or account.
+> Build sprawling rail empires, busy bus routes, ports and airports from scratch—outsmarting terrain, towns. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/openttd.html
 
 ## About OpenTTD
 
-A complete transport-strategy game in its own OpenTTD WebAssembly runtime. It bundles the free OpenGFX graphics, OpenSFX effects and OpenMSX music sets, keeps saves in the browser, includes PSP-style touch controls and never asks the player to upload Transport Tycoon Deluxe files.
+Build sprawling rail empires, busy bus routes, ports and airports from scratch—outsmarting terrain, towns and timetables at your own pace.
 
 - **Genre:** Strategy
 - **Developer:** OpenTTD project / OpenGFX / OpenSFX / OpenMSX
@@ -36,9 +36,9 @@ OpenTTD is developed by OpenTTD project / OpenGFX / OpenSFX / OpenMSX. License a
 ### More playable games on PLAYCHIVE
 
 - [FreeRCT](https://playchive.ir/freerct.html) (Strategy)
+- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
 - [Neverball](https://playchive.ir/neverball.html) (Experimental)
 - [Armawebtron](https://playchive.ir/armawebtron.html) (Arcade)
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
-- [Starter Kit Racing](https://playchive.ir/starter-kit-racing.html) (3D Racing)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

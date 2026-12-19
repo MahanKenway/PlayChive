@@ -20,25 +20,25 @@
  * ─────────────────────────────────────────────────────────────────
  */
 
-import { DoomEngine }   from './engine/DoomEngine.js?v=retroplay-20261109-r3';
-import { WadLoader }    from './WadLoader.js?v=retroplay-20261109-r3';
-import { EventBus }     from './EventBus.js?v=retroplay-20261109-r3';
-import { CatalogController } from './catalog.js?v=playchive-ikol-2';
-import { initVisualEffects, prepareVisualQuality } from './visual-effects.js?v=retroplay-20260822-r2';
-import { initTheme } from './theme.js?v=retroplay-20260822-r1';
-import { initRetroAudio } from './retro-audio.js?v=retroplay-20260822-r1';
-import { initOfflinePack } from './offline-pack.js?v=playchive-offline-v3';
-import { initHeader } from './header-fx.js?v=pc-header-2';
-import { initI18n } from './i18n.js?v=1';
-import { initIkolUI } from './ikol-ui.js?v=playchive-ikol-1';
-import { loadSettings, saveSettings, profileIdFor, listSaveSlots, exportSaveBundle, importSaveBundle } from './persistence.js?v=retroplay-20261109-r3';
+import { DoomEngine }   from './engine/DoomEngine.js';
+import { WadLoader }    from './WadLoader.js';
+import { EventBus }     from './EventBus.js';
+import { CatalogController } from './catalog.js';
+import { initVisualEffects, prepareVisualQuality } from './visual-effects.js';
+import { initTheme } from './theme.js';
+import { initRetroAudio } from './retro-audio.js';
+import { initOfflinePack } from './offline-pack.js';
+import { initHeader } from './header-fx.js';
+import { initI18n, t } from './i18n.js';
+import { initIkolUI } from './ikol-ui.js';
+import { loadSettings, saveSettings, profileIdFor, listSaveSlots, exportSaveBundle, importSaveBundle } from './persistence.js';
 import {
   LoadingScreen,
   HUD,
   PauseMenu,
   MobileControls,
   sleep,
-}                       from './ui.js?v=retroplay-20261109-r3';
+}                       from './ui.js';
 
 // ── Config ────────────────────────────────────────────────────────
 const CONFIG = {
@@ -171,6 +171,7 @@ function wireWadPicker() {
   // Option C: drag-and-drop (also supports multiple files at once)
   const dropZone = document.getElementById('wad-drop-zone');
   document.body.addEventListener('dragover', (e) => {
+    if (document.querySelector('dialog[open]')) return;
     e.preventDefault();
     dropZone?.classList.add('drag-over');
   });
@@ -178,6 +179,7 @@ function wireWadPicker() {
     dropZone?.classList.remove('drag-over');
   });
   document.body.addEventListener('drop', async (e) => {
+    if (document.querySelector('dialog[open]')) return;
     e.preventDefault();
     dropZone?.classList.remove('drag-over');
     const files = Array.from(e.dataTransfer?.files ?? []);
@@ -505,12 +507,17 @@ function wireSettingsPanel() {
   });
   document.getElementById('save-import')?.addEventListener('change', async (event) => {
     const file = event.target.files?.[0];
+    const errEl = document.getElementById('save-import-error');
+    if (errEl) { errEl.textContent = ''; errEl.hidden = true; }
     if (!file || !activeSaveProfile) return;
     try {
       const result = importSaveBundle(await file.text(), activeSaveProfile);
       renderSaveSlots(result.profileId);
     } catch (error) {
-      alert(error.message ?? 'Save import failed.');
+      if (errEl) {
+        errEl.textContent = t(error?.message || 'Save import failed.');
+        errEl.hidden = false;
+      }
     } finally {
       event.target.value = '';
     }

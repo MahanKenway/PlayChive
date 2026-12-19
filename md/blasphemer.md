@@ -1,12 +1,12 @@
 # Play Blasphemer Online Free in Your Browser | PLAYCHIVE
 
-> A complete free dark-fantasy shooter running through Chocolate Heretic in its own WebAssembly module. Free to play in your browser, no install or account.
+> Trade laser rifles for enchanted gauntlets and crossbows in this gothic dark-fantasy shooter running locally. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/blasphemer.html
 
 ## About Blasphemer
 
-A complete free dark-fantasy shooter running through Chocolate Heretic in its own WebAssembly module. It bundles the Blasphemer IWAD, starts with no player upload or external game download, keeps configuration and saves in the browser, and provides fullscreen plus PSP-style touch controls.
+Trade laser rifles for enchanted gauntlets and crossbows in this gothic dark-fantasy shooter running locally through Chocolate Heretic.
 
 - **Genre:** Fantasy shooter
 - **Developer:** Blasphemer project / Chocolate Heretic

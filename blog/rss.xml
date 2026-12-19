@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>PLAYCHIVE Journal (EN)</title>
+  <link>https://playchive.ir/blog/</link>
+  <atom:link href="https://playchive.ir/blog/rss.xml" rel="self" type="application/rss+xml"/>
+  <language>en</language>
+  <description>Guides, comparisons and engine notes from PLAYCHIVE.</description>
+  <item>
+    <title>Best Free Open-Source Browser Games With No Download</title>
+    <link>https://playchive.ir/blog/open-source-browser-games-no-download/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/open-source-browser-games-no-download/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Guides</category>
+    <description>A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero installs, zero accounts, zero ads.</description>
+  </item>
+  <item>
+    <title>OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?</title>
+    <link>https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Comparisons</category>
+    <description>Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick the right browser strategy game first.</description>
+  </item>
+  <item>
+    <title>Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics</title>
+    <link>https://playchive.ir/blog/tailuge-billiards-physics-guide/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/tailuge-billiards-physics-guide/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Guides</category>
+    <description>Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip spin, speed control, and position play.</description>
+  </item>
+  <item>
+    <title>How WebAssembly Runs Classic C and C++ Games Inside Your Browser</title>
+    <link>https://playchive.ir/blog/how-webassembly-runs-classic-engines/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/how-webassembly-runs-classic-engines/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Architecture</category>
+    <description>A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL into fast, sandboxed WebAssembly browser runtimes.</description>
+  </item>
+</channel>
+</rss>

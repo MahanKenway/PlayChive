@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#e7e6e0" />
+  <script>(function(){try{var t=localStorage.getItem('retroplay:theme');if(t!=='light'&&t!=='dark'){t='light'}document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#10140f':'#e7e6e0')}catch(e){}})();</script>
+  <script>if(location.hostname==='mahankenway.github.io'){location.replace('https://playchive.ir'+location.pathname.replace(/^\/PlayChive(?=\/|$)/,'')+location.search+location.hash)}</script>
+  <title>WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟</title>
+  <meta name="description" content="نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر." />
+  <link rel="canonical" href="https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+  <link rel="alternate" hreflang="en" href="https://playchive.ir/blog/how-webassembly-runs-classic-engines/" />
+  <link rel="alternate" hreflang="fa" href="https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/" />
+  <link rel="alternate" hreflang="x-default" href="https://playchive.ir/blog/how-webassembly-runs-classic-engines/" />
+  <link rel="alternate" type="application/rss+xml" title="PLAYCHIVE Journal (FA)" href="https://playchive.ir/fa/blog/rss.xml" />
+  <link rel="alternate" type="application/feed+json" title="PLAYCHIVE Journal JSON (FA)" href="https://playchive.ir/fa/blog/feed.json" />
+  <link rel="icon" href="../../../assets/favicon.ico?v=gamecube-1" type="image/x-icon" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../assets/fonts/Vazirmatn-Regular.woff2" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../assets/fonts/Vazirmatn-Bold.woff2" />
+<meta property="og:type" content="article" />
+  <meta property="og:site_name" content="PLAYCHIVE" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:title" content="WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟" />
+  <meta property="og:description" content="نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر." />
+  <meta property="og:url" content="https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/" />
+  <meta property="og:image" content="https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟" />
+  <meta name="twitter:description" content="نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر." />
+  <meta name="twitter:image" content="https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png" />
+  <link rel="stylesheet" href="../../../styles/blog.css?v=2" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PLAYCHIVE",
+          "item": "https://playchive.ir/fa/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "وبلاگ",
+          "item": "https://playchive.ir/fa/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+          "item": "https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/#article",
+      "headline": "WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟",
+      "description": "نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر.",
+      "inLanguage": "fa",
+      "mainEntityOfPage": "https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/",
+      "url": "https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/",
+      "image": "https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png",
+      "datePublished": "2026-12-15T09:00:00Z",
+      "dateModified": "2026-12-18T09:00:00Z",
+      "wordCount": 309,
+      "timeRequired": "PT2M",
+      "articleSection": "معماری و فناوری",
+      "keywords": "webassembly, emscripten, موتور بازی, آرشیو",
+      "author": {
+        "@type": "Person",
+        "name": "ماهان توکلی",
+        "url": "https://github.com/MahanKenway"
+      },
+      "publisher": {
+        "@id": "https://playchive.ir/#org"
+      },
+      "about": [
+        {
+          "@type": "VideoGame",
+          "@id": "https://playchive.ir/blasphemer.html#game",
+          "name": "Blasphemer"
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://playchive.ir/cdogs.html#game",
+          "name": "C-Dogs SDL"
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://playchive.ir/freedink.html#game",
+          "name": "GNU FreeDink"
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://playchive.ir/openttd.html#game",
+          "name": "OpenTTD"
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://playchive.ir/librequake.html#game",
+          "name": "LibreQuake"
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://playchive.ir/ecwolf.html#game",
+          "name": "ECWolf"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا PLAYCHIVE یک سرویس کلود گیمینگ است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نه. هیچ سرور دوری تصویر را استریم نمی‌کند. مرورگرت فایل‌های استاتیک WebAssembly را می‌گیرد و بازی را مستقیم روی دستگاه خودت اجرا می‌کند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا بازی‌های WebAssembly به فایل‌های شخصی من دسترسی دارند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر. همه‌چیز داخل سندباکس مرورگر اجرا می‌شود و حتی فایل‌های WAD که خودت انتخاب می‌کنی فقط در حافظهٔ موقت همان نشست می‌مانند."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="b-is-article">
+  <div class="b-progress" aria-hidden="true"><i id="blog-progress-bar"></i></div>
+  <header class="b-header">
+  <div class="b-header-inner">
+    <a class="b-brand" href="../../../fa/" aria-label="PLAYCHIVE Home">
+      <span class="b-wordmark"><span>PLAY</span><em>CHIVE</em></span>
+      <small>مجلهٔ PLAYCHIVE</small>
+    </a>
+    <nav class="b-nav" aria-label="ناوبری اصلی">
+      <a href="../../../fa/">بازی‌ها</a>
+      <a href="../../../fa/blog/" class="is-active" aria-current="page">وبلاگ</a>
+      <a href="../../../about/">درباره</a>
+    </nav>
+    <div class="b-tools">
+      <a class="b-rss" href="../../../fa/blog/rss.xml" aria-label="RSS Feed">RSS</a>
+      <div class="b-lang" dir="ltr" role="group" aria-label="Language">
+        <a href="../../../blog/how-webassembly-runs-classic-engines/" class="" hreflang="en" lang="en">EN</a>
+        <a href="../../../fa/blog/" class="is-active" hreflang="fa" lang="fa">فا</a>
+      </div>
+      <button type="button" class="b-theme-btn" id="blog-theme-toggle" aria-label="تغییر تم" title="تغییر تم">
+        <span class="b-theme-dot" aria-hidden="true"></span>
+        <span class="b-theme-label" data-label-light="روشن" data-label-dark="تیره">روشن</span>
+      </button>
+    </div>
+  </div>
+</header>
+  <main class="b-main">
+    <article class="b-article-shell">
+  <nav class="b-breadcrumb" aria-label="Breadcrumb">
+    <a href="../../../fa/">PLAYCHIVE</a>
+    <span aria-hidden="true">/</span>
+    <a href="../../../fa/blog/">وبلاگ</a>
+    <span aria-hidden="true">/</span>
+    <span>معماری و فناوری</span>
+  </nav>
+  <header class="b-article-head">
+    <p class="b-meta">
+      <span class="b-meta-accent">معماری و فناوری</span>
+      <span aria-hidden="true">·</span>
+      <time datetime="2026-12-15">۱۵ دسامبر ۲۰۲۶</time> · به‌روزرسانی ۱۸ دسامبر ۲۰۲۶
+      <span aria-hidden="true">·</span>
+      <span>۲ دقیقه مطالعه</span>
+    </p>
+    <h1>WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟</h1>
+    <p class="b-standfirst">بدون پلاگین، بدون نصب و بدون سرور استریم ویدیو؛ ببین کدهای C و C++ دههٔ ۹۰ چطور مستقیم روی پردازندهٔ دستگاه خودت و داخل یک تب مرورگر اجرا می‌شوند.</p>
+    <div class="b-byline">
+      <div class="b-byline-left">
+        <span class="b-monogram" aria-hidden="true">MT</span>
+        <div>
+          <strong><a href="https://github.com/MahanKenway" target="_blank" rel="noopener noreferrer">ماهان توکلی</a></strong>
+        </div>
+      </div>
+      <div class="b-byline-actions">
+        <a class="b-alt-link" href="../../../blog/how-webassembly-runs-classic-engines/" hreflang="en">English version</a>
+        <button type="button" class="b-copy-btn" data-copy-url="https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/" data-copied-text="کپی شد!">کپی لینک</button>
+        <button type="button" class="b-tool-btn b-print-btn">چاپ</button>
+      </div>
+    </div>
+  </header>
+  <figure class="b-hero-figure"><div class="b-hero-mosaic b-hero-mosaic-3"><a class="b-hero-tile" href="../../../blasphemer.html" title="Blasphemer"><img src="../../../assets/screenshots/blasphemer-runtime.webp" alt="Blasphemer screenshot" loading="eager" /></a><a class="b-hero-tile" href="../../../cdogs.html" title="C-Dogs SDL"><img src="../../../assets/screenshots/cdogs-sdl-browser.webp" alt="C-Dogs SDL screenshot" loading="eager" /></a><a class="b-hero-tile" href="../../../freedink.html" title="GNU FreeDink"><img src="../../../assets/screenshots/freedink-runtime.webp" alt="GNU FreeDink screenshot" loading="eager" /></a></div><figcaption class="b-hero-caption"><span>Blasphemer · C-Dogs SDL · GNU FreeDink</span><span>برای اجرای مستقیم روی تصویر کلیک کن</span></figcaption></figure>
+  <section class="b-takeaway" aria-label="خلاصهٔ سریع"><p class="b-takeaway-label">خلاصهٔ سریع</p><p class="b-takeaway-text">برعکس گیمینگ ابری که ویدیو را از سرور دور استریم می‌کند، WebAssembly خودِ کد واقعی C و C++ بازی را به‌صورت محلی و امن روی دستگاه خودت داخل سندباکس مرورگر اجرا می‌کند.</p></section>
+  <div class="b-article-grid">
+    <div class="b-prose">
+      <p>وقتی کسی برای اولین بار <strong>LibreQuake</strong> یا <strong>OpenTTD</strong> را داخل مرورگر باز می‌کند، معمولاً فکر می‌کند یک سرور قوی دارد ویدیوی بازی را زنده استریم می‌کند. در <strong>PLAYCHIVE</strong> اما قضیه کاملاً فرق دارد: این خودِ گوشی یا لپ‌تاپ توست که موتور واقعی C یا C++ بازی را مستقیم اجرا می‌کند.</p>
+<h2 id="تفاوت-گیمینگ-ابری-با-webassembly">تفاوت گیمینگ ابری با WebAssembly<a class="heading-anchor" href="#تفاوت-گیمینگ-ابری-با-webassembly" aria-label="Link to section">#</a></h2>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>ویژگی</th><th>استریم ابری (Cloud)</th><th>WebAssembly (در PLAYCHIVE)</th></tr></thead><tbody><tr><td>محل اجرای کد</td><td>کارت گرافیک سرور دور</td><td>سندباکس مرورگر خودت</td></tr><tr><td>تأخیر ورودی</td><td>وابسته به پینگ اینترنت</td><td>پاسخ آنی و محلی</td></tr><tr><td>اجرای آفلاین</td><td>غیرممکن</td><td>شدنی با بستهٔ آفلاین</td></tr><tr><td>حریم خصوصی</td><td>معمولاً نیازمند حساب</td><td>بدون حساب و ذخیرهٔ محلی</td></tr></tbody></table></div>
+<h2 id="emscripten-دقیقاً-چه-کاری-انجام-میدهد؟">Emscripten دقیقاً چه کاری انجام می‌دهد؟<a class="heading-anchor" href="#emscripten-دقیقاً-چه-کاری-انجام-میدهد؟" aria-label="Link to section">#</a></h2>
+<p>بیشتر موتورهای متن‌باز قدیمی با زبان <strong>C/C++</strong> و کتابخانهٔ <strong>SDL</strong> نوشته شده‌اند. ابزار <strong>Emscripten</strong> همان سورس‌کد را به فایل باینری فشردهٔ <code>.wasm</code> و یک پل کوچک جاوااسکریپت ترجمه می‌کند:</p>
+<ol class="blog-list blog-list-ordered"><li><strong>گرافیک:</strong> رندرهای قدیمی یا OpenGL روی <strong>Canvas 2D</strong> و <strong>WebGL / WebGL2</strong> نگاشت می‌شوند.</li><li><strong>صدا:</strong> بافرهای صوتی مستقیم به <strong>Web Audio API</strong> مرورگر می‌رسند.</li><li><strong>فایل‌سیستم:</strong> موتور بازی فایل‌ها را از یک حافظهٔ مجازی داخل رم می‌خواند و سیوها داخل <code>IndexedDB</code> مرورگرت می‌ماند.</li><li><strong>کنترل‌ها:</strong> کیبورد، ماوس، دکمه‌های لمسی و دستهٔ بازی به ورودی استاندارد موتور تبدیل می‌شوند.</li></ol>
+<aside class="blog-game-embed" data-game-id="cdogs-sdl"><div class="blog-game-media"><img src="../../../assets/screenshots/cdogs-sdl-browser.webp" alt="C-Dogs SDL" loading="lazy" decoding="async" /></div><div class="blog-game-body"><p class="blog-game-kicker">Action<span aria-hidden="true"> · </span>GPL-2.0 engine · free upstream game data · attribution retained</p><h3 class="blog-game-title">C-Dogs SDL</h3><p class="blog-game-desc">درها را بشکن و میان باران گلوله بدو؛ اکشن کلاسیک از نمای بالا با کمپین‌های متنوع، دوئل و پشتیبانی کامل از دسته و لمس.</p><div class="blog-game-actions"><a class="retro-button retro-button-primary retro-button-compact" href="../../../cdogs.html">اجرای بازی <span aria-hidden="true">↗</span></a></div></div></aside>
+<aside class="blog-game-embed" data-game-id="blasphemer"><div class="blog-game-media"><img src="../../../assets/screenshots/blasphemer-runtime.webp" alt="Blasphemer" loading="lazy" decoding="async" /></div><div class="blog-game-body"><p class="blog-game-kicker">Fantasy shooter<span aria-hidden="true"> · </span>GPL-2.0-or-later engine and game data · notices retained</p><h3 class="blog-game-title">Blasphemer</h3><p class="blog-game-desc">تفنگ را زمین بگذار و با کمان و جادوی کهن وارد یک شوتر فانتزی تاریک شو؛ کامل و آماده روی موتور Chocolate Heretic.</p><div class="blog-game-actions"><a class="retro-button retro-button-primary retro-button-compact" href="../../../blasphemer.html">اجرای بازی <span aria-hidden="true">↗</span></a></div></div></aside>
+<h2 id="چرا-این-معماری-برای-حفظ-بازیها-مهم-است؟">چرا این معماری برای حفظ بازی‌ها مهم است؟<a class="heading-anchor" href="#چرا-این-معماری-برای-حفظ-بازیها-مهم-است؟" aria-label="Link to section">#</a></h2>
+<p>سرورها و سرویس‌های استریم بالاخره یک روز خاموش می‌شوند، اما یک اجراگر WebAssembly فقط چند فایل استاتیک است. به همین دلیل تمام بازی‌های همراه PLAYCHIVE قابل آرشیو شدن هستند و با بستهٔ آفلاین می‌توان حتی با اینترنت ضعیف هم سراغشان رفت.</p>
+<aside class="blog-game-embed" data-game-id="ecwolf"><div class="blog-game-media"><img src="../../../assets/screenshots/ecwolf-runtime.webp" alt="ECWolf" loading="lazy" decoding="async" /></div><div class="blog-game-body"><p class="blog-game-kicker">Action<span aria-hidden="true"> · </span>GPL engine resources · 1992 Shareware Ep. 1 (.wl1) with VENDOR.DOC</p><h3 class="blog-game-title">ECWolf</h3><p class="blog-game-desc">اپیزود اول شیرور Wolfenstein 3D همین‌جا آمادهٔ بازی است؛ اگر فایل قانونی .wl6 یا .sod خودت را هم داری محلی بارگذاری کن.</p><div class="blog-game-actions"><a class="retro-button retro-button-primary retro-button-compact" href="../../../ecwolf.html">اجرای بازی <span aria-hidden="true">↗</span></a></div></div></aside>
+<h2 id="جدا-نگه-داشتن-اجراگرها-از-صفحهٔ-اصلی">جدا نگه داشتن اجراگرها از صفحهٔ اصلی<a class="heading-anchor" href="#جدا-نگه-داشتن-اجراگرها-از-صفحهٔ-اصلی" aria-label="Link to section">#</a></h2>
+<p>برای اینکه کاتالوگ سایت سبک و سریع بماند، هیچ موتور بازی‌ای تا وقتی دکمهٔ <strong>اجرا</strong> را نزنی دانلود نمی‌شود. هر بازی مثل <strong>GNU FreeDink</strong> یا <strong>OpenTTD</strong> در صفحهٔ ایزولهٔ خودش بارگذاری می‌شود.</p>
+<aside class="blog-game-embed" data-game-id="gnu-freedink"><div class="blog-game-media"><img src="../../../assets/screenshots/freedink-runtime.webp" alt="GNU FreeDink" loading="lazy" decoding="async" /></div><div class="blog-game-body"><p class="blog-game-kicker">Exploration<span aria-hidden="true"> · </span>GPLv3-or-later engine · official redistributable game data · notices retained</p><h3 class="blog-game-title">GNU FreeDink</h3><p class="blog-game-desc">با شمشیر و جادوی آتش وارد دنیای عجیب و پرشوخی Dink Smallwood شو؛ ماجراجویی دوبعدی کامل با ذخیرهٔ محلی.</p><div class="blog-game-actions"><a class="retro-button retro-button-primary retro-button-compact" href="../../../freedink.html">اجرای بازی <span aria-hidden="true">↗</span></a></div></div></aside>
+      <section class="b-faq" id="faq"><h2>پرسش‌های متداول</h2><details class="b-faq-item"><summary>آیا PLAYCHIVE یک سرویس کلود گیمینگ است؟</summary><p>نه. هیچ سرور دوری تصویر را استریم نمی‌کند. مرورگرت فایل‌های استاتیک WebAssembly را می‌گیرد و بازی را مستقیم روی دستگاه خودت اجرا می‌کند.</p></details><details class="b-faq-item"><summary>آیا بازی‌های WebAssembly به فایل‌های شخصی من دسترسی دارند؟</summary><p>خیر. همه‌چیز داخل سندباکس مرورگر اجرا می‌شود و حتی فایل‌های WAD که خودت انتخاب می‌کنی فقط در حافظهٔ موقت همان نشست می‌مانند.</p></details></section>
+      <section class="b-sources"><h2>منابع و مراجع</h2><ul><li><a href="https://webassembly.org/" target="_blank" rel="noopener noreferrer">مستندات رسمی WebAssembly ↗</a></li><li><a href="https://emscripten.org/" target="_blank" rel="noopener noreferrer">ابزارکامپایلر Emscripten ↗</a></li><li><a href="https://github.com/MahanKenway/PlayChive" target="_blank" rel="noopener noreferrer">مخزن سورس PLAYCHIVE ↗</a></li></ul></section>
+      <p class="b-tags"><span>#webassembly</span><span aria-hidden="true"> · </span><span>#emscripten</span><span aria-hidden="true"> · </span><span>#موتور بازی</span><span aria-hidden="true"> · </span><span>#آرشیو</span></p>
+      <div class="b-author-card">
+        <span class="b-monogram" aria-hidden="true">MT</span>
+        <div>
+          <strong>ماهان توکلی</strong>
+          <p>سازندهٔ PLAYCHIVE — گردآورندهٔ بازی‌های کلاسیک و متن‌باز قابل‌اجرا روی مرورگر، بدون نصب و بدون تبلیغ.</p>
+        </div>
+      </div>
+      <nav class="b-post-nav" aria-label="مقاله‌های مجاور"><div></div><a class="is-next" href="../../../fa/blog/tailuge-billiards-physics-guide/"><small>مقالهٔ بعدی ←</small><strong>راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند</strong></a></nav>
+      <p class="b-back-wrap"><a class="b-back-link" href="../../../fa/blog/">→ همهٔ مقاله‌ها</a></p>
+    </div>
+    <aside class="b-sidebar">
+      <nav class="b-toc" aria-label="فهرست مطالب"><div class="b-toc-head"><p class="b-toc-title">فهرست مطالب</p><span class="b-toc-left" id="blog-read-left" data-total-minutes="2">۲ دقیقه باقی</span></div><ol><li><a href="#تفاوت-گیمینگ-ابری-با-webassembly">تفاوت گیمینگ ابری با WebAssembly</a></li><li><a href="#emscripten-دقیقاً-چه-کاری-انجام-میدهد؟">Emscripten دقیقاً چه کاری انجام می‌دهد؟</a></li><li><a href="#چرا-این-معماری-برای-حفظ-بازیها-مهم-است؟">چرا این معماری برای حفظ بازی‌ها مهم است؟</a></li><li><a href="#جدا-نگه-داشتن-اجراگرها-از-صفحهٔ-اصلی">جدا نگه داشتن اجراگرها از صفحهٔ اصلی</a></li></ol></nav>
+      <div class="b-side-box"><p class="b-toc-title" style="margin-bottom:10px">بازی‌های این مقاله</p><div class="b-side-games"><a class="b-side-game" href="../../../blasphemer.html"><img src="../../../assets/screenshots/blasphemer-runtime.webp" alt="" loading="lazy" /><span>Blasphemer</span></a><a class="b-side-game" href="../../../cdogs.html"><img src="../../../assets/screenshots/cdogs-sdl-browser.webp" alt="" loading="lazy" /><span>C-Dogs SDL</span></a><a class="b-side-game" href="../../../freedink.html"><img src="../../../assets/screenshots/freedink-runtime.webp" alt="" loading="lazy" /><span>GNU FreeDink</span></a><a class="b-side-game" href="../../../openttd.html"><img src="../../../assets/screenshots/openttd-runtime.webp" alt="" loading="lazy" /><span>OpenTTD</span></a></div></div>
+      <div class="b-side-box"><p class="b-toc-title" style="margin-bottom:10px">اندازهٔ متن</p><div class="b-scale-controls" role="group" aria-label="اندازهٔ متن"><button type="button" data-scale-step="down" aria-label="Decrease text size">A-</button><button type="button" data-scale-step="reset" aria-label="Reset text size">A</button><button type="button" data-scale-step="up" aria-label="Increase text size">A+</button></div></div>
+    </aside>
+  </div>
+  <section class="b-related"><h2>ادامهٔ مطالعه</h2><div class="b-related-grid"><a class="b-related-card" href="../../../fa/blog/open-source-browser-games-no-download/"><div class="b-related-media"><img src="../../../assets/screenshots/openttd-runtime.webp" alt="بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود" loading="lazy" /></div><div class="b-related-body"><span class="b-meta"><span class="b-meta-accent">راهنماها</span><span aria-hidden="true">·</span><span>۱۸ دسامبر ۲۰۲۶</span></span><h3>بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود</h3><p>از شبکه‌های پیچیدهٔ راه‌آهن در OpenTTD تا اکشن تخریب‌پذیر Space Huggers؛ فهرستی واقعی از جهان‌های متن‌باز که همین الان توی یک تب مرورگر باز می‌شوند.</p></div></a><a class="b-related-card" href="../../../fa/blog/openttd-vs-freerct-vs-micropolisjs/"><div class="b-related-media"><img src="../../../assets/screenshots/openttd-runtime.webp" alt="مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟" loading="lazy" /></div><div class="b-related-body"><span class="b-meta"><span class="b-meta-accent">مقایسه‌ها</span><span aria-hidden="true">·</span><span>۱۷ دسامبر ۲۰۲۶</span></span><h3>مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟</h3><p>هر سه بازی روی مرورگر یک دنیای زنده می‌سازند، ولی هر کدام ذهنیت متفاوتی می‌طلبند. قبل از کشیدن اولین ریل یا ترن هوایی، ببین کدام بیشتر به سلیقهٔ تو می‌خورد.</p></div></a><a class="b-related-card" href="../../../fa/blog/tailuge-billiards-physics-guide/"><div class="b-related-media"><img src="../../../assets/screenshots/billiards-runtime.webp" alt="راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند" loading="lazy" /></div><div class="b-related-body"><span class="b-meta"><span class="b-meta-accent">راهنماها</span><span aria-hidden="true">·</span><span>۱۶ دسامبر ۲۰۲۶</span></span><h3>راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند</h3><p>در بیلیارد واقعی ضربهٔ محکم برنده نمی‌شود؛ کنترل سرعت و شناخت دقیق مسیر برگشت توپ سفید مهم‌تر است. این راهنما کمک می‌کند توی Tailuge Billiards دقیق‌تر بازی کنی.</p></div></a></div></section>
+</article>
+  </main>
+  <footer class="b-footer">
+  <div class="b-footer-inner">
+    <span>PLAYCHIVE — بازی‌ها و اجراگرها متعلق به سازندگان اصلی‌شان هستند.</span>
+    <div class="b-footer-links">
+      <a href="../../../fa/">هاب بازی‌ها</a>
+      <a href="../../../fa/blog/">وبلاگ</a>
+      <a href="../../../fa/blog/rss.xml">RSS</a>
+      <a href="../../../fa/blog/feed.json">JSON Feed</a>
+      <a href="../../../llms-blog.txt">llms-blog.txt</a>
+      <a href="../../../blog/studio/">استودیو</a>
+      <a href="../../../about/">درباره</a>
+      <a href="../../../privacy/">حریم خصوصی</a>
+    </div>
+  </div>
+</footer>
+  <script src="../../../src/blog.js?v=2" defer></script>
+</body>
+</html>

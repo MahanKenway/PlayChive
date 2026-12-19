@@ -1,12 +1,12 @@
 # Play Digger Remastered Online Free in Your Browser | PLAYCHIVE
 
-> A fully local SDL2/WebAssembly build of the remastered 1983 digging-action classic. Free to play in your browser, no install or account.
+> Carve underground shafts for emeralds, drop heavy gold bags on pursuing Hobbins and grab cherries before. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/digger.html
 
 ## About Digger Remastered
 
-A fully local SDL2/WebAssembly build of the remastered 1983 digging-action classic. Collect emeralds, manage falling gold bags and escape Hobbins with keyboard, gamepad or PSP-style touch controls—without an upload or external game service.
+Carve underground shafts for emeralds, drop heavy gold bags on pursuing Hobbins and grab cherries before time runs out.
 
 - **Genre:** Action
 - **Developer:** Digger Remastered contributors
@@ -38,7 +38,7 @@ Digger Remastered is developed by Digger Remastered contributors. License and at
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
 - [LibreQuake](https://playchive.ir/librequake.html) (Action)
-- [ECWolf](https://playchive.ir/ecwolf.html) (Action)
-- [Pacman](https://playchive.ir/pacman.html) (Arcade)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
+- [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

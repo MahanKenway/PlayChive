@@ -1,0 +1,34 @@
+:root {
+  --wood-base: #4a3322;
+  --wood-dark: #3d2b1f;
+  --wood-edge: #2a1c12;
+  --wood-warm: 255 231 196;
+  --wood-hi: rgb(var(--wood-warm) / 22%);
+  --wood-rim: rgb(var(--wood-warm) / 14%);
+  --wood-rim-dim: rgb(var(--wood-warm) / 10%);
+  --wood-shade: rgb(0 0 0 / 55%);
+  --wood-lit: #c48e64;
+  --steel-rim: #d4cfc4;
+  --steel-lit: #c2bdb4;
+  --steel-lit-hover: #cdc8bf;
+  --steel-face: #a5a099;
+  --steel-shade: #928d86;
+  --wood-sheen: linear-gradient(
+    180deg,
+    rgb(var(--wood-warm) / 14%) 0%,
+    rgb(var(--wood-warm) / 3%) 22%,
+    rgb(0 0 0 / 0%) 50%,
+    rgb(0 0 0 / 22%) 100%
+  );
+  --wood-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Cfilter id='n' x='0' y='0'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.045' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.08 0 0 0 0 0.05 0 0 0 0 0.02 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+}
+
+.wood-texture {
+  background-color: var(--wood-base);
+  background-image: var(--wood-sheen), var(--wood-grain);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  box-shadow:
+    inset 0 1px 0 var(--wood-hi),
+    inset 0 -10px 14px -10px var(--wood-shade);
+}

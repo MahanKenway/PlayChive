@@ -1,12 +1,12 @@
 # Play Astray Online Free in Your Browser | PLAYCHIVE
 
-> A complete existing WebGL physics-maze game, bundled from the Astray project. Free to play in your browser, no install or account.
+> Guide a heavy steel ball through moody, torchlit brick labyrinths where every solved exit unlocks a deeper. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/astray.html
 
 ## About Astray
 
-A complete existing WebGL physics-maze game, bundled from the Astray project. Roll a steel ball through dark three-dimensional brick labyrinths, build momentum around corners and reach an exit that generates the next, larger maze—fully local with keyboard, PSP touch controls, gamepad support and fullscreen, without an account, upload, server or external game data.
+Guide a heavy steel ball through moody, torchlit brick labyrinths where every solved exit unlocks a deeper procedural maze.
 
 - **Genre:** Physics Maze
 - **Developer:** wwwtyro / Astray contributors
@@ -35,10 +35,10 @@ Astray is developed by wwwtyro / Astray contributors. License and attribution: U
 
 ### More playable games on PLAYCHIVE
 
-- [Neon Rift](https://playchive.ir/neon-rift.html) (Racing)
-- [Obsidian Relay](https://playchive.ir/shadow-station.html) (Survival)
 - [HexGL](https://playchive.ir/hexgl.html) (Racing)
-- [Hextris](https://playchive.ir/hextris.html) (Arcade Puzzle)
-- [Saltline](https://playchive.ir/saltline.html) (First-Person Shooter)
+- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
+- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
+- [Tailuge Billiards](https://playchive.ir/billiards.html) (Sports)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

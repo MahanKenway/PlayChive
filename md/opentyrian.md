@@ -1,12 +1,12 @@
 # Play OpenTyrian2000 Online Free in Your Browser | PLAYCHIVE
 
-> An arcade vertical shooter running in its own OpenTyrian2000 WebAssembly module. Free to play in your browser, no install or account.
+> Pilot customizable starfighters through waves of alien fleets, upgrade shields and chase high scores in the. Free to play in your browser, no install or.
 
 Source: https://playchive.ir/opentyrian.html
 
 ## About OpenTyrian2000
 
-An arcade vertical shooter running in its own OpenTyrian2000 WebAssembly module. It bundles the project-documented freeware Tyrian 2000 data, persists saves inside the browser and provides PSP-style touch controls without sharing Doom’s WAD loader or game loop.
+Pilot customizable starfighters through waves of alien fleets, upgrade shields and chase high scores in the beloved 1999 arcade shmup.
 
 - **Genre:** Action
 - **Developer:** OpenTyrian2000 project
@@ -37,8 +37,8 @@ OpenTyrian2000 is developed by OpenTyrian2000 project. License and attribution: 
 
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
 - [LibreQuake](https://playchive.ir/librequake.html) (Action)
+- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
+- [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
-- [ECWolf](https://playchive.ir/ecwolf.html) (Action)
-- [OpenTTD](https://playchive.ir/openttd.html) (Strategy)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

@@ -1,12 +1,12 @@
 # Play TuxRacer.js Online Free in Your Browser | PLAYCHIVE
 
-> A complete existing open-source 3D downhill racer, bundled from the TuxRacer.js project with its penguin. Free to play in your browser, no install or account.
+> Carve down twenty snow-packed alpine slopes on your belly as Tux, threading slalom flags and snatching. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/tuxracer.html
 
 ## About TuxRacer.js
 
-A complete existing open-source 3D downhill racer, bundled from the TuxRacer.js project with its penguin, snow courses, music and sound. Race for the finish, collect herring and switch among twenty local courses with keyboard, the game’s touch joystick, PLAYCHIVE PSP controls, gamepad support and fullscreen—no upload, account or external game data required.
+Carve down twenty snow-packed alpine slopes on your belly as Tux, threading slalom flags and snatching herring along the way.
 
 - **Genre:** Racing
 - **Developer:** Jan Ebbe / Extreme Tux Racer & Tux Racer contributors
@@ -35,10 +35,10 @@ TuxRacer.js is developed by Jan Ebbe / Extreme Tux Racer & Tux Racer contributor
 
 ### More playable games on PLAYCHIVE
 
-- [Neon Rift](https://playchive.ir/neon-rift.html) (Racing)
 - [HexGL](https://playchive.ir/hexgl.html) (Racing)
 - [Starter Kit Racing](https://playchive.ir/starter-kit-racing.html) (3D Racing)
 - [Astray](https://playchive.ir/astray.html) (Physics Maze)
-- [Obsidian Relay](https://playchive.ir/shadow-station.html) (Survival)
+- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
+- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

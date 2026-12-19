@@ -1,3 +1,5 @@
+import { BLOG_BACKLINKS } from './blog-links.js';
+
 export const COLLECTIONS = [
   {
     id: 'freedoom-phase-1',
@@ -13,7 +15,7 @@ export const COLLECTIONS = [
     artwork: 'assets/screenshots/freedoom-phase1.webp',
     artworkCredit: 'Screenshot: Freedoom project',
     source: 'assets/freedoom1.wad',
-    description: 'A complete, libre Doom-compatible campaign designed as an independent base game. Four episodes make it the natural starting point for classic mapsets.',
+    description: "Four full episodes of fast, libre shooter action built for the Doom engine. Grab your shotgun, clear hellish techbases and dive into classic mapmaking.",
     playable: true,
     featured: true,
   },
@@ -31,7 +33,7 @@ export const COLLECTIONS = [
     artwork: 'assets/screenshots/freedoom-phase2.webp',
     artworkCredit: 'Screenshot: Freedoom project',
     source: 'assets/freedoom2.wad',
-    description: 'A single 32-level campaign built for the Doom II ruleset, including the expanded monster roster and super shotgun used by many community mapsets.',
+    description: "Thirty-two relentless Doom II-ruleset levels packed with the super shotgun, tough demons and sprawling industrial citadels—ready as a standalone campaign or mapset base.",
     playable: true,
   },
   {
@@ -48,7 +50,7 @@ export const COLLECTIONS = [
     artwork: 'assets/screenshots/freedm.webp',
     artworkCredit: 'Screenshot: Freedoom project',
     source: 'assets/freedm.wad',
-    description: 'A libre 32-map deathmatch archive. PLAYCHIVE can launch the levels for local exploration, but it does not add bots, online play or matchmaking.',
+    description: "Thirty-two tight arena maps built for rapid Doom II skirmishes. Roam every corridor solo in the browser—no online lobbies or bots are added here.",
     playable: true,
     playLabel: 'Explore archive',
   },
@@ -67,7 +69,7 @@ export const COLLECTIONS = [
     artworkCredit: 'Gameplay screenshot: Hacx project / Dr Nostromo',
     source: ['assets/freedoom2.wad', 'assets/hacx.wad'],
     allowLayeredIwad: true,
-    description: 'A cyberpunk 21-level Doom-engine campaign. This runtime layers the bundled Hacx archive over its bundled Doom II-compatible base, under Hacx’s royalty-free, non-commercial distribution terms.',
+    description: "Battle rogue cybernetics across twenty-one neon-noir missions in this 1997 total conversion, layered cleanly over Freedoom Phase 2 under non-commercial terms.",
     playable: true,
   },
   {
@@ -83,7 +85,7 @@ export const COLLECTIONS = [
     license: 'GPL-2.0-or-later engine and game data · notices retained',
     artwork: 'assets/screenshots/blasphemer-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Blasphemer browser runtime',
-    description: 'A complete free dark-fantasy shooter running through Chocolate Heretic in its own WebAssembly module. It bundles the Blasphemer IWAD, starts with no player upload or external game download, keeps configuration and saves in the browser, and provides fullscreen plus PSP-style touch controls.',
+    description: "Trade laser rifles for enchanted gauntlets and crossbows in this gothic dark-fantasy shooter running locally through Chocolate Heretic.",
     playable: true,
     runtimePath: 'blasphemer.html',
     runtimeLabel: 'Launch Blasphemer',
@@ -102,7 +104,7 @@ export const COLLECTIONS = [
     license: 'GPL-2.0 engine · free upstream game data · attribution retained',
     artwork: 'assets/screenshots/cdogs-sdl-browser.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local C-Dogs SDL browser build',
-    description: 'A top-down retro action game running in its own C-Dogs SDL WebAssembly module. It includes the libre upstream campaign and dogfight data, has PSP-style mobile controls and never shares Doom’s WAD loader or game loop.',
+    description: "Kick down doors, dodge crossfire and blast through top-down retro campaigns and dogfight arenas with full controller and touch support.",
     playable: true,
     runtimePath: 'cdogs.html',
     runtimeLabel: 'Launch C-Dogs',
@@ -121,7 +123,7 @@ export const COLLECTIONS = [
     license: 'GPLv3-or-later engine · official redistributable game data · notices retained',
     artwork: 'assets/screenshots/freedink-runtime.webp',
     artworkCredit: 'Gameplay screenshot: Duskfire’s Blog / GNU FreeDink',
-    description: 'A complete libre 2D action-adventure running in its own GNU FreeDink WebAssembly module. It includes official FreeDink game data, keeps saves inside the browser and has PSP-style touch controls without sharing Doom’s WAD loader or game loop.',
+    description: "Step into Dink Smallwood’s chaotic boots—swing swords, roast critters with fireballs and explore an offbeat 2D world full of dry humor.",
     playable: true,
     runtimePath: 'freedink.html',
     runtimeLabel: 'Launch FreeDink',
@@ -140,7 +142,7 @@ export const COLLECTIONS = [
     license: 'GPLv2-or-later engine · project-documented freeware data · notices retained',
     artwork: 'assets/screenshots/opentyrian-runtime.webp',
     artworkCredit: 'Gameplay screenshot: OpenTyrian / LaunchBox Games Database',
-    description: 'An arcade vertical shooter running in its own OpenTyrian2000 WebAssembly module. It bundles the project-documented freeware Tyrian 2000 data, persists saves inside the browser and provides PSP-style touch controls without sharing Doom’s WAD loader or game loop.',
+    description: "Pilot customizable starfighters through waves of alien fleets, upgrade shields and chase high scores in the beloved 1999 arcade shmup.",
     playable: true,
     runtimePath: 'opentyrian.html',
     runtimeLabel: 'Launch OpenTyrian',
@@ -159,7 +161,7 @@ export const COLLECTIONS = [
     license: 'GPL engine lineage · LibreQuake free game data · notices retained',
     artwork: 'assets/screenshots/librequake-runtime.webp',
     artworkCredit: 'Gameplay screenshot: LibreQuake project / Flathub',
-    description: 'A first-person action campaign using the classic Quake engine in its own Qwasm WebAssembly module. It bundles independent LibreQuake Lite data, keeps saves in the browser and has PSP-style touch controls without using original Quake assets or sharing Doom’s WAD loader and game loop.',
+    description: "Leap through brutalist Gothic vaults and slipgates in a fast 3D shooter built from scratch for classic Quake-engine physics.",
     playable: true,
     runtimePath: 'librequake.html',
     runtimeLabel: 'Launch LibreQuake',
@@ -178,7 +180,7 @@ export const COLLECTIONS = [
     license: 'GPL-2.0 engine + OpenGFX/OpenMSX · OpenSFX attribution notice retained',
     artwork: 'assets/screenshots/openttd-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local OpenTTD browser runtime',
-    description: 'A complete transport-strategy game in its own OpenTTD WebAssembly runtime. It bundles the free OpenGFX graphics, OpenSFX effects and OpenMSX music sets, keeps saves in the browser, includes PSP-style touch controls and never asks the player to upload Transport Tycoon Deluxe files.',
+    description: "Build sprawling rail empires, busy bus routes, ports and airports from scratch—outsmarting terrain, towns and timetables at your own pace.",
     playable: true,
     runtimePath: 'openttd.html',
     runtimeLabel: 'Launch OpenTTD',
@@ -197,7 +199,7 @@ export const COLLECTIONS = [
     license: 'GPL-2.0-only engine and clean-room game data · notices retained',
     artwork: 'assets/screenshots/freerct-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local FreeRCT browser runtime',
-    description: 'A complete clean-room theme-park strategy game in its own FreeRCT WebAssembly runtime. It bundles its own libre graphics, rides, scenery and scenarios, keeps saves in the browser and offers PSP-style touch controls without asking players to upload RollerCoaster Tycoon or OpenRCT2 files.',
+    description: "Sketch winding roller coasters, place food stalls and keep thrill-seekers smiling in a clean-room theme-park builder packed with original rides.",
     playable: true,
     runtimePath: 'freerct.html',
     runtimeLabel: 'Launch FreeRCT',
@@ -216,7 +218,7 @@ export const COLLECTIONS = [
     license: 'GPLv2-or-later engine and base data · notices retained',
     artwork: 'assets/screenshots/neverball-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Neverball browser runtime',
-    description: 'A complete 3D physics-puzzle game in its own Neverball WebAssembly runtime. It bundles the libre base game and Easy level set, keeps saves in the browser, includes PSP-style touch controls and never asks the player to upload data or download a campaign.',
+    description: "Don’t steer the ball—tilt the entire 3D obstacle course beneath it to snag coins and beat the clock across floating sky tracks.",
     playable: true,
     runtimePath: 'neverball.html',
     runtimeLabel: 'Launch Neverball',
@@ -235,7 +237,7 @@ export const COLLECTIONS = [
     license: 'GPL-2.0-or-later code and retained upstream source / assets',
     artwork: 'assets/screenshots/armawebtron-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Armawebtron browser runtime',
-    description: 'A complete existing open-source 3D lightcycle arena game, bundled from the GPL Armawebtron browser project. It launches immediately into the official Classic local preset with three AI rivals, ten rounds, neon trails, browser-local configuration, PSP touch controls, gamepad support and fullscreen—no account, upload or network server required.',
+    description: "Carve glowing lightwalls at breakneck speed against three AI rivals across ten intense arena rounds—one wrong turn means derezzing.",
     playable: true,
     runtimePath: 'armawebtron.html',
     runtimeLabel: 'Launch Armawebtron',
@@ -254,7 +256,7 @@ export const COLLECTIONS = [
     license: 'GPL-2.0-only code and retained upstream credits / source',
     artwork: 'assets/screenshots/tuxracer-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local TuxRacer.js browser runtime',
-    description: 'A complete existing open-source 3D downhill racer, bundled from the TuxRacer.js project with its penguin, snow courses, music and sound. Race for the finish, collect herring and switch among twenty local courses with keyboard, the game’s touch joystick, PLAYCHIVE PSP controls, gamepad support and fullscreen—no upload, account or external game data required.',
+    description: "Carve down twenty snow-packed alpine slopes on your belly as Tux, threading slalom flags and snatching herring along the way.",
     playable: true,
     runtimePath: 'tuxracer.html',
     runtimeLabel: 'Launch TuxRacer.js',
@@ -273,7 +275,7 @@ export const COLLECTIONS = [
     license: 'MIT upstream source · Kenney CC0 glTF models · notices retained',
     artwork: 'assets/screenshots/starter-kit-racing-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Starter Kit Racing browser runtime',
-    description: 'A complete existing Three.js driving game from mrdoob’s Starter Kit Racing. Accelerate a physical truck around a fully local track with real glTF road, forest, tent and vehicle meshes, lighting, smoke trails and lap timing—fully local with keyboard, PSP touch controls, gamepad support and fullscreen, without an account, upload, server or remote playable content.',
+    description: "Floor a chunky rally truck around timber bends, dirt jumps and pine forests in mrdoob’s snappy Three.js time-trial playground.",
     playable: true,
     runtimePath: 'starter-kit-racing.html',
     runtimeLabel: 'Launch Starter Kit Racing',
@@ -292,49 +294,11 @@ export const COLLECTIONS = [
     license: 'Unlicense / public-domain upstream source · notices retained',
     artwork: 'assets/screenshots/astray-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Astray browser runtime',
-    description: 'A complete existing WebGL physics-maze game, bundled from the Astray project. Roll a steel ball through dark three-dimensional brick labyrinths, build momentum around corners and reach an exit that generates the next, larger maze—fully local with keyboard, PSP touch controls, gamepad support and fullscreen, without an account, upload, server or external game data.',
+    description: "Guide a heavy steel ball through moody, torchlit brick labyrinths where every solved exit unlocks a deeper procedural maze.",
     playable: true,
     runtimePath: 'astray.html',
     runtimeLabel: 'Launch Astray',
     catalogState: 'UPSTREAM OPEN-SOURCE RUNTIME',
-  },
-  {
-    id: 'neon-rift',
-    title: 'Neon Rift',
-    studio: 'PLAYCHIVE',
-    year: 'Original browser runtime',
-    format: 'Bundled independent runtime',
-    genre: 'Racing',
-    duration: 'Three-rift night race',
-    maps: 'Procedural low-poly signal route',
-    status: 'Free / bundled',
-    license: 'PLAYCHIVE original runtime · non-commercial platform deployment',
-    artwork: 'assets/screenshots/neon-rift-runtime.webp',
-    artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Neon Rift runtime',
-    description: 'An original low-poly 3D night racer built for PLAYCHIVE. Thread three escalating rifts, collect signal cores, protect your boost and clear the route with keyboard, PSP-style touch controls, gamepad support and fullscreen—no upload, account or external game data required.',
-    playable: true,
-    runtimePath: 'neon-rift.html',
-    runtimeLabel: 'Launch Neon Rift',
-    catalogState: 'INDEPENDENT RUNTIME',
-  },
-  {
-    id: 'obsidian-relay',
-    title: 'Obsidian Relay',
-    studio: 'PLAYCHIVE',
-    year: 'Original browser runtime',
-    format: 'Bundled OpenResident WebGL2/WASM runtime',
-    genre: 'Survival',
-    duration: 'Compact relay-station survival run',
-    maps: 'Original procedural deep-relay station',
-    status: 'Free / bundled',
-    license: 'PLAYCHIVE original gameplay and assets · OpenResident adapter source retained under BSD-2-Clause · non-commercial platform deployment',
-    artwork: 'assets/screenshots/obsidian-relay-runtime.webp',
-    artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Obsidian Relay browser runtime',
-    description: 'An original 3D survival-exploration game built through PLAYCHIVE’s OpenResident WebGL2/WebAssembly renderer path. Recover two signal cells, restore a stranded deep-sea relay and reach the emergency bulkhead while hostile echoes pursue you—fully bundled with keyboard, PSP-style touch controls, gamepad support and fullscreen.',
-    playable: true,
-    runtimePath: 'shadow-station.html',
-    runtimeLabel: 'Launch Obsidian Relay',
-    catalogState: 'ORIGINAL 3D RUNTIME',
   },
   {
     id: 'hexgl',
@@ -349,30 +313,106 @@ export const COLLECTIONS = [
     license: 'MIT root code · retained CC BY-NC / CC BY asset notices',
     artwork: 'assets/screenshots/hexgl-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local HexGL browser runtime',
-    description: 'A fast, futuristic 3D WebGL racer in its own fully local runtime. It bundles the Cityscape course, ship, texture, geometry and audio assets, launches straight into a race without uploads or external game data, and includes fullscreen, gamepad and PSP-style touch controls.',
+    description: "An anti-gravity WebGL racer on the Cityscape track—tight turns, boost pads and pure speed straight in your browser.",
     playable: true,
     runtimePath: 'hexgl.html',
     runtimeLabel: 'Launch HexGL',
     catalogState: 'INDEPENDENT RUNTIME',
   },
   {
-    id: 'hextris',
-    title: 'Hextris',
-    studio: 'Logan Engstrom, Garrett Finucane, Noah Moroze & Michael Yang',
-    year: 'Pinned HTML5 runtime',
+    id: 'micropolisjs',
+    title: 'micropolisJS',
+    studio: 'Graeme McCutcheon & contributors',
+    year: 'Open-source HTML5 port',
     format: 'Bundled independent runtime',
-    genre: 'Arcade Puzzle',
-    duration: 'Endless score run',
-    maps: 'Procedural color-block waves',
+    genre: 'Strategy',
+    duration: 'Open-ended city building',
+    maps: 'Procedural and preset city maps',
     status: 'Free / bundled',
-    license: 'GPL-3.0-or-later · source and notices retained',
-    artwork: 'assets/screenshots/hextris-runtime.webp',
-    artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Hextris browser runtime',
-    description: 'A fast arcade-puzzle game running as a complete local HTML5 runtime. Rotate the hexagonal ring, group matching colors and survive accelerating block waves from first load with keyboard, gamepad or PSP-style touch controls — no upload, account, advertising service or external game data required.',
+    license: 'GPLv3 code · Micropolis Public Name License trademark notice retained',
+    artwork: 'assets/screenshots/micropolis-runtime.webp',
+    artworkCredit: 'Gameplay screenshot: Micropolis (Wikimedia Commons / open-source project)',
+    description: "Zone neighborhoods, wire power plants, lay rail and try to keep your budget afloat through fires and disasters in this classic 1989 city-sim port.",
     playable: true,
-    runtimePath: 'hextris.html',
-    runtimeLabel: 'Launch Hextris',
-    catalogState: 'INDEPENDENT RUNTIME',
+    runtimePath: 'micropolis.html',
+    runtimeLabel: 'Launch micropolisJS',
+    catalogState: 'UPSTREAM OPEN-SOURCE RUNTIME',
+  },
+  {
+    id: 'heroine-dusk',
+    title: 'Heroine Dusk',
+    studio: 'Clint Bellanger · music by Yubatake',
+    year: 'v1.2 HTML5 RPG',
+    format: 'Bundled independent runtime',
+    genre: 'Exploration',
+    duration: 'Complete dungeon-crawl campaign',
+    maps: 'Overworld town and shadowed crypts',
+    status: 'Free / bundled',
+    license: 'GPLv3 code · CC-BY-SA 3.0 art · CC-BY 3.0 music · notices retained',
+    artwork: 'assets/screenshots/heroine-dusk-runtime.webp',
+    artworkCredit: 'Gameplay screenshot: Heroine Dusk official site (CC-BY-SA 3.0)',
+    description: "The sun hasn’t risen in days—step through crisp 16-color crypts, trade steel and spells with skeletons, and bring daylight back to the realm.",
+    playable: true,
+    runtimePath: 'heroine-dusk.html',
+    runtimeLabel: 'Launch Heroine Dusk',
+    catalogState: 'UPSTREAM OPEN-SOURCE RUNTIME',
+  },
+  {
+    id: 'space-huggers',
+    title: 'Space Huggers',
+    studio: 'Frank Force / KilledByAPixel',
+    year: 'js13kGames 2021 build',
+    format: 'Bundled independent runtime',
+    genre: 'Action',
+    duration: 'Endless procedural missions',
+    maps: 'Destructible alien outposts',
+    status: 'Free / bundled',
+    license: 'GPL-3.0 · source and notices retained',
+    artwork: 'assets/screenshots/space-huggers-runtime.webp',
+    artworkCredit: 'Gameplay screenshot: KilledByAPixel/SpaceHuggers repository',
+    description: "Kick off chain-reaction fires, blow craters through enemy bases and clear planets solo or with up to four local controllers on LittleJS.",
+    playable: true,
+    runtimePath: 'space-huggers.html',
+    runtimeLabel: 'Launch Space Huggers',
+    catalogState: 'UPSTREAM OPEN-SOURCE RUNTIME',
+  },
+  {
+    id: 'tailuge-billiards',
+    title: 'Tailuge Billiards',
+    studio: 'tailuge & contributors',
+    year: 'Pinned WebGL build',
+    format: 'Bundled independent runtime',
+    genre: 'Sports',
+    duration: '8-ball, 9-ball, snooker & carom',
+    maps: '3D pool, snooker and carom tables',
+    status: 'Free / bundled',
+    license: 'GPL-3.0 · source and notices retained',
+    artwork: 'assets/screenshots/billiards-runtime.webp',
+    artworkCredit: 'Gameplay screenshot: tailuge/billiards repository',
+    description: "Realistic 3D cue-sports physics right in the browser—line up 8-ball, 9-ball, snooker or three-cushion shots with true spin and cushion throw.",
+    playable: true,
+    runtimePath: 'billiards.html',
+    runtimeLabel: 'Launch Billiards',
+    catalogState: 'UPSTREAM OPEN-SOURCE RUNTIME',
+  },
+  {
+    id: 'radius-raid',
+    title: 'Radius Raid',
+    studio: 'Jack Rugile',
+    year: 'js13kGames 2013 build',
+    format: 'Bundled HTML5 runtime',
+    genre: 'Action',
+    duration: 'Endless wave survival',
+    maps: 'Layered parallax starfield arena',
+    status: 'Free / bundled',
+    license: 'MIT · credit and notice retained',
+    artwork: 'assets/screenshots/radius-raid-runtime.webp',
+    artworkCredit: 'Gameplay screenshot: Jack Rugile / Radius Raid',
+    description: "Weave through 13 relentless enemy types, stack five weapons and chase local high scores in this razor-sharp twin-stick space shooter.",
+    playable: true,
+    runtimePath: 'radius-raid.html',
+    runtimeLabel: 'Launch Radius Raid',
+    catalogState: 'UPSTREAM OPEN-SOURCE RUNTIME',
   },
   {
     id: 'saltline',
@@ -387,7 +427,7 @@ export const COLLECTIONS = [
     license: 'MIT · credit and notice retained',
     artwork: 'assets/screenshots/saltline-runtime.webp',
     artworkCredit: 'Title screen: PLAYCHIVE local Saltline browser runtime',
-    description: 'A browser first-person shooter set in a rainy container port. Cut three uplink relays while drones and robot dogs hunt you. Models, sounds and textures are generated in code, so the whole game runs from one local page with keyboard and mouse, no upload, account or external game data.',
+    description: "Cut three comms relays across a rain-swept container port while hunter drones and robo-hounds sweep the docks.",
     playable: true,
     runtimePath: 'saltline.html',
     runtimeLabel: 'Launch Saltline',
@@ -406,7 +446,7 @@ export const COLLECTIONS = [
     license: "Used with the author's permission \u00b7 credit retained",
     artwork: 'assets/screenshots/misremember-runtime.webp',
     artworkCredit: 'Title screen: PLAYCHIVE local Misremember browser runtime',
-    description: "A first-person narrative game set in a home that something has rebuilt from what you remember of it. Walk through the rooms, use what you find, and hold Space to close your eyes. The whole game, including its models and sound, runs from one local page with keyboard and mouse.",
+    description: "Explore a house stitched together from shifting memories—inspect familiar rooms, touch what remains and hold Space to shut your eyes.",
     playable: true,
     runtimePath: 'misremember.html',
     runtimeLabel: 'Launch Misremember',
@@ -425,7 +465,7 @@ export const COLLECTIONS = [
     license: "Used with the author's permission \u00b7 credit retained",
     artwork: 'assets/screenshots/undertow-runtime.webp',
     artworkCredit: 'Title screen: PLAYCHIVE local Undertow browser runtime',
-    description: "A harbour tug game in a night storm. Throttle and steer through the swell, hook onto a load, tow it while the rope strains, and answer the radio. It has chapters and a Storm Shift mode, and the whole game, including its models and sound, runs from one local page with keyboard and mouse.",
+    description: "Take the helm of a harbour tug in a howling night storm—hook heavy cargo, mind the towline tension and answer the radio.",
     playable: true,
     runtimePath: 'undertow.html',
     runtimeLabel: 'Launch Undertow',
@@ -444,7 +484,7 @@ export const COLLECTIONS = [
     license: "Used with the author's permission \u00b7 credit retained",
     artwork: 'assets/screenshots/emberhold-runtime.webp',
     artworkCredit: 'Title screen: PLAYCHIVE local Emberhold browser runtime',
-    description: "A dark-fantasy action game in a stone fortress. Fight with light and heavy attacks, roll, lock on to enemies, drink from your ember flask, and level up beside a lamp. It starts in a nameless cell, and the whole game, including its models and sound, runs from one local page with keyboard and mouse.",
+    description: "Wake in a forgotten cell, master parries, rolls and heavy strikes, and fight deeper through a brooding stone fortress.",
     playable: true,
     runtimePath: 'emberhold.html',
     runtimeLabel: 'Launch Emberhold',
@@ -463,7 +503,7 @@ export const COLLECTIONS = [
     license: "MIT \u00b7 source and notices retained",
     artwork: 'assets/screenshots/graveyard-shift-runtime.webp',
     artworkCredit: "Key art: Graveyard Shift by ethanplusai (MIT)",
-    description: "A round-based zombie survival shooter at a rain-soaked truck stop. Board up windows, earn points for every hit and kill, open new areas, buy guns off the wall and get the power back on while each round sends more and tougher zombies. It runs from one local page with keyboard and mouse, or with touch controls on a phone.",
+    description: "Hold out at a drenched roadside diner—board windows, buy wall weapons, restore power and survive escalating zombie waves.",
     playable: true,
     runtimePath: 'graveyard-shift.html',
     runtimeLabel: 'Launch Graveyard Shift',
@@ -482,7 +522,7 @@ export const COLLECTIONS = [
     license: 'GPL-2.0-or-later engine and included game data · notices retained',
     artwork: 'assets/screenshots/rocksndiamonds-runtime.webp',
     artworkCredit: "Gameplay screenshot: PLAYCHIVE local Rocks'n'Diamonds browser runtime",
-    description: 'A complete rock-and-gem action puzzle compiled from the official Rocks’n’Diamonds source. Dig, collect gems and evade hazards through the bundled classic level sets from first load with keyboard, gamepad or PSP-style touch controls — no upload, original game data or network service required.',
+    description: "Tunnel through soft dirt, scoop up sparkling gems and dodge tumbling boulders in the beloved arcade puzzle classic.",
     playable: true,
     runtimePath: 'rocksndiamonds.html',
     runtimeLabel: "Launch Rocks'n'Diamonds",
@@ -501,7 +541,7 @@ export const COLLECTIONS = [
     license: 'GPL-3.0-or-later game · MIT isolation worker · notices retained',
     artwork: 'assets/screenshots/beats-into-shapes-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Beats into Shapes browser runtime',
-    description: 'A full rhythm-forge game running from the official Godot Web release in its own local WebGL 2 runtime. Hit left, centre and right lanes to forge shapes in time with four bundled original tracks; browser-local progress, fullscreen, gamepad and PSP-style touch controls are ready without an upload, account or remote playable data.',
+    description: "Hammer left, center and right lanes on the beat to forge glowing geometry across four original electronic tracks.",
     playable: true,
     runtimePath: 'beats-into-shapes.html',
     runtimeLabel: 'Launch Beats into Shapes',
@@ -520,7 +560,7 @@ export const COLLECTIONS = [
     license: 'MIT · source and notices retained',
     artwork: 'assets/screenshots/2048-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local 2048 browser runtime',
-    description: 'The original 2048 number puzzle bundled as a local HTML5 game. Slide tiles with keyboard, swipe, gamepad or PSP-style controls; its best score stays in the browser and no account, upload or online score service is required.',
+    description: "Slide numbered tiles across a 4×4 grid to merge matching pairs all the way to 2048—still hopelessly one-more-try addictive.",
     playable: true,
     runtimePath: '2048.html',
     runtimeLabel: 'Launch 2048',
@@ -539,7 +579,7 @@ export const COLLECTIONS = [
     license: 'MIT · source and notices retained',
     artwork: 'assets/screenshots/javascript-tetris-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local JavaScript Tetris browser runtime',
-    description: 'A compact canvas version of the block-stacking classic that begins on launch. Rotate, shift and drop pieces using keyboard, gamepad or PSP-style touch controls, with no ROM, account, upload or external playable data.',
+    description: "No menus, no filler—pure falling tetrominoes on a crisp canvas the instant you hit Launch.",
     playable: true,
     runtimePath: 'javascript-tetris.html',
     runtimeLabel: 'Launch Tetris',
@@ -558,7 +598,7 @@ export const COLLECTIONS = [
     license: 'MPL-2.0 · source and notices retained',
     artwork: 'assets/screenshots/adarkroom-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local A Dark Room browser runtime',
-    description: 'A minimalist survival adventure that unfolds from its first fire into a wider world. Story, sound, translations and saves are local to the browser, with direct touch interaction, fullscreen and no account, upload or remote game data.',
+    description: "Spark a fire in a cold room and watch a quiet minimalist clicker bloom into village management and wilderness expeditions.",
     playable: true,
     runtimePath: 'adarkroom.html',
     runtimeLabel: 'Enter A Dark Room',
@@ -577,7 +617,7 @@ export const COLLECTIONS = [
     license: 'Historical mixed upstream notices retained',
     artwork: 'assets/screenshots/digger-runtime.webp',
     artworkCredit: 'Gameplay screenshot: PLAYCHIVE local Digger Remastered WebAssembly runtime',
-    description: 'A fully local SDL2/WebAssembly build of the remastered 1983 digging-action classic. Collect emeralds, manage falling gold bags and escape Hobbins with keyboard, gamepad or PSP-style touch controls—without an upload or external game service.',
+    description: "Carve underground shafts for emeralds, drop heavy gold bags on pursuing Hobbins and grab cherries before time runs out.",
     playable: true,
     runtimePath: 'digger.html',
     runtimeLabel: 'Launch Digger',
@@ -588,64 +628,57 @@ export const COLLECTIONS = [
     title: 'Ancient Aliens',
     studio: 'skillsaw & collaborators',
     year: 'v1.2 · 2016',
-    format: 'Doom II PWAD · Boom',
+    format: 'Bundled independent runtime',
     genre: 'Action',
     duration: '32 maps',
     maps: 'Boom-compatible',
-    status: 'External engine required',
-    license: 'Project download only · not bundled by PLAYCHIVE',
+    status: 'Free / bundled',
+    license: 'GPL-2.0 PrBoom+ WASM · unmodified author distribution notice retained',
     artwork: 'assets/screenshots/ancient-aliens-gameplay.webp',
     artworkCredit: 'Gameplay screenshot: Ancient Aliens project / ModDB',
-    description: 'A colorful 32-map synthwave megawad with custom music and a Boom-compatible ruleset. Use a compatible source port such as Woof! or DSDA-Doom; its files are not bundled here.',
-    downloadUrl: 'https://www.moddb.com/games/doom-ii/addons/ancient-aliens',
-    downloadLabel: 'Download Ancient Aliens',
-    downloadNote: 'Official ModDB release · requires a lawful Doom II base IWAD.',
-    playable: false,
-    projectUrl: 'https://www.moddb.com/games/doom-ii/addons/ancient-aliens',
-    projectLabel: 'View official release',
+    description: "Blast across thirty-two vibrant synthwave maps brimming with UFOs, pyramid ruins and cheeky sci-fi set pieces—powered locally via Dwasm.",
+    playable: true,
+    runtimePath: 'ancient-aliens.html',
+    runtimeLabel: 'Launch Ancient Aliens',
+    catalogState: 'INDEPENDENT RUNTIME',
   },
   {
     id: 'eviternity',
     title: 'Eviternity',
     studio: 'Dragonfly & team',
     year: '2019',
-    format: 'Doom II PWAD · Boom',
+    format: 'Bundled independent runtime',
     genre: 'Exploration',
     duration: '32 maps',
     maps: 'Boom-compatible',
-    status: 'External engine required',
-    license: 'Project download only · not bundled by PLAYCHIVE',
+    status: 'Free / bundled · non-commercial package',
+    license: 'GPL-2.0 PrBoom+ WASM · CC BY-NC-ND 4.0 data · credits retained',
     artwork: 'assets/screenshots/eviternity-gameplay.webp',
     artworkCredit: 'Gameplay screenshot: Eviternity project / ModDB',
-    description: 'A six-chapter Doom II megawad built around distinct visual worlds and Boom features. Open its release with a Boom-capable port; the current browser runtime does not claim that compatibility.',
-    downloadUrl: 'https://www.moddb.com/mods/eviternity',
-    downloadLabel: 'Download Eviternity',
-    downloadNote: 'Official ModDB release · requires a lawful Doom II base IWAD.',
-    playable: false,
-    projectUrl: 'https://www.moddb.com/mods/eviternity',
-    projectLabel: 'View official release',
+    description: "Journey through six atmospheric chapters showcasing intricate OTEX architecture and fierce Boom-mode combat, bundled ready in Dwasm.",
+    playable: true,
+    runtimePath: 'eviternity.html',
+    runtimeLabel: 'Launch Eviternity',
+    catalogState: 'INDEPENDENT RUNTIME',
   },
   {
     id: 'back-to-saturn-x-e1',
     title: 'Back to Saturn X: E1',
     studio: 'BTSX team',
     year: '2012–2017',
-    format: 'Doom II PWAD pair',
+    format: 'Bundled independent runtime',
     genre: 'Exploration',
     duration: '25 maps + 2 secrets',
     maps: 'Doom II / Chocolate-compatible',
-    status: 'Download project WADs locally',
-    license: 'Project download only · not bundled by PLAYCHIVE',
+    status: 'Free / bundled',
+    license: 'GPL-2.0 PrBoom+ WASM · unmodified author distribution notice retained',
     artwork: 'assets/screenshots/back-to-saturn-x-gameplay.webp',
     artworkCredit: 'Gameplay screenshot: Back to Saturn X project / ModDB',
-    description: 'A polished two-WAD science-fiction episode with custom art and music. The project release supplies both PWAD files; add them locally to a compatible Doom II base archive.',
-    downloadUrl: 'https://www.doomworld.com/files/file/18748-back-to-saturn-x-e1-get-out-of-my-stations/',
-    downloadLabel: 'Download BTSX: Episode 1',
-    downloadNote: 'Official Doomworld file page · requires a lawful Doom II base IWAD.',
-    playable: false,
-    projectUrl: 'https://www.moddb.com/mods/back-to-saturn-x',
-    projectLabel: 'View official release',
-    catalogState: 'OFFICIAL DOWNLOAD',
+    description: "Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly Doom II firefights.",
+    playable: true,
+    runtimePath: 'btsx-e1.html',
+    runtimeLabel: 'Launch BTSX: E1',
+    catalogState: 'INDEPENDENT RUNTIME',
   },
   {
     id: 'adventures-of-square',
@@ -660,7 +693,7 @@ export const COLLECTIONS = [
     license: 'Official package only · not bundled by PLAYCHIVE',
     artwork: 'assets/screenshots/adventures-of-square-gameplay.webp',
     artworkCredit: 'Gameplay screenshot: BigBrik Games / Square press kit',
-    description: 'A colorful standalone total conversion with its own modified GZDoom package, music, voice work and controller support. PLAYCHIVE links to the official project rather than repackaging its files.',
+    description: "Jump into a Saturday-morning-cartoon Doom total conversion packed with custom weapons, voice acting and goofy square heroes via BigBrik’s release.",
     downloadUrl: 'https://bigbrikgames.itch.io/square',
     downloadLabel: 'Download Square v2.1',
     downloadNote: 'Official BigBrik Games itch.io package for Windows and macOS.',
@@ -681,7 +714,7 @@ export const COLLECTIONS = [
     license: 'Not bundled or hosted by PLAYCHIVE',
     artwork: 'assets/screenshots/plutonia-gateway-of-hell.webp',
     artworkCredit: 'Gameplay screenshot: Doom Wiki / Fandom · MAP30: The Gateway of Hell',
-    description: 'A demanding Final Doom campaign known for compressed combat spaces and high-pressure encounters. PLAYCHIVE can launch a lawfully owned copy selected from your device, but does not distribute this IWAD.',
+    description: "Face the Casali brothers’ notoriously unforgiving 32-map gauntlet. Select your own lawful Plutonia IWAD locally to launch inside the browser.",
     downloadUrl: 'https://store.steampowered.com/app/2290/Final_DOOM/',
     downloadLabel: 'Buy Final DOOM on Steam',
     downloadNote: 'Official commercial store page; PLAYCHIVE does not host the IWAD.',
@@ -700,7 +733,7 @@ export const COLLECTIONS = [
     license: 'Not bundled or hosted by PLAYCHIVE',
     artwork: 'assets/screenshots/tnt-steel-works.webp',
     artworkCredit: 'Gameplay screenshot: Doom Wiki / Fandom · MAP14: Steel Works',
-    description: 'A Final Doom campaign with industrial spaces, larger progression routes and authored set pieces. Attach a legally acquired TNT IWAD from your device to play it here.',
+    description: "Fight through sprawling UAC warehouses, volcanic pits and authored set pieces by loading your own legal TNT IWAD directly in this session.",
     downloadUrl: 'https://store.steampowered.com/app/2290/Final_DOOM/',
     downloadLabel: 'Buy Final DOOM on Steam',
     downloadNote: 'Official commercial store page; PLAYCHIVE does not host the IWAD.',
@@ -719,7 +752,7 @@ export const COLLECTIONS = [
     license: 'Only archives you have the right to use',
     artwork: 'assets/screenshots/freedoom-phase2.webp',
     artworkCredit: 'Gameplay screenshot: Freedoom project · example compatible runtime',
-    description: 'A local route for compatible mapsets and experiments. Attach one base IWAD and up to three PWADs; files stay in this browser session and are never uploaded by PLAYCHIVE.',
+    description: "Bring any Doom-compatible IWAD plus up to three PWADs straight from your device—everything stays sandboxed inside your browser tab.",
     downloadUrl: 'https://freedoom.github.io/download.html',
     downloadLabel: 'Download free Freedoom base',
     downloadNote: 'Optional free base IWAD; download a mapset only from its own official release.',
@@ -730,22 +763,19 @@ export const COLLECTIONS = [
     title: 'ECWolf',
     studio: 'ECWolf project / ECWolf JS',
     year: 'Emscripten runtime',
-    format: 'Local-data independent runtime',
+    format: 'Bundled independent runtime',
     genre: 'Action',
-    duration: 'Compatible local campaigns',
-    maps: 'Player-provided lawful data',
-    status: 'Engine bundled / data local',
-    license: 'GPL engine resources · original game data not distributed',
+    duration: 'Shareware Ep. 1 + local campaigns',
+    maps: 'Bundled .wl1 shareware + optional local files',
+    status: 'Free / Shareware Ep. 1 bundled',
+    license: 'GPL engine resources · 1992 Shareware Ep. 1 (.wl1) with VENDOR.DOC',
     artwork: 'assets/screenshots/ecwolf-runtime.webp',
     artworkCredit: 'Gameplay screenshot: ECWolf / DieHard Wolfers',
-    description: 'A Wolfenstein-compatible ECWolf WebAssembly engine with PSP-style controls, browser-local storage and stable fullscreen. PLAYCHIVE ships only the engine resources: select a complete lawful compatible game-data set locally to launch it, with no original game files uploaded or bundled.',
-    downloadUrl: 'https://maniacsvault.net/ecwolf/download.php',
-    downloadLabel: 'Get supported Wolf3D data',
-    downloadNote: 'Official ECWolf data options page, including legal store and supported shareware paths.',
+    description: "Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6 or .sod files locally.",
     playable: true,
     runtimePath: 'ecwolf.html',
     runtimeLabel: 'Launch ECWolf',
-    catalogState: 'LOCAL DATA RUNTIME',
+    catalogState: 'INDEPENDENT RUNTIME',
   },
   {
     id: 'openresident-research',
@@ -760,7 +790,7 @@ export const COLLECTIONS = [
     license: 'BSD 2-Clause engine code · no game data bundled',
     artwork: 'assets/screenshots/openresident-gameplay.webp',
     artworkCredit: 'Gameplay screenshot: XProger/OpenResident README',
-    description: 'An open C engine studied for a future browser port. The upstream source has no Resident Evil game data and currently targets X11/GLX or Win32/WGL, so PLAYCHIVE does not package, emulate or launch it as a game.',
+    description: "An open C engine study exploring classic fixed-camera survival architecture; inspects WebGL2 readiness rather than bundling Resident Evil data.",
     downloadNote: 'No legal Resident Evil game-data download is provided here; this entry links only to the engine source and stays non-playable.',
     playable: false,
     probePath: 'openresident.html',
@@ -780,7 +810,7 @@ export const COLLECTIONS = [
     license: 'GPLv3-or-later game and bundled open assets',
     artwork: 'assets/screenshots/supertuxkart-runtime.webp',
     artworkCredit: 'Official screenshot: SuperTuxKart 1.5 release',
-    description: 'A polished 3D open-source kart racer with the bright arcade energy of late-1990s console racers. Download the complete game from its official release page for cups, time trials, battle modes and local multiplayer; PLAYCHIVE links to the official build rather than repackaging a desktop game.',
+    description: "Drift corners, launch bowling balls and race Tux and friends across wild 3D tracks—grab the full free desktop build from the official site.",
     projectUrl: 'https://supertuxkart.net/Download',
     projectLabel: 'Open official download page',
     downloadUrl: 'https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-linux-x86_64.tar.gz',
@@ -788,25 +818,6 @@ export const COLLECTIONS = [
     downloadNote: 'Official full-game release. Use the official download page above for Windows, macOS, Android and other supported platforms.',
     playable: false,
     catalogState: 'OFFICIAL DOWNLOAD',
-  },
-  {
-    id: 'vibeslops',
-    title: 'Vibeslops / Claude of Duty',
-    studio: 'Luckey Faraday / Claude of Duty contributors',
-    year: 'Browser Three.js build',
-    format: 'External web experiment',
-    genre: 'Action',
-    duration: 'Browser FPS session',
-    maps: 'Hosted Black Ops II-inspired arena',
-    status: 'External link · rights review',
-    license: 'MIT code; third-party Call of Duty-derived content not relicensed',
-    artwork: 'assets/screenshots/external-vibeslops.webp',
-    artworkCredit: 'Official host announcement image; not a gameplay screenshot.',
-    description: 'A browser-playable Three.js FPS hosted by its original project. PLAYCHIVE links out only: the repository identifies MIT code but does not relicense the Call of Duty-derived map, models, audio or branding.',
-    projectUrl: 'https://vibeslops.luckeysystems.com/',
-    projectLabel: 'Open original Vibeslops page',
-    playable: false,
-    catalogState: 'EXTERNAL LINK / RIGHTS REVIEW',
   },
   {
     id: 'ovz-global-flashpoint',
@@ -821,7 +832,7 @@ export const COLLECTIONS = [
     license: 'No redistribution license verified; third-party MW2-derived content',
     artwork: 'assets/screenshots/external-global-flashpoint.webp',
     artworkCredit: 'Attributed editorial screenshot: TabGameHub OVZ start guide; original host currently unavailable.',
-    description: 'A browser FPS alpha that downloads its content from the project service. It is linked for discovery only; PLAYCHIVE does not mirror the client, maps or Modern Warfare-derived assets.',
+    description: "A browser multiplayer FPS alpha streaming its maps and assets from the upstream Railway service—linked here as an external project.",
     projectUrl: 'https://ovz-game-production.up.railway.app/',
     projectLabel: 'Open original OVZ page',
     playable: false,
@@ -840,7 +851,7 @@ export const COLLECTIONS = [
     license: 'Project/map redistribution rights not verified',
     artwork: 'assets/screenshots/external-surfd.webp',
     artworkCredit: 'Renderer preview: Surfd official reference documentation.',
-    description: 'A Counter-Strike-style browser surf platform with time trials, checkpoints and community servers. PLAYCHIVE links to the live project without copying its converted maps or stock resources.',
+    description: "Ride angled ramps and chain high-speed air strafes across community surf courses on the live Surfd web platform.",
     projectUrl: 'https://surfd.net/',
     projectLabel: 'Open original Surfd page',
     playable: false,
@@ -859,7 +870,7 @@ export const COLLECTIONS = [
     license: 'Engine GPL family; Half-Life content remains proprietary',
     artwork: 'assets/screenshots/external-webxash-screenshot.webp',
     artworkCredit: 'Repository screenshot: webXash GitHub README user attachment',
-    description: 'Browser GoldSrc builds exposing Half-Life-compatible demos and user-provided archives. PLAYCHIVE links out and does not redistribute Valve game data or the hosted ZIP archives.',
+    description: "Run GoldSrc demos and your own local Half-Life archives in the browser via x8BitRain’s external Xash3D port.",
     projectUrl: 'https://x8bitrain.github.io/webXash/',
     projectLabel: 'Open original webXash page',
     playable: false,
@@ -878,7 +889,7 @@ export const COLLECTIONS = [
     license: 'Repository license and game-data provenance not verified',
     artwork: 'assets/screenshots/external-pixelsuft.webp',
     artworkCredit: 'Official PixelSutf Xash3D Emscripten interface capture; game data not included.',
-    description: 'A second Xash-based Half-Life browser project. Its hosted archives and game data are not copied into PLAYCHIVE; open the original page and supply only files you are legally entitled to use.',
+    description: "Another community-built Xash3D WebAssembly port hosted externally—bring your own legal game data on the original page.",
     projectUrl: 'https://pixelsuft.github.io/hl/',
     projectLabel: 'Open original PixelSutf page',
     playable: false,
@@ -897,7 +908,7 @@ export const COLLECTIONS = [
     license: 'CC0 source lineage; Halo game data remains Microsoft/Bungie property',
     artwork: 'assets/screenshots/external-halo-web.webp',
     artworkCredit: 'Project image: Mitchell Hynes official Halo web-port announcement.',
-    description: 'A browser port that reads legally obtained Halo game data locally. PLAYCHIVE links to the maintained build but does not host an ISO, maps, binaries or Halo assets.',
+    description: "Boot the classic Spartan sci-fi campaign in WebGL2 by feeding your own disc archive directly to Mitchell Hynes’s external build.",
     projectUrl: 'https://mitchellhynes.com/halo',
     projectLabel: 'Open original Halo web port',
     playable: false,
@@ -916,7 +927,7 @@ export const COLLECTIONS = [
     license: 'No complete redistribution grant verified; Halo content remains proprietary',
     artwork: 'assets/screenshots/external-halo-ce-mobile.webp',
     artworkCredit: 'Official HCEMobile project icon; gameplay screenshot unavailable from the official site.',
-    description: 'An unofficial touch-friendly Halo CE browser/mobile project that imports a user-owned disc image. PLAYCHIVE does not package its game data or claim affiliation with Microsoft or Bungie.',
+    description: "An unofficial touch-adapted Halo CE web app hosted externally that reads your own Xbox disc image locally.",
     projectUrl: 'https://hcemobile.com/',
     projectLabel: 'Open original Halo CE Mobile page',
     playable: false,
@@ -935,7 +946,7 @@ export const COLLECTIONS = [
     license: 'Engine/data rights vary; original assets not mirrored',
     artwork: 'assets/screenshots/external-quake-web.webp',
     artworkCredit: 'Project image: q1.pieter.com official host.',
-    description: 'A no-install Quake browser experience hosted by Pieter.com. PLAYCHIVE links to the original service and does not copy its game data, integration code or multiplayer infrastructure.',
+    description: "Jump straight into dark slipgate deathmatches on Pieter.com’s live hosted Quake web port—linked here for external play.",
     projectUrl: 'https://q1.pieter.com/',
     projectLabel: 'Open original Quake page',
     playable: false,
@@ -954,7 +965,7 @@ export const COLLECTIONS = [
     license: 'Engine/data rights vary; original assets not mirrored',
     artwork: 'assets/screenshots/external-quake2-logo.webp',
     artworkCredit: 'Public artwork: q2.pieter.com/q2logo.jpg',
-    description: 'A hosted Quake II browser port. It is discoverable from PLAYCHIVE as an external experiment only; no proprietary data or hosted integration is repackaged here.',
+    description: "Storm Stroggos corridors from a browser tab via Pieter.com’s externally hosted Quake II multiplayer build.",
     projectUrl: 'https://q2.pieter.com/',
     projectLabel: 'Open original Quake II page',
     playable: false,
@@ -973,7 +984,7 @@ export const COLLECTIONS = [
     license: 'Engine and integration/data rights vary; assets not mirrored',
     artwork: 'assets/screenshots/external-quake3-levelshot.webp',
     artworkCredit: 'Public levelshot: q3.pieter.com/levelshots/13vast.jpg',
-    description: 'A hosted Quake III Arena browser experience using a mixed open-source/proprietary web stack. PLAYCHIVE links out without copying PK3 files or multiplayer services.',
+    description: "Rocket-jump and railgun duel in live Quake III Arena rooms hosted directly on Pieter.com.",
     projectUrl: 'https://q3.pieter.com/',
     projectLabel: 'Open original Quake III page',
     playable: false,
@@ -992,7 +1003,7 @@ export const COLLECTIONS = [
     license: 'Open-source engine; original RTCW data remains proprietary',
     artwork: 'assets/screenshots/external-rtcw-web.webp',
     artworkCredit: 'Gameplay screenshot: rtcw.pieter.com official host.',
-    description: 'A hosted RTCW browser build that downloads a large game-data set. PLAYCHIVE links only to the original host and does not bundle the game data or claim an offline equivalent.',
+    description: "Infiltrate WWII castles and occult labs via Pieter.com’s hosted Return to Castle Wolfenstein browser client.",
     projectUrl: 'https://rtcw.pieter.com/',
     projectLabel: 'Open original RTCW page',
     playable: false,
@@ -1011,7 +1022,7 @@ export const COLLECTIONS = [
     license: 'Mixed engine/game terms; content not mirrored',
     artwork: 'assets/screenshots/external-urban-terror-web.webp',
     artworkCredit: 'Project image: ut.pieter.com official host.',
-    description: 'The supplied `ut.pieter.com` URL is Urban Terror, not Unreal Tournament. PLAYCHIVE labels it accurately and links out without copying its game data or servers.',
+    description: "Fast tactical parkour firefights in the Urban Terror browser build on `ut.pieter.com` (not Unreal Tournament).",
     projectUrl: 'https://ut.pieter.com/',
     projectLabel: 'Open original Urban Terror page',
     playable: false,
@@ -1030,7 +1041,7 @@ export const COLLECTIONS = [
     license: 'MIT client code; Rockstar game data not licensed',
     artwork: 'assets/screenshots/external-gta-vice-city-cover.webp',
     artworkCredit: 'Public project cover: joncodeofficial.github.io/gta-vice-city-wasm/cover.png',
-    description: 'A local-first browser client for Vice City that requires the player’s own legitimate game archive. PLAYCHIVE links to the original project and does not host or mirror Rockstar data.',
+    description: "Cruise 1980s neon beaches in your browser by pointing JonCodeOfficial’s external WASM client at your own Vice City files.",
     projectUrl: 'https://joncodeofficial.github.io/gta-vice-city-wasm/',
     projectLabel: 'Open original Vice City WASM page',
     playable: false,
@@ -1049,7 +1060,7 @@ export const COLLECTIONS = [
     license: 'Game-data redistribution rights not verified',
     artwork: 'assets/screenshots/external-pes6-web.webp',
     artworkCredit: 'Gameplay thumbnail: OptiJuegos official project media.',
-    description: 'A browser port of the PSP version of Pro Evolution Soccer 6 with optional saves and online rooms. PLAYCHIVE links out only and does not mirror its game package or assets.',
+    description: "Kick off classic football matches and online rooms in OptiJuegos’s browser port of Pro Evolution Soccer 6.",
     projectUrl: 'https://pes6.optijuegos.net/',
     projectLabel: 'Open original PES 6 page',
     playable: false,
@@ -1068,7 +1079,7 @@ export const COLLECTIONS = [
     license: 'GPL-3.0-only engine code; EA content not licensed',
     artwork: 'assets/screenshots/external-skate3-web.webp',
     artworkCredit: 'Project image: SK8-ENGINE official repository.',
-    description: 'An open engine experiment for Skate 3 whose original code is GPL-3.0-only, while the game data remains EA property. PLAYCHIVE links to the project without copying converted assets.',
+    description: "Test-drive a community Rust and Bevy reimplementation exploring Skate 3’s physics—hosted as an external experiment.",
     projectUrl: 'https://skate.aaddpp.lol/',
     projectLabel: 'Open original Skate project',
     playable: false,
@@ -1087,7 +1098,7 @@ export const COLLECTIONS = [
     license: 'Repository license unknown; Blizzard content not bundled by PLAYCHIVE',
     artwork: 'assets/screenshots/external-diablo-web.webp',
     artworkCredit: 'Gameplay screenshot: Diablo Web official repository README.',
-    description: 'A browser Diablo port with a limited shareware start and optional user-provided `DIABDAT.MPQ` for the full game. PLAYCHIVE links to the original page and does not copy MPQ data.',
+    description: "Descend into Tristram’s cathedral right in a browser tab with the shareware start, or drop your own MPQ archive on the external page.",
     projectUrl: 'https://johnimril.github.io/diablo_web/',
     projectLabel: 'Open original Diablo Web page',
     playable: false,
@@ -1106,7 +1117,7 @@ export const COLLECTIONS = [
     license: 'README states GPL v2; asset and deployment audit pending',
     artwork: 'assets/screenshots/external-webwars.webp',
     artworkCredit: 'Gameplay screenshot: WebWars official repository README.',
-    description: 'A browser Hedgewars port with hotseat play and an experimental online gateway. PLAYCHIVE links to the original project but does not claim a local or offline multiplayer build.',
+    description: "Lob bazookas and concrete donkeys in turns across destructible terrain on WebWars’s external Hedgewars browser port.",
     projectUrl: 'https://webwars.link/',
     projectLabel: 'Open original WebWars page',
     playable: false,
@@ -1125,7 +1136,7 @@ export const COLLECTIONS = [
     license: 'BSD-2-Clause engine · Tomb Raider data not distributed',
     artwork: 'assets/screenshots/external-openlara.webp',
     artworkCredit: 'Gameplay screenshot: OpenLara official project README.',
-    description: 'A BSD-licensed Tomb Raider engine recreation with an official WebGL demo. PLAYCHIVE links to the original project, but does not bundle Tomb Raider levels, textures, audio or other commercial game data.',
+    description: "Acrobatics and ancient tombs at 60 fps in XProger’s BSD-licensed WebGL demo—supports loading your own Tomb Raider levels externally.",
     projectUrl: 'https://xproger.info/projects/OpenLara/',
     projectLabel: 'Open original project',
     playable: false,
@@ -1144,7 +1155,7 @@ export const COLLECTIONS = [
     license: 'MIT-style engine code · Theme Hospital assets not distributed',
     artwork: 'assets/screenshots/external-corsixth.webp',
     artworkCredit: 'Gameplay screenshot: CorsixTH official media page.',
-    description: 'An engine recreation of Theme Hospital with MIT-style source licensing. The official project requires original or demo game data and has no verified official browser build, so PLAYCHIVE links to the project without copying Bullfrog assets.',
+    description: "A clean MIT-licensed engine recreation for Theme Hospital—head to the upstream repo to run it with original or demo assets.",
     projectUrl: 'https://github.com/CorsixTH/CorsixTH',
     projectLabel: 'Open original project',
     playable: false,
@@ -1163,7 +1174,7 @@ export const COLLECTIONS = [
     license: 'AGPLv3 web client + GPL server lineage · notices required',
     artwork: 'assets/screenshots/external-freeciv-web.webp',
     artworkCredit: 'Gameplay screenshot: Freeciv-web official repository README.',
-    description: 'A Civilization-style browser strategy project with HTML5 and WebGL clients. Its documented deployment needs a server stack and supporting services, so PLAYCHIVE links externally instead of pretending it is a self-contained offline runtime.',
+    description: "Build empires, research tech and outmaneuver rivals from stone age to space age in the server-backed Freeciv-web project.",
     projectUrl: 'https://freeciv.github.io/freeciv-web/',
     projectLabel: 'Open original project',
     playable: false,
@@ -1182,7 +1193,7 @@ export const COLLECTIONS = [
     license: 'GPLv3 code + documented mixed CC/public-domain assets',
     artwork: 'assets/screenshots/external-endless-sky.webp',
     artworkCredit: 'Gameplay screenshot: Endless Sky official screenshots page.',
-    description: 'A large Elite-like open-source space-trading game with a documented asset inventory. A browser deployment exists outside the upstream native build; PLAYCHIVE links to the original project until a pinned, reproducible WebAssembly build and full notices are verified.',
+    description: "Trade, smuggle, upgrade starships and chart hundreds of systems in this sprawling GPLv3 space sandbox on its official site.",
     projectUrl: 'https://endless-sky.github.io/',
     projectLabel: 'Open original project',
     playable: false,
@@ -1201,7 +1212,7 @@ export const COLLECTIONS = [
     license: 'MIT · attribution retained',
     artwork: 'assets/screenshots/pacman-gameplay.webp',
     artworkCredit: 'Gameplay reference: upstream Pacman project',
-    description: 'A locally bundled HTML5 Pacman-style arcade game with twelve levels, pathfinding ghosts and no dependency on the original demo host. The upstream code and MIT notice are retained inside the runtime.',
+    description: "Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight HTML5 arcade action.",
     runtimePath: 'pacman.html',
     runtimeLabel: 'Launch Pacman',
     playable: true,
@@ -1505,27 +1516,16 @@ export class CatalogController {
   #wireCardTilt() {
     const finePointer = window.matchMedia?.('(hover: hover) and (pointer: fine)').matches;
     if (!finePointer) return;
-    const caption = document.createElement('div');
-    caption.className = 'card-quickview';
-    caption.setAttribute('aria-hidden', 'true');
-    caption.innerHTML = '<span>QUICK VIEW</span><i></i>';
-    document.body.append(caption);
-    this.#quickView = caption;
     const reset = (card) => {
       card.classList.remove('is-tilting', 'is-tilt-ready');
       card.style.removeProperty('--tilt-x');
       card.style.removeProperty('--tilt-y');
-      card.style.removeProperty('--tilt-shift');
-      this.#quickView?.classList.remove('is-visible');
       if (this.#tiltState?.card === card) this.#tiltState = null;
     };
     document.addEventListener('pointerover', (event) => {
       const card = event.target?.closest?.('.game-card');
       if (!card || card.contains(event.relatedTarget)) return;
       card.classList.add('is-tilt-ready', 'is-tilting');
-      const title = card.querySelector('h3')?.textContent?.trim() ?? 'GAME';
-      this.#quickView.querySelector('span').textContent = `QUICK VIEW / ${title.toUpperCase()}`;
-      this.#quickView.classList.add('is-visible');
     });
     document.addEventListener('pointerout', (event) => {
       const card = event.target?.closest?.('.game-card.is-tilting');
@@ -1544,11 +1544,8 @@ export class CatalogController {
         const bounds = state.card.getBoundingClientRect();
         const dx = ((state.x - bounds.left) / bounds.width) - 0.5;
         const dy = ((state.y - bounds.top) / bounds.height) - 0.5;
-        state.card.style.setProperty('--tilt-x', `${(-dy * 15 * this.#catalogDepth).toFixed(2)}deg`);
-        state.card.style.setProperty('--tilt-y', `${(dx * 17 * this.#catalogDepth).toFixed(2)}deg`);
-        state.card.style.setProperty('--tilt-shift', `${(dx * 15 * this.#catalogDepth).toFixed(1)}px`);
-        this.#quickView.style.setProperty('--tooltip-x', `${Math.min(window.innerWidth - 24, state.x + 18)}px`);
-        this.#quickView.style.setProperty('--tooltip-y', `${Math.min(window.innerHeight - 24, state.y + 18)}px`);
+        state.card.style.setProperty('--tilt-x', `${(-dy * 4.5 * this.#catalogDepth).toFixed(2)}deg`);
+        state.card.style.setProperty('--tilt-y', `${(dx * 4.5 * this.#catalogDepth).toFixed(2)}deg`);
       });
     }, { passive: true });
   }
@@ -1721,6 +1718,25 @@ export class CatalogController {
     setLink('detail-download-link', game.downloadUrl, game.downloadLabel ?? 'Official download ↗');
     const downloadNote = document.getElementById('detail-download-note');
     if (downloadNote) { downloadNote.hidden = !game.downloadNote; downloadNote.textContent = game.downloadNote ?? ''; }
+    const guidesBox = document.getElementById('detail-guides');
+    const guidesList = document.getElementById('detail-guides-list');
+    if (guidesBox && guidesList) {
+      const langKey = document.documentElement.lang === 'fa' ? 'fa' : 'en';
+      const entry = BLOG_BACKLINKS[game.id];
+      const posts = (entry?.[langKey]?.length ? entry[langKey] : entry?.en) || [];
+      guidesList.replaceChildren();
+      if (posts.length) {
+        posts.slice(0, 3).forEach((post) => {
+          const a = document.createElement('a');
+          a.href = post.url;
+          a.textContent = `${post.title} ↗`;
+          guidesList.append(a);
+        });
+        guidesBox.hidden = false;
+      } else {
+        guidesBox.hidden = true;
+      }
+    }
     const primary = document.getElementById('detail-primary');
     if (primary) { primary.dataset.action = action; primary.dataset.game = game.id; primary.textContent = label; }
     const library = document.getElementById('detail-library');
@@ -1759,21 +1775,15 @@ export class CatalogController {
     const isExternal = !game.playable && Boolean(game.projectUrl);
     const action = isRuntime ? 'open-runtime' : (game.playable ? 'play-game' : (isProbe ? 'open-probe' : (isExternal ? 'open-project' : 'import')));
     const actionLabel = isRuntime ? (game.runtimeLabel ?? 'Launch runtime') : (game.playable ? (game.playLabel ?? 'Play now') : (isProbe ? (game.projectLabel ?? 'Open technical probe') : (isExternal ? (game.projectLabel ?? 'View project') : 'Attach WAD')));
-    const state = game.catalogState ?? (isRuntime ? 'INDEPENDENT RUNTIME' : (game.playable ? 'BUNDLED' : (isProbe ? 'WEBGL2 STUDY' : (isExternal ? 'EXTERNAL ENGINE' : 'OWNED FILE'))));
-    const download = game.downloadUrl ? `<a class="card-download-link" href="${game.downloadUrl}" target="_blank" rel="noopener noreferrer">⇩ ${game.downloadLabel ?? 'Official download'}</a>` : '';
-    const downloadNote = game.downloadNote ? `<p class="card-download-note">${game.downloadNote}</p>` : '';
     return `<article class="game-card ${game.featured ? 'is-featured-card' : ''}" style="--card-index:${index}">
       <button class="game-card-media" data-action="select-game" data-game="${game.id}" aria-label="View ${game.title}">
         <img src="${game.artwork}" width="1600" height="900" alt="${game.title} gameplay screenshot" loading="lazy" decoding="async" />
         <span class="card-index">// ${String(index + 1).padStart(2, '0')}</span>
-        <span class="card-state ${game.playable ? 'is-ready' : ''}">${state}</span>
       </button>
       <div class="game-card-body">
-        <div class="card-overline"><span>${game.genre}</span><span>${game.format}</span></div>
+        <div class="card-overline"><span>${game.genre}</span></div>
         <h3>${game.title}</h3><p>${game.description}</p>
-        <p class="card-license">${game.license}</p>
-        <div class="card-foot"><div class="card-meta"><span>${game.year}</span><span>${game.duration}</span><span>${game.maps}</span></div>
-        <div class="card-actions"><button class="retro-button retro-button-compact" data-magnet data-action="${action}" data-game="${game.id}">${actionLabel}</button><button class="card-detail-button" data-action="show-detail" data-game="${game.id}">Details ↗</button><button class="icon-button ${saved ? 'is-saved' : ''}" data-action="toggle-library" data-game="${game.id}" aria-label="${saved ? 'Remove from' : 'Add to'} Library" aria-pressed="${saved}">${saved ? '★' : '☆'}</button></div>${download}${downloadNote}</div>
+        <div class="card-foot"><div class="card-actions"><button class="retro-button retro-button-compact" data-magnet data-action="${action}" data-game="${game.id}">${actionLabel}</button><button class="card-detail-button" data-action="show-detail" data-game="${game.id}">Details ↗</button><button class="icon-button ${saved ? 'is-saved' : ''}" data-action="toggle-library" data-game="${game.id}" aria-label="${saved ? 'Remove from' : 'Add to'} Library" aria-pressed="${saved}">${saved ? '★' : '☆'}</button></div></div>
       </div>
     </article>`;
   }
@@ -1788,8 +1798,6 @@ export class CatalogController {
         'featured-studio': `${game.studio} · ${game.year}`,
         'featured-description': game.description,
         'featured-status': game.status,
-        'featured-license': game.license,
-        'featured-credit': game.artworkCredit,
         'featured-index': `R-${String(this.#featuredIndex + 1).padStart(2, '0')} / ${String(this.#featuredGames().length).padStart(2, '0')}`,
       };
       Object.entries(fields).forEach(([id, value]) => { const el = document.getElementById(id); if (el) el.textContent = value; });
@@ -1805,9 +1813,6 @@ export class CatalogController {
         document.getElementById('btn-featured-details')?.setAttribute('data-game', game.id);
         button.textContent = isRuntime ? (game.runtimeLabel ?? 'Launch runtime') : (game.playable ? (game.playLabel ?? 'Launch now') : (isProbe ? (game.projectLabel ?? 'Open technical probe') : (isExternal ? (game.projectLabel ?? 'View project') : 'Attach legal WAD')));
       }
-      document.getElementById('featured-format').textContent = game.format;
-      document.getElementById('featured-session').textContent = game.duration;
-      document.getElementById('featured-topology').textContent = game.maps;
       const dots = document.getElementById('featured-dots');
       if (dots) dots.innerHTML = this.#featuredGames().map((item, index) => `<button class="featured-dot ${item.id === game.id ? 'is-active' : ''}" data-action="select-featured" data-game="${item.id}" aria-label="Show ${item.title}" aria-current="${item.id === game.id ? 'true' : 'false'}"><span>${String(index + 1).padStart(2, '0')}</span></button>`).join('');
       const timer = document.getElementById('featured-timer');
