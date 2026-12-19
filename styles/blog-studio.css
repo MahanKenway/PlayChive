@@ -516,7 +516,46 @@ html[data-theme="dark"] .st-check-item.is-warn { color: #fcd34d; }
   .st-lib-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
-  .st-main { width: calc(100% - 22px); }
+  .st-main {
+    width: calc(100% - 20px);
+    padding: 18px 0 max(48px, env(safe-area-inset-bottom, 0px));
+    gap: 14px;
+  }
+  .st-panel { padding: 16px 14px; }
+  .st-head { padding: 14px 0 18px; }
+  .st-head-actions { width: 100%; }
+  .st-head-actions .retro-button,
+  .st-auth-btns .retro-button {
+    flex: 1 1 140px;
+    justify-content: center;
+    min-height: 44px;
+  }
+  .st-auth-btns { width: 100%; flex-wrap: wrap; }
+  .st-copy-row code { min-width: 0; width: 100%; flex-basis: 100%; }
+  .st-copy-row .retro-button { min-height: 40px; }
   .st-meta-bar, .st-meta-2col { grid-template-columns: 1fr; }
-  .st-action-bar { position: static; }
+  .st-field input[type="text"],
+  .st-field input[type="date"],
+  .st-field input[type="url"],
+  .st-field input[type="password"],
+  .st-games-tools input[type="search"],
+  .st-pane-meta input[type="text"],
+  .st-editor-split textarea {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .st-editor-split textarea { min-height: 260px; padding: 12px; }
+  .st-workspace[data-view="edit"] textarea { min-height: 360px; }
+  .st-games-tools { width: 100%; }
+  .st-games-tools input[type="search"] { width: 100%; }
+  .st-pane-head { flex-wrap: wrap; gap: 10px; padding: 12px; }
+  .st-upload-btn { min-height: 40px; }
+  .st-view-tabs { width: 100%; }
+  .st-view-tabs .b-filter-btn { flex: 1; justify-content: center; min-height: 40px; }
+  .st-action-bar { position: static; padding: 12px; }
+  .st-action-group { width: 100%; }
+  .st-action-group .retro-button { flex: 1 1 140px; justify-content: center; min-height: 44px; }
+  .st-lib-row { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .st-lib-btns { width: 100%; }
+  .st-lib-btns .b-tool-btn { flex: 1; min-height: 40px; }
 }

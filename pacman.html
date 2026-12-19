@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <link rel="icon" href="./runtimes/pacman/favicon.png" />
   <link rel="stylesheet" href="./runtimes/pacman/static/style/index.css" />
   <style>
     :root { color-scheme: dark; --bg:#080b12; --line:#2b3850; --ink:#f6f7fb; --muted:#9ca9bf; --accent:#b6ff43; }
     * { box-sizing:border-box; }
     html,body { margin:0; min-height:100%; background:radial-gradient(circle at 50% 0,#1b2945,var(--bg) 64%); color:var(--ink); font:14px/1.5 system-ui,sans-serif; }
-    body { padding:clamp(12px,3vw,36px); }
+    body { padding:max(12px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px)); }
     .playchive-runtime { width:min(100%,980px); margin:0 auto; }
     .runtime-bar { display:flex; justify-content:space-between; align-items:center; gap:14px; margin-bottom:16px; padding:12px 14px; border:1px solid var(--line); background:rgba(17,24,39,.86); }
     .runtime-bar strong { color:var(--accent); letter-spacing:.08em; font:12px ui-monospace,monospace; }
-    .runtime-bar a { color:var(--ink); text-decoration:none; font:11px ui-monospace,monospace; }
+    .runtime-bar a { color:var(--ink); text-decoration:none; font:11px ui-monospace,monospace; min-height:36px; display:inline-flex; align-items:center; -webkit-tap-highlight-color:transparent; }
     .runtime-bar a:hover { color:var(--accent); }
     .mod-panel { margin:0; padding:clamp(8px,2vw,20px); border:1px solid var(--line); background:rgba(0,0,0,.45); box-shadow:0 20px 60px rgba(0,0,0,.3); }
-    .mod-panel canvas { width:min(100%,960px); height:auto; display:block; margin:0 auto; background:#000; border-radius:8px; }
+    .mod-panel canvas { width:min(100%,960px); height:auto; display:block; margin:0 auto; background:#000; border-radius:8px; touch-action:none; }
     .mod-panel .info { color:var(--muted); text-align:center; }
     .mod-panel .info p { margin:.35rem 0; }
     .mod-introtion { margin-top:18px; padding:18px; border:1px solid var(--line); background:rgba(17,24,39,.72); }
@@ -24,7 +24,7 @@
     .mod-introtion .subtitle { margin:2px 0 12px; color:var(--muted); font-size:17px; }
     .mod-introtion p { color:#d7deeb; }
     .credits { margin-top:14px; color:var(--muted); font:11px/1.6 ui-monospace,monospace; }
-    @media (max-width:600px) { .runtime-bar { align-items:flex-start; flex-direction:column; } }
+    @media (max-width:600px) { .runtime-bar { align-items:flex-start; flex-direction:column; gap:6px; } }
   </style>
 <!-- seo:begin -->
   <script>if(location.hostname==='mahankenway.github.io'){location.replace('https://playchive.ir'+location.pathname.replace(/^\/PlayChive(?=\/|$)/,'')+location.search+location.hash)}</script>

@@ -674,7 +674,7 @@ def wrap_page(
 <html lang="{lang}" dir="{dir_attr}">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#e7e6e0" />
   {THEME_BOOT}
   {REDIRECT_BOOT}
@@ -699,7 +699,7 @@ def wrap_page(
   <meta name="twitter:title" content="{e(title)}" />
   <meta name="twitter:description" content="{e(description)}" />
   <meta name="twitter:image" content="{e(og_image)}" />
-  <link rel="stylesheet" href="{depth_prefix}styles/blog.css?v=2" />
+  <link rel="stylesheet" href="{depth_prefix}styles/blog.css?v=3" />
   <script type="application/ld+json">
 {json.dumps(json_ld, ensure_ascii=False, indent=2)}
   </script>

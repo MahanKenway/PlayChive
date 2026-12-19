@@ -818,3 +818,456 @@ html[lang=fa] .detail-guides-label { font-family:'Vazirmatn','Shabnam',sans-seri
 .detail-guides-list a:hover { border-color:var(--lime); color:var(--accent, #38520b); }
 html[data-theme='dark'] .detail-guides-list a:hover { color:var(--lime-bright); }
 
+/* ═══════════════════════════════════════════════════════════════
+   MOBILE & TOUCH OPTIMIZATIONS (keeps desktop art style intact)
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Instant tap response & safe viewport units */
+button, a, summary, select, input, .game-card-media, .collection-card {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+#wad-picker {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+#game-screen {
+  height: 100vh;
+  height: 100dvh;
+}
+.retro-shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-top: max(18px, env(safe-area-inset-top, 0px));
+  padding-bottom: max(20px, env(safe-area-inset-bottom, 0px));
+}
+.game-topbar {
+  top: max(12px, env(safe-area-inset-top, 0px));
+  left: max(12px, env(safe-area-inset-left, 0px));
+  right: max(12px, env(safe-area-inset-right, 0px));
+}
+#hud-overlay {
+  right: max(12px, env(safe-area-inset-right, 0px));
+  bottom: max(12px, env(safe-area-inset-bottom, 0px));
+}
+.retro-footer {
+  padding-bottom: max(14px, env(safe-area-inset-bottom, 0px));
+}
+.game-detail-dialog,
+.ikol-dialog,
+.external-frame-dialog,
+.offline-pack-dialog {
+  max-height: calc(100vh - 16px);
+  max-height: calc(100dvh - 16px);
+}
+
+/* Tablet / phone header: keep sticky bar compact (<= 15% height) and never clip */
+@media (max-width: 860px) {
+  .pc-header {
+    top: max(6px, env(safe-area-inset-top, 0px));
+    margin-bottom: 12px;
+  }
+  .pc-bar {
+    border-radius: 14px;
+    padding: 6px 8px;
+    row-gap: 6px;
+    column-gap: 8px;
+  }
+  .pc-header.is-condensed .pc-bar {
+    border-radius: 14px;
+    padding-block: 5px;
+  }
+  .pc-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    padding: 3px;
+    gap: 2px;
+  }
+  .pc-nav::-webkit-scrollbar { display: none; }
+  .pc-nav button,
+  .pc-nav a.pc-nav-link {
+    flex: 1 0 auto;
+    min-height: 36px;
+    padding: 7px 11px;
+    scroll-snap-align: center;
+  }
+  .pc-badge {
+    min-width: 19px;
+    padding: 1px 5px !important;
+    font-size: 9.5px;
+  }
+}
+
+/* Phones (<= 760px): ergonomics, legible typography, zero horizontal overflow */
+@media (max-width: 760px) {
+  .retro-shell {
+    width: calc(100% - 20px);
+    padding-top: max(8px, env(safe-area-inset-top, 0px));
+  }
+  .retro-main {
+    padding: 20px 0 36px;
+  }
+  .featured-copy {
+    padding: 22px 18px 54px;
+  }
+  .featured-copy h1 {
+    margin-top: 20px;
+    font-size: clamp(30px, 8.6vw, 44px);
+    line-height: 1.02;
+  }
+  html[lang=fa] .featured-copy h1 {
+    line-height: 1.24;
+  }
+  .featured-description {
+    margin: 14px 0 20px;
+    font-size: 14.5px;
+  }
+  .featured-media {
+    min-height: 220px;
+    aspect-ratio: 16 / 10;
+  }
+  .featured-footer {
+    padding: 8px 12px;
+  }
+  .featured-arrow {
+    width: 36px;
+    height: 34px;
+    font-size: 16px;
+  }
+  .featured-dot {
+    min-width: 24px;
+    height: 24px;
+    font-size: 8px;
+  }
+  .featured-dot.is-active {
+    width: 32px;
+    flex-basis: 32px;
+  }
+  .featured-dots {
+    max-width: calc(100vw - 140px);
+    scrollbar-width: none;
+  }
+  .featured-dots::-webkit-scrollbar { display: none; }
+
+  /* Prevent iOS Safari forced auto-zoom on form controls (< 16px) */
+  .search-field input,
+  .filter-group select,
+  .ikol-input-row input {
+    font-size: 16px !important;
+  }
+  .search-field input {
+    height: 44px;
+  }
+  .filter-group select {
+    min-height: 44px;
+    padding: 10px 12px;
+  }
+
+  /* Comfortable thumb targets */
+  .filter-chip {
+    min-height: 36px;
+    padding: 8px 11px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .game-card-body p {
+    min-height: 0;
+  }
+  html[lang=fa] .game-card-body p {
+    min-height: 0;
+  }
+  .card-actions {
+    gap: 8px;
+  }
+  .retro-button-compact {
+    min-height: 40px;
+    padding: 0 14px;
+  }
+  .card-detail-button {
+    min-height: 40px;
+    padding: 0 6px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .icon-button {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+  }
+  .retro-button-hero {
+    min-height: 50px;
+    padding: 0 24px;
+  }
+  .catalog-heading h2,
+  .import-copy h2,
+  .library-heading h2,
+  .genre-deck-heading h2 {
+    font-size: clamp(28px, 8vw, 40px);
+    line-height: 1.06;
+  }
+  html[lang=fa] :is(.catalog-heading h2, .import-copy h2, .library-heading h2, .genre-deck-heading h2) {
+    line-height: 1.28;
+  }
+  .genre-deck {
+    margin: 28px 0 46px;
+  }
+  .collection-card {
+    min-height: 112px;
+  }
+  .catalog-group-heading h3 {
+    font-size: clamp(24px, 6.8vw, 32px);
+  }
+  .retro-footer {
+    font-size: 10px;
+    gap: 10px;
+  }
+  .retro-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+  }
+
+  /* Dialogs / sheets on mobile */
+  .game-detail-dialog {
+    width: calc(100vw - 12px);
+    max-height: calc(100dvh - 12px);
+    margin: auto;
+  }
+  .game-detail-shell {
+    max-height: calc(100dvh - 12px);
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+  .game-detail-close {
+    position: sticky;
+    top: 10px;
+    float: inline-end;
+    margin: 10px 10px -52px 0;
+    width: 42px;
+    height: 42px;
+    font-size: 24px;
+    line-height: 1;
+    display: grid;
+    place-items: center;
+    z-index: 10;
+  }
+  html[dir='rtl'] .game-detail-close {
+    margin: 10px 0 -52px 10px;
+  }
+  .game-detail-media {
+    min-height: 200px;
+    height: 28dvh;
+    max-height: 260px;
+  }
+  .game-detail-copy {
+    padding: 24px 18px max(24px, env(safe-area-inset-bottom, 0px));
+  }
+  .game-detail-copy h2 {
+    font-size: clamp(28px, 8vw, 40px);
+    line-height: 1.06;
+  }
+  .detail-actions .retro-button {
+    flex: 1 1 140px;
+    min-height: 44px;
+    justify-content: center;
+  }
+  .ikol-dialog {
+    width: calc(100vw - 12px);
+    max-height: calc(100dvh - 12px);
+  }
+  .ikol-shell {
+    max-height: calc(100dvh - 12px);
+    padding: 24px 16px max(20px, env(safe-area-inset-bottom, 0px));
+    -webkit-overflow-scrolling: touch;
+  }
+  .ikol-header h2 {
+    font-size: clamp(28px, 8vw, 42px);
+  }
+  .ikol-prompt {
+    min-height: 36px;
+    padding: 8px 10px;
+  }
+  .external-frame-dialog {
+    width: calc(100vw - 8px);
+    height: calc(100dvh - 8px);
+    max-height: calc(100dvh - 8px);
+  }
+  .external-frame-header {
+    padding: 12px 54px 10px 14px;
+  }
+  html[dir='rtl'] .external-frame-header {
+    padding: 12px 14px 10px 54px;
+  }
+  .external-frame-footer {
+    padding: 10px 12px max(10px, env(safe-area-inset-bottom, 0px));
+  }
+  .external-frame-footer .retro-button {
+    min-height: 40px;
+  }
+  .offline-pack-shell {
+    max-height: calc(100dvh - 16px);
+    -webkit-overflow-scrolling: touch;
+  }
+  .offline-pack-hero {
+    min-height: 220px;
+    padding: 24px 18px 20px;
+  }
+  .offline-pack-console {
+    padding: 22px 18px max(22px, env(safe-area-inset-bottom, 0px));
+  }
+
+  /* In-game mobile touch controls safe-area & thumb comfort */
+  .shoulder-btn {
+    min-width: 72px;
+    height: 40px;
+  }
+  .psp-shoulders {
+    top: max(58px, calc(env(safe-area-inset-top, 0px) + 52px));
+    left: max(12px, env(safe-area-inset-left, 0px));
+    right: max(12px, env(safe-area-inset-right, 0px));
+  }
+  .touch-look-zone {
+    top: max(108px, calc(env(safe-area-inset-top, 0px) + 98px));
+    right: max(14px, env(safe-area-inset-right, 0px));
+    bottom: calc(140px + env(safe-area-inset-bottom, 0px));
+  }
+  #featured, #catalog, #library, #about {
+    scroll-margin-top: 104px;
+  }
+}
+
+/* Compact phones (<= 640px): clean hero image without cramped depth-deck overlap */
+@media (max-width: 640px) {
+  .pc-wordmark small {
+    display: none;
+  }
+  .depth-deck {
+    display: none;
+  }
+  .featured-actions {
+    width: 100%;
+  }
+  .featured-actions .retro-button-hero {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Narrow phones (<= 520px): keep brand wordmark + 5 tool icons cleanly inside 360px */
+@media (max-width: 520px) {
+  .pc-eye {
+    width: 30px;
+    height: 18px;
+    flex-shrink: 0;
+  }
+  .pc-wm {
+    font-size: 18px;
+  }
+  .pc-brand {
+    gap: 6px;
+  }
+  .pc-home {
+    padding: 2px 3px;
+  }
+  .pc-tools {
+    gap: 3px;
+    flex-shrink: 0;
+  }
+  .pc-search,
+  .pc-ikol,
+  .pc-ibtn,
+  #pc-header .pc-audio .pc-ibtn {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+  .pc-lang {
+    width: 34px;
+    height: 34px;
+  }
+  .pc-theme {
+    width: 48px;
+    height: 32px;
+  }
+  .pc-thumb {
+    width: 24px;
+    height: 24px;
+  }
+  .pc-theme[aria-pressed='true'] .pc-thumb {
+    transform: translateX(16px);
+  }
+  .pc-nav button,
+  .pc-nav a.pc-nav-link {
+    padding: 7px 9px;
+    font-size: 10.5px;
+    letter-spacing: .04em;
+  }
+  html[lang=fa] .pc-nav button,
+  html[lang=fa] .pc-nav a.pc-nav-link {
+    font-size: 11.5px;
+    padding: 7px 8px;
+  }
+  .offline-pack-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .offline-pack-stats div:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Very narrow phones (<= 390px): drop decorative eye to protect wordmark legibility */
+@media (max-width: 390px) {
+  .pc-eye {
+    display: none;
+  }
+  .pc-wm {
+    font-size: 17px;
+  }
+  .pc-nav button,
+  .pc-nav a.pc-nav-link {
+    padding: 7px 7px;
+    font-size: 10px;
+  }
+  html[lang=fa] .pc-nav button,
+  html[lang=fa] .pc-nav a.pc-nav-link {
+    font-size: 11px;
+    padding: 7px 6px;
+  }
+}
+
+/* Two-column compact catalog grid on phablets (480px–760px) */
+@media (min-width: 500px) and (max-width: 760px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+}
+
+/* Landscape phones during gameplay: keep controls clear of center canvas */
+@media (max-height: 500px) and (pointer: coarse) {
+  .psp-dpad,
+  .psp-actions {
+    transform: scale(.78);
+    bottom: max(8px, env(safe-area-inset-bottom, 0px));
+  }
+  .psp-dpad { transform-origin: bottom left; }
+  .psp-actions { transform-origin: bottom right; }
+  .mobile-command-bar { display: none; }
+  .touch-look-zone {
+    top: max(54px, env(safe-area-inset-top, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Coarse pointer hover safety: avoid sticky hover elevation on tap */
+@media (hover: none) and (pointer: coarse) {
+  .game-card:hover { transform: none; }
+  .collection-card:hover { transform: none; }
+  .retro-button:hover { transform: none; }
+}
