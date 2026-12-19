@@ -439,11 +439,33 @@
     } catch {}
   }
 
+  const GH_REPO = 'MahanKenway/PlayChive';
+  function buildGithubNewUrl(lang) {
+    const slug = $('st-slug').value.trim();
+    const safeSlug = SLUG_RE.test(slug) ? slug : 'new-article';
+    const path = `content/blog/${lang}/${safeSlug}.md`;
+    const md = buildFrontmatterMd(lang);
+    const full = `https://github.com/${GH_REPO}/new/main?filename=${encodeURIComponent(path)}&value=${encodeURIComponent(md)}`;
+    if (full.length <= 6500) return { url: full, tooLong: false, md, path };
+    return { url: `https://github.com/${GH_REPO}/new/main?filename=${encodeURIComponent(path)}`, tooLong: true, md, path };
+  }
+
+  function updateGithubLinks() {
+    ['en', 'fa'].forEach((lang) => {
+      const link = $(`st-gh-${lang}`);
+      if (!link) return;
+      const { url, tooLong } = buildGithubNewUrl(lang);
+      link.href = url;
+      link.dataset.tooLong = tooLong ? '1' : '0';
+    });
+  }
+
   function updateAll() {
     renderPreview('en');
     renderPreview('fa');
     updateChecks();
     saveLocalDraft();
+    updateGithubLinks();
   }
 
   // ---- Game picker rendering ----
@@ -773,6 +795,38 @@
   $('st-close-auth').addEventListener('click', () => { $('st-auth-panel').hidden = true; });
   $('st-open-library').addEventListener('click', () => { $('st-library-panel').hidden = !$('st-library-panel').hidden; });
   $('st-close-library').addEventListener('click', () => { $('st-library-panel').hidden = true; });
+
+  $('st-gen-token')?.addEventListener('click', async () => {
+    const bytes = new Uint8Array(32);
+    crypto.getRandomValues(bytes);
+    const tok = Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
+    $('st-token').value = tok;
+    await navigator.clipboard.writeText(tok).catch(() => {});
+    $('st-auth-status').className = 'st-status-line is-ok';
+    $('st-auth-status').textContent = 'یک کلید تصادفی ساخته و کپی شد. همین را در Cloudflare با اسم CUE_STUDIO_TOKEN ذخیره کن.';
+    showToast('کلید تصادفی ساخته و کپی شد.');
+  });
+
+  ['en', 'fa'].forEach((lang) => {
+    const link = $(`st-gh-${lang}`);
+    link?.addEventListener('click', async (e) => {
+      const slug = $('st-slug').value.trim();
+      if (!SLUG_RE.test(slug)) {
+        e.preventDefault();
+        showToast('اول یک اسلاگ انگلیسی معتبر وارد کن (مثلاً: micropolisjs-guide).', true);
+        $('st-slug').focus();
+        return;
+      }
+      const { url, tooLong, md } = buildGithubNewUrl(lang);
+      link.href = url;
+      await navigator.clipboard.writeText(md).catch(() => {});
+      if (tooLong) {
+        showToast('متن طولانی بود؛ کامل کپی شد! توی صفحهٔ گیت‌هاب فقط Paste و Commit کن.');
+      } else {
+        showToast('فایل آماده در گیت‌هاب باز شد؛ فقط دکمهٔ Commit changes را بزن.');
+      }
+    });
+  });
 
   $('st-connect-btn').addEventListener('click', () => connectStudio($('st-token').value, $('st-api-base').value));
   $('st-disconnect-btn').addEventListener('click', () => {

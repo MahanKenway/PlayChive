@@ -54,7 +54,8 @@
         <h2>اتصال با دسترسی کامل برای Cue</h2>
         <button type="button" class="b-tool-btn" id="st-close-auth">بستن</button>
       </div>
-      <p class="st-help">برای ارسال مستقیم به GitHub (ساخت Draft PR یا انتشار مستقیم روی <code>main</code>) و مدیریت پیش‌نویس‌های KV، مقدار <code>CUE_STUDIO_TOKEN</code> را وارد کن. این کلید فقط در <code>sessionStorage</code> مرورگر می‌ماند و هیچ‌جا در کد ذخیره نمی‌شود.</p>
+      <p class="st-help"><strong>راه ساده (بدون توکن و بدون Cloudflare):</strong> همین پنجره را ببند و مستقیم از دکمه‌های «ارسال EN / FA به گیت‌هاب» پایین صفحه استفاده کن تا فایل‌ها را آماده در گیت‌هاب باز کند و فقط دکمهٔ Commit را بزنی.</p>
+      <p class="st-help">اگر می‌خواهی Cue خودش کاملاً خودکار منتشر کند، یک کلید بساز و در Cloudflare Worker به اسم <code>CUE_STUDIO_TOKEN</code> ذخیره کن:</p>
       <div class="st-auth-row">
         <label class="st-field">
           <span>آدرس سرور / API</span>
@@ -62,9 +63,10 @@
         </label>
         <label class="st-field">
           <span>توکن دسترسی (CUE_STUDIO_TOKEN)</span>
-          <input type="password" id="st-token" dir="ltr" autocomplete="off" placeholder="Paste Bearer token…" />
+          <input type="password" id="st-token" dir="ltr" autocomplete="off" placeholder="Paste or generate token…" />
         </label>
         <div class="st-auth-btns">
+          <button type="button" class="b-tool-btn" id="st-gen-token">ساخت کلید تصادفی</button>
           <button type="button" class="retro-button retro-button-compact" id="st-connect-btn">اتصال و بررسی</button>
           <button type="button" class="retro-button retro-button-ghost retro-button-compact" id="st-disconnect-btn" hidden>قطع اتصال</button>
         </div>
@@ -208,9 +210,11 @@
     <!-- Bottom Publish / Export Action Bar -->
     <section class="st-action-bar">
       <div class="st-action-group">
-        <button type="button" class="retro-button" id="st-publish-main">انتشار مستقیم روی سایت</button>
+        <a class="retro-button" id="st-gh-en" href="https://github.com/MahanKenway/PlayChive/new/main" target="_blank" rel="noopener noreferrer">ارسال EN به گیت‌هاب</a>
+        <a class="retro-button" id="st-gh-fa" href="https://github.com/MahanKenway/PlayChive/new/main" target="_blank" rel="noopener noreferrer">ارسال FA به گیت‌هاب</a>
+        <button type="button" class="retro-button retro-button-ghost" id="st-publish-main">انتشار خودکار (Cue)</button>
         <button type="button" class="retro-button retro-button-ghost" id="st-submit-pr">ارسال Draft PR</button>
-        <button type="button" class="retro-button retro-button-ghost" id="st-save-kv">ذخیره پیش‌نویس در سرور</button>
+        <button type="button" class="retro-button retro-button-ghost" id="st-save-kv">ذخیره پیش‌نویس</button>
       </div>
       <div class="st-action-group">
         <button type="button" class="b-tool-btn" id="st-dl-pair">دانلود هر دو فایل .md</button>
@@ -242,6 +246,6 @@
     </section>
   </main>
 
-  <script src="../../src/blog-studio.js?v=1" defer></script>
+  <script src="../../src/blog-studio.js?v=2" defer></script>
 </body>
 </html>
