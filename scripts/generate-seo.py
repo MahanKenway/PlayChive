@@ -57,7 +57,7 @@ FA_GENRE = {
 FA_DESC = {
     "blasphemer": "تفنگ را زمین بگذار و با کمان و جادوی کهن وارد یک شوتر فانتزی تاریک شو؛ کامل و آماده روی موتور Chocolate Heretic.",
     "cdogs-sdl": "درها را بشکن و میان باران گلوله بدو؛ اکشن کلاسیک از نمای بالا با کمپین‌های متنوع، دوئل و پشتیبانی کامل از دسته و لمس.",
-    "gnu-freedink": "با شمشیر و جادوی آتش وارد دنیای عجیب و پرشوخی Dink Smallwood شو؛ ماجراجویی دوبعدی کامل با ذخیرهٔ محلی.",
+    "gnu-freedink": "با شمشیر و جادوی آتش وارد دنیای عجیب و پرشوخی Dink Smallwood شو؛ ماجراجویی دوبعدی کامل با سیو روی دستگاه.",
     "opentyrian2000": "جنگنده‌ات را مجهز کن، سپرها را ارتقا بده و دل به موج سفینه‌های دشمن بزن؛ شوتر فضایی محبوب دههٔ نود.",
     "librequake": "پرش‌های سریع در دژهای سنگی و تله‌پورت‌های مرموز؛ شوتر سه‌بعدی تندوتیز با فیزیک کلاسیک موتور Quake.",
     "openttd": "امپراتوری حمل‌ونقلت را بساز؛ از ریل و قطار تا فرودگاه و کشتی، شهرها را به هم وصل کن و شبکه را سودآور نگه دار.",
@@ -89,6 +89,7 @@ FA_DESC = {
     "eviternity": "سفری شش‌فصلی در جهان‌های چشم‌نواز با بافت‌های OTEX و نبردهای نفس‌گیر Doom II؛ آماده برای اجرا در مرورگر.",
     "back-to-saturn-x-e1": "بیست‌وهفت مرحلهٔ علمی‌تخیلی و خوش‌ساخت با موسیقی الکترونیک و طراحی کلاسیک Doom II، آماده با PrBoom+ محلی.",
     "pacman-mit": "در دوازده هزارتوی کلاسیک نقطه‌ها را بخور و از دست چهار روح باهوش جاخالی بده؛ سبک و آماده در مرورگر.",
+    "marde-ankabooti": "در بازی مرد عنکبوتی (Mard-e Ankabooti) میان آسمان‌خراش‌های شهر تار بزن و تاب بخور؛ اکشن سه‌بعدی با زبان فارسی و انگلیسی، دکمه لمسی گوشی، کیبورد و دسته — رایگان و بدون نصب.",
 }
 
 # --------------------------------------------------------------------------- data
@@ -178,6 +179,8 @@ def controls_phrase(g):
 
 
 def game_title(g):
+    if g["id"] == "marde-ankabooti":
+        return "Play Mard-e Ankabooti (مرد عنکبوتی) Free Online | PLAYCHIVE"
     name = g["name"]
     if needs_local_data(g):
         t = f"{name} in Your Browser (WebAssembly Engine) | PLAYCHIVE"
@@ -191,6 +194,8 @@ def game_title(g):
 
 
 def game_description(g):
+    if g["id"] == "marde-ankabooti":
+        return "Swing across a 3D city in Mard-e Ankabooti (بازی مرد عنکبوتی / اسپایدرمن). Free browser web-swinging action game with Persian & English UI, no install."
     base = first_sentence(g["description"], 110)
     if needs_local_data(g):
         suffix = " Bring your own lawful game data; nothing is uploaded."
@@ -373,6 +378,12 @@ def game_head(g):
         "isPartOf": {"@id": SITE_ID},
         "mainEntityOfPage": url,
     }
+    extra_head = ABOUT_CSS
+    if g["id"] == "marde-ankabooti":
+        game["alternateName"] = ["مرد عنکبوتی", "بازی مرد عنکبوتی", "Marde Ankabooti", "اسپایدرمن", "Swingverse"]
+        game["inLanguage"] = ["en", "fa"]
+        game["keywords"] = "مرد عنکبوتی, بازی مرد عنکبوتی, اسپایدرمن, بازی آنلاین بدون نصب, Mard-e Ankabooti, web-swinging 3D game, free browser action game"
+        extra_head += '\n  <meta name="keywords" content="مرد عنکبوتی, بازی مرد عنکبوتی, بازی اسپایدرمن, بازی اکشن سه‌بعدی, بازی آنلاین رایگان, Mard-e Ankabooti, web-swinging game, browser action game" />'
     if free:
         game["isAccessibleForFree"] = True
         game["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url}
@@ -387,7 +398,7 @@ def game_head(g):
     return head_block(
         title=title, desc=desc, path=path, image=g["artwork"],
         image_alt=f"{g['name']} gameplay in the PLAYCHIVE browser runtime",
-        extra_ld=graph, extra_head=ABOUT_CSS,
+        extra_ld=graph, extra_head=extra_head,
     )
 
 
@@ -430,11 +441,13 @@ def update_game_page(g):
 
 HUB_FAQ = [
     ("What is PLAYCHIVE?",
-     "PLAYCHIVE is a curated browser hub for classic, open-source and freeware games. Independent WebAssembly and HTML5 "
-     "runtimes let you play them directly in the browser, with no install and no account."),
+     "PLAYCHIVE is a curated browser arcade for free action, car racing, shooting/FPS, horror & zombie survival, puzzle "
+     "and strategy games. WebAssembly and HTML5 runtimes let you play instantly with no install and no account."),
     ("Are the games free and do I need to install anything?",
-     "Games marked Ready or Free / bundled are free and include the content they need. Nothing has to be installed and "
-     "no account is required. ECWolf also bundles Wolfenstein 3D Shareware Episode 1 for instant play, while registered .wl6 or .sod files remain local-only."),
+     "Yes. Playable games bundle the content they need and launch straight in your browser on desktop or phone. "
+     "Nothing has to be installed and no account is required. ECWolf also includes Wolfenstein 3D Shareware Episode 1, while registered .wl6 or .sod files remain local-only."),
+    ("Can I save only my favorite games for offline play?",
+     "Yes. Open Offline Pack at the top of the page to tick only the games you want to save on your device—no need to download the whole archive."),
     ("Does PLAYCHIVE work on phones and with controllers?",
      "Yes. Supported runtimes offer PSP-style touch controls, and desktop browsers accept keyboard, mouse and a gamepad. "
      "Fullscreen is available from each runtime page."),
@@ -473,10 +486,9 @@ def reference_list():
 
 
 def hub_head():
-    n = len(FREE_PLAYABLE)
-    title = "PLAYCHIVE: Free Classic and Open-Source Games in Your Browser"
-    desc = (f"Play {n} free retro and open-source games in your browser, from OpenTTD and LibreQuake to racers and "
-            f"puzzles. No install, no account.")
+    title = "PLAYCHIVE: Free Browser Games — Car, Shooting & Action"
+    desc = ("Play free browser games with no install: car racing, shooting & FPS, 3D web-swinging action, "
+            "zombie survival, puzzles and strategy on desktop or phone.")
     items = []
     for i, g in enumerate(PLAYABLE, 1):
         rel, _, _ = image_info(g["artwork"])
@@ -498,6 +510,7 @@ def hub_head():
         faq_jsonld(HUB_FAQ),
     ]
     extra = (
+        '  <meta name="keywords" content="free browser games, no install games, car racing games, shooting games, FPS browser games, 3D action games, Mard-e Ankabooti, zombie survival games, puzzle games, strategy games, offline web games" />\n'
         "  <script>document.documentElement.classList.add('js');</script>\n"
         "  <style>.js .seo-static{display:none}.seo-static{max-width:960px;margin:0 auto;padding:32px 20px 60px;"
         "font:16px/1.65 system-ui,Arial,sans-serif;color:#161815;background:#e7e6e0}"
@@ -507,7 +520,7 @@ def hub_head():
     )
     return head_block(
         title=title, desc=desc, path="", image=DEFAULT_OG,
-        image_alt="PLAYCHIVE browser arcade with classic open-source game worlds",
+        image_alt="PLAYCHIVE free browser games: car racing, shooting, action and puzzles",
         extra_ld=graph, extra_head=extra,
         alternates=[("en", f"{BASE}/"), ("fa", f"{BASE}/fa/"), ("x-default", f"{BASE}/")],
     )
@@ -515,13 +528,12 @@ def hub_head():
 
 def hub_body():
     out = ['<section id="static-catalog" class="seo-static" aria-label="PLAYCHIVE game catalog">',
-           "<h2>PLAYCHIVE: free classic and open-source games in your browser</h2>",
-           f"<p>PLAYCHIVE is a curated hub of {len(PLAYABLE)} playable browser runtimes plus a rights-aware directory of "
-           f"{len(GAMES) - len(PLAYABLE)} further catalog entries. Each game runs as WebAssembly or HTML5 in your browser: no "
-           "install, no account, and saves stay on your device. PLAYCHIVE is non-commercial and keeps upstream license "
-           'notices with every runtime. <a href="fa/">فارسی</a></p>',
+           "<h2>PLAYCHIVE: free car racing, shooting, action & puzzle games in your browser</h2>",
+           "<p>PLAYCHIVE is a curated browser arcade where you can play free car racing, shooting and FPS games, 3D web-swinging action "
+           "(including Mard-e Ankabooti), zombie survival, puzzles and strategy with no install, no account and local saves on your device. "
+           'PLAYCHIVE is non-commercial and keeps upstream license notices with every runtime. <a href="fa/">فارسی</a></p>',
            f'<p>Last updated: <time datetime="{UPDATED}">{UPDATED}</time></p>',
-           f"<h3>Play now ({len(PLAYABLE)} games)</h3><ul>"]
+           "<h3>Play now in your browser</h3><ul>"]
     for g in PLAYABLE:
         note = " Requires your own lawful game data." if needs_local_data(g) else ""
         out.append(f'<li><a href="{esc(g["runtimeUrl"])}">{esc(g["name"])}</a> ({esc(g["genre"])}): '
@@ -568,11 +580,11 @@ def update_hub():
 
 FA_FAQ = [
     ("PLAYCHIVE چیست؟",
-     "یک مجموعهٔ گزینش‌شده از بازی‌های کلاسیک، متن‌باز و رایگان که مستقیم در مرورگر اجرا می‌شوند. "
-     "همه‌چیز با WebAssembly و HTML5 کار می‌کند، پس لازم نیست چیزی نصب کنی یا حساب کاربری بسازی."),
+     "یک سایت بازی آنلاین رایگان و بدون نصب که ماشین بازی، بازی تفنگی و شوتر، بازی مرد عنکبوتی (Mard-e Ankabooti)، "
+     "بازی ترسناک و زامبی، فکری و پازل و استراتژی را مستقیم در مرورگر گوشی و کامپیوتر اجرا می‌کند."),
     ("واقعاً رایگان است؟ تبلیغ یا ثبت‌نام ندارد؟",
-     "بله. بازی‌های آماده رایگان‌اند و محتوای لازم برای اجرا همراه خودشان است. "
-     "ثبت‌نام، تبلیغ یا خرید درون‌برنامه‌ای در کار نیست. ECWolf هم اپیزود اول شیرور Wolfenstein 3D را برای بازی فوری همراه دارد و فایل‌های کامل .wl6 یا .sod به صورت محلی اضافه می‌شوند."),
+     "بله. بازی‌های آماده رایگان‌اند و بدون ثبت‌نام، تبلیغ یا خرید درون‌برنامه‌ای اجرا می‌شوند. "
+     "ECWolf هم اپیزود اول شیرور Wolfenstein 3D را برای بازی فوری همراه دارد و فایل‌های کامل .wl6 یا .sod به صورت محلی اضافه می‌شوند."),
     ("روی گوشی و با دسته هم کار می‌کند؟",
      "بله. روی گوشی کنترل لمسی به سبک PSP نمایش داده می‌شود و روی کامپیوتر می‌توانی از کیبورد، ماوس یا گیم‌پد "
      "استفاده کنی. حالت تمام‌صفحه هم در همهٔ بازی‌ها هست."),
@@ -580,14 +592,13 @@ FA_FAQ = [
      "فقط در حافظهٔ محلی مرورگر خودت و روی هیچ سروری نمی‌رود. اگر داده‌های سایت را از مرورگر پاک کنی، "
      "ذخیره‌ها هم از بین می‌روند."),
     ("بدون اینترنت هم می‌شود بازی کرد؟",
-     "بله. دکمهٔ «Offline Pack» بالای صفحه همهٔ بازی‌های آماده را در مرورگرت ذخیره می‌کند. "
-     "بعد از دانلود اولیه، بدون اینترنت هم بازی‌ها اجرا می‌شوند."),
+     "بله. دکمهٔ «Offline Pack» بالای صفحه انتخابی است؛ هر بازی‌ای که دوست داری تیک بزن و دانلود کن تا بدون اینترنت هم اجرا شود."),
     ("دووم یا کوییک اصلی هم هست؟",
      "نه. PLAYCHIVE داده‌ی تجاری پخش نمی‌کند. به‌جایش محتوای آزادی مثل Freedoom و LibreQuake را دارد. "
      "اگر فایل WAD قانونی داری می‌توانی محلی واردش کنی و فایل از مرورگرت بیرون نمی‌رود."),
-    ("چرا بعضی ورودی‌های کاتالوگ دکمهٔ اجرا ندارند؟",
-     "بعضی پروژه‌ها فقط به صفحهٔ رسمی‌شان لینک شده‌اند، چون کد یا داده‌شان اجازهٔ پخش مجدد ندارد. "
-     "این ورودی‌ها به‌وضوح با برچسب «لینک خارجی» مشخص شده‌اند و جزو بازی‌های قابل اجرا حساب نمی‌شوند."),
+    ("چرا بعضی بازی‌ها دکمهٔ اجرا ندارند؟",
+     "بعضی پروژه‌ها فقط به سایت رسمی‌شان لینک شده‌اند، چون کد یا داده‌شان اجازهٔ پخش مجدد ندارد. "
+     "این موارد به‌وضوح با برچسب «لینک خارجی» مشخص شده‌اند."),
     ("چطور باگ گزارش بدهم یا بازی پیشنهاد کنم؟",
      "سورس‌کد در گیت‌هاب است و می‌توانی همان‌جا Issue باز کنی. فقط مجوز بازی را هم بنویس تا بتوانیم بررسی کنیم "
      "که امکان گذاشتنش هست یا نه."),
@@ -612,11 +623,11 @@ FA_REF = {
     "adventures-of-square": "یک بازی رنگارنگ و کارتونی با سلاح‌های عجیب و صداگذاری اختصاصی روی موتور GZDoom؛ برای دانلود و اجرا به صفحهٔ رسمی برو.",
     "plutonia": "چالش مشهور و بی‌رحم Final Doom با ۳۲ نقشهٔ فشرده؛ فایل IWAD قانونی خودت را محلی انتخاب کن تا اینجا اجرا شود.",
     "tnt-evilution": "انبارهای صنعتی، مسیرهای بزرگ و صحنه‌های به‌یادماندنی Final Doom؛ نسخهٔ قانونی TNT را از دستگاهت بارگذاری کن و بازی کن.",
-    "community-slot": "هر IWAD سازگار را با حداکثر سه PWAD از دستگاه خودت بیاور؛ فایل‌ها همین‌جا در نشست مرورگر اجرا می‌شوند و جایی آپلود نمی‌شوند.",
-    "openresident-research": "پژوهش متن‌باز برای موتور بازی‌های بقا با دوربین ثابت؛ به‌عنوان آزمایش فنی WebGL2 اینجاست و دادهٔ تجاری همراه ندارد.",
-    "supertuxkart": "دریفت بکش، بمب پرت کن و در پیست‌های سه‌بعدی رنگارنگ مسابقه بده؛ نسخهٔ کامل و رایگان دسکتاپ را از صفحهٔ رسمی بگیر.",
-    "ovz-global-flashpoint": "نسخهٔ آلفای یک شوتر چندنفره که فایل‌هایش را از سرور پروژه می‌گیرد؛ برای آشنایی به نشانی اصلی لینک شده است.",
-    "surfd-external": "روی رمپ‌های شیب‌دار سر بخور و رکورد زمان بزن؛ پلتفرم سرف مرورگری که مستقیماً روی وب‌سایت Surfd اجرا می‌شود.",
+    "community-slot": "هر IWAD سازگار را با حداکثر سه PWAD از دستگاه خودت بیاور؛ فایل‌ها همین‌جا توی مرورگر اجرا می‌شوند و جایی آپلود نمی‌شوند.",
+    "openresident-research": "پژوهش متن‌باز برای موتور بازی‌های بقا با دوربین ثابت؛ به‌عنوان تست فنی WebGL2 اینجاست و دادهٔ تجاری همراه ندارد.",
+    "supertuxkart": "دریفت بکش، بمب پرت کن و در پیست‌های سه‌بعدی رنگارنگ مسابقه بده؛ نسخهٔ کامل و رایگان کامپیوتر را از صفحهٔ رسمی بگیر.",
+    "ovz-global-flashpoint": "نسخهٔ آلفای یک شوتر چندنفره که فایل‌هایش را از سرور پروژه می‌گیرد؛ برای آشنایی به سایت اصلی لینک شده است.",
+    "surfd-external": "روی رمپ‌های شیب‌دار سر بخور و رکورد زمان بزن؛ بازی سرف مرورگری که مستقیماً روی وب‌سایت Surfd اجرا می‌شود.",
     "webxash-half-life": "اجرای دموهای GoldSrc و فایل‌های قانونی Half-Life در مرورگر از طریق پروژهٔ بیرونی webXash.",
     "pixelsuft-half-life": "پورت دیگری از Xash3D برای اجرای Half-Life در مرورگر که روی میزبان اصلی قرار دارد و به دادهٔ قانونی خودت نیاز دارد.",
     "halo-web-port": "تجربهٔ Halo در مرورگر با خواندن محلی فایل دیسک خودت؛ لینک مستقیم به پروژهٔ مستقل سازنده.",
@@ -667,18 +678,18 @@ def fa_reference_html():
 def fa_static():
     """Persian twin of the no-JS catalog block: same content as hub_body(), written for Persian readers and crawlers."""
     out = ['<section id="static-catalog" class="seo-static" lang="fa" dir="rtl" aria-label="کاتالوگ بازی‌های PLAYCHIVE">',
-           "<h2>PLAYCHIVE: بازی‌های کلاسیک و متن‌باز رایگان در مرورگر</h2>",
-           f"<p>PLAYCHIVE یک هاب گزینش‌شده با {fa_num(len(PLAYABLE))} بازی قابل‌اجرا در مرورگر است، به‌اضافهٔ فهرستی از "
-           f"{fa_num(len(GAMES) - len(PLAYABLE))} مورد مرجع. هر بازی با WebAssembly یا HTML5 اجرا می‌شود: بدون نصب، بدون "
-           "ثبت‌نام و با ذخیره‌ها روی دستگاه خودت. PLAYCHIVE غیرتجاری است و اعلان مجوز منبع اصلی را کنار هر اجراگر نگه "
-           'می‌دارد. <a href="./" lang="en" hreflang="en">English</a></p>',
+           "<h2>PLAYCHIVE: ماشین بازی، بازی تفنگی، مرد عنکبوتی و بازی آنلاین بدون نصب</h2>",
+           "<p>PLAYCHIVE یک سایت بازی آنلاین رایگان و بدون نصب برای گوشی و کامپیوتر است: از ماشین بازی و مسابقه سه‌بعدی "
+           "تا بازی تفنگی و شوتر اول‌شخص، بازی مرد عنکبوتی (اسپایدرمن)، بازی ترسناک و زامبی، فکری و پازل و استراتژی. "
+           "بدون ثبت‌نام، با سیو روی دستگاه خودت و امکان دانلود انتخابی برای بازی آفلاین. "
+           '<a href="./" lang="en" hreflang="en">English</a></p>',
            f'<p>آخرین به‌روزرسانی: <time datetime="{UPDATED}">{fa_num(UPDATED)}</time></p>',
-           f"<h3>همین حالا بازی کن ({fa_num(len(PLAYABLE))} بازی)</h3><ul>"]
+           "<h3>همین حالا بازی کن</h3><ul>"]
     for g in PLAYABLE:
         out.append(f'<li><a href="{esc(g["runtimeUrl"])}" lang="en">{esc(g["name"])}</a> '
                    f'({esc(FA_GENRE.get(g["genre"], g["genre"]))}): {esc(FA_DESC.get(g["id"], ""))}</li>')
     out.append("</ul>")
-    out.append("<h3>ورودی‌های مرجع (اجرا نمی‌شوند)</h3><p>این‌ها در PLAYCHIVE اجرا نمی‌شوند. یا پروژهٔ بیرونی‌اند و فقط لینک "
+    out.append("<h3>لینک‌های مرجع (روی سایت اجرا نمی‌شوند)</h3><p>این‌ها داخل PLAYCHIVE اجرا نمی‌شوند؛ یا پروژهٔ بیرونی‌اند و فقط لینک "
                "می‌دهیم، یا فایل قانونی خودت را می‌خواهند.</p><ul>")
     out.append(fa_reference_html())
     out.append("</ul><h2>پرسش‌های پرتکرار</h2>")
@@ -692,10 +703,9 @@ def fa_page():
     """/fa/ is the same app as /: the English page re-skinned with lang=fa, a Persian head and Persian static content.
     The in-page language switch (src/i18n.js) translates the UI, so the two URLs always look identical."""
     path = "fa/"
-    n = len(PLAYABLE)
-    title = "PLAYCHIVE | بازی‌های کلاسیک و متن‌باز رایگان در مرورگر، بدون نصب"
-    desc = (f"{fa_num(n)} بازی کلاسیک و متن‌باز مثل OpenTTD، LibreQuake و HexGL را رایگان و بدون نصب، "
-            "بدون ثبت‌نام و بدون تبلیغ، مستقیم در مرورگر بازی کن.")
+    title = "PLAYCHIVE | ماشین بازی، بازی تفنگی و مرد عنکبوتی آنلاین"
+    desc = ("بازی آنلاین رایگان و بدون نصب روی گوشی و کامپیوتر: ماشین بازی، بازی تفنگی و شوتر، "
+            "مرد عنکبوتی (اسپایدرمن)، بازی ترسناک و زامبی، فکری و استراتژی.")
     items = []
     for i, g in enumerate(PLAYABLE, 1):
         items.append({"@type": "ListItem", "position": i, "url": url_for(g["runtimeUrl"]), "name": g["name"]})
@@ -713,9 +723,10 @@ def fa_page():
     ]
     head = head_block(
         title=title, desc=desc, path=path, image=DEFAULT_OG,
-        image_alt="PLAYCHIVE: بازی‌های کلاسیک در مرورگر", extra_ld=graph, locale="fa_IR",
+        image_alt="PLAYCHIVE: ماشین بازی، بازی تفنگی، مرد عنکبوتی و بازی آنلاین رایگان", extra_ld=graph, locale="fa_IR",
         alternates=[("en", f"{BASE}/"), ("fa", f"{BASE}/fa/"), ("x-default", f"{BASE}/")],
-        extra_head=("  <link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"assets/fonts/Vazirmatn-Regular.woff2\" />\n"
+        extra_head=('  <meta name="keywords" content="ماشین بازی, بازی تفنگی, بازی مرد عنکبوتی, بازی اسپایدرمن, بازی آنلاین رایگان, بازی بدون نصب, بازی گوشی, بازی کامپیوتر, بازی ترسناک, بازی زامبی, بازی فکری, بازی اکشن, Mard-e Ankabooti" />\n'
+                    "  <link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"assets/fonts/Vazirmatn-Regular.woff2\" />\n"
                     "  <link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"assets/fonts/Vazirmatn-Bold.woff2\" />\n"
                     "  <script>document.documentElement.classList.add('js');</script>\n"
                     "  <style>.js .seo-static{display:none}.seo-static{max-width:960px;margin:0 auto;padding:32px 20px 60px;"
@@ -760,17 +771,15 @@ RIGHTS_NOTE = (
 
 
 def write_llms():
-    n = len(PLAYABLE)
     lines = [
         "# PLAYCHIVE",
         "",
-        "> PLAYCHIVE is an independent, non-commercial browser hub for legally distributable open-source retro games, "
-        "classic engines and experimental runtimes. Games run as WebAssembly or HTML5 directly in the browser, with no "
-        "install and no account.",
+        "> PLAYCHIVE is an independent, non-commercial browser arcade for free car racing, shooting/FPS, "
+        "3D web-swinging action (including Mard-e Ankabooti / مرد عنکبوتی), horror & zombie survival, puzzle and strategy games. "
+        "Games run as WebAssembly or HTML5 directly in the browser, with no install and no account.",
         "",
-        f"Facts: {n} playable runtimes ({len(FREE_PLAYABLE)} with free bundled content), {len(GAMES)} catalog records in total, "
-        "keyboard, touch (PSP-style), gamepad and fullscreen support, saves stored locally in the browser. Created by "
-        "Mahan Tavakoli (MahanKenway). Languages: English and Persian (fa). Site: https://playchive.ir",
+        "Highlights: free browser play, selective per-game Offline Pack downloads, keyboard/touch (PSP-style)/gamepad/fullscreen support, "
+        "local saves on your device. Created by Mahan Tavakoli (MahanKenway). Languages: English and Persian (fa). Site: https://playchive.ir",
         "",
         "## Play now",
         "",

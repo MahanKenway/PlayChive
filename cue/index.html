@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#e7e6e0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <script>(function(){try{var t=localStorage.getItem('retroplay:theme');if(t!=='light'&&t!=='dark'){t='light'}document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0f130e':'#e7e6e0')}catch(e){}})();</script>
+  <title>انتشار سریع مقاله · PLAYCHIVE</title>
+  <link rel="icon" href="../assets/favicon.ico?v=gamecube-1" type="image/x-icon" />
+  <link rel="stylesheet" href="../styles/blog.css?v=3" />
+  <link rel="stylesheet" href="../styles/blog-studio.css?v=2" />
+</head>
+<body class="st-body">
+  <header class="b-header">
+    <div class="b-header-inner">
+      <a class="b-brand" href="../" aria-label="PLAYCHIVE">
+        <span class="b-wordmark"><span>PLAY</span><em>CHIVE</em></span>
+        <small>QUICK PUBLISH · CUE</small>
+      </a>
+      <nav class="b-nav" aria-label="منو">
+        <a href="../">بازی‌ها</a>
+        <a href="../fa/blog/">وبلاگ</a>
+        <a href="../blog/studio/">ویرایشگر کامل</a>
+      </nav>
+      <div class="b-tools">
+        <span class="st-conn-badge" id="cue-badge" data-state="local">قفل است</span>
+        <button type="button" class="b-tool-btn" id="cue-lock-btn" hidden>قفل کردن</button>
+        <button type="button" class="b-theme-btn" id="cue-theme-toggle" aria-label="تغییر تم">
+          <span class="b-theme-dot" aria-hidden="true"></span>
+          <span class="b-theme-label" data-label-light="روشن" data-label-dark="تیره">روشن</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="cue-main">
+    <!-- Step 1: Passcode Gate -->
+    <section class="cue-gate" id="cue-gate">
+      <p class="b-meta"><span class="b-meta-accent">انتشار سریع</span> · <span>فقط با رمز</span></p>
+      <h1 id="cue-gate-title">رمز ورود رو بزن</h1>
+      <p class="st-sub" id="cue-gate-desc">با وارد کردن رمز، مستقیم می‌تونی مقالهٔ فارسی و انگلیسی رو روی سایت منتشر کنی یا پیش‌نویس بفرستی.</p>
+      <form class="cue-gate-form" id="cue-gate-form" novalidate>
+        <label class="st-field">
+          <span id="cue-pass-label">رمز ورود</span>
+          <input type="password" id="cue-pass-input" autocomplete="current-password" inputmode="text" placeholder="••••" required />
+        </label>
+        <button type="submit" class="retro-button cue-gate-btn" id="cue-gate-submit">ورود</button>
+      </form>
+      <div class="st-status-line" id="cue-gate-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- Step 2: Unlocked Publisher -->
+    <section id="cue-app" hidden>
+      <div class="st-head">
+        <div>
+          <p class="b-meta"><span class="b-meta-accent">پنل انتشار سریع</span> · <span id="cue-mode-note">آمادهٔ ارسال</span></p>
+          <h1>انتشار مقاله با یک کلیک</h1>
+          <p class="st-sub">یا متن انگلیسی و فارسی رو مستقیم اینجا بزن (یا فایل <code>.md</code> بنداز)، یا کل JSON آماده‌ای که Cue ساخته رو پیست کن.</p>
+        </div>
+        <div class="st-head-actions">
+          <a class="retro-button retro-button-ghost retro-button-compact" href="../blog/studio/">ویرایشگر کامل</a>
+        </div>
+      </div>
+
+      <div class="cue-result" id="cue-result" role="status" aria-live="polite" hidden></div>
+
+      <div class="cue-card">
+        <div class="cue-tabs" role="tablist" aria-label="روش ارسال">
+          <button type="button" class="b-tool-btn cue-tab-btn is-active" data-tab="form" role="tab" aria-selected="true">نوشتن یا آپلود مقاله</button>
+          <button type="button" class="b-tool-btn cue-tab-btn" data-tab="json" role="tab" aria-selected="false">پیست JSON آماده</button>
+        </div>
+
+        <!-- Tab 1: Simple Form -->
+        <div id="cue-tab-form" class="cue-advanced-grid">
+          <div class="cue-grid-2">
+            <label class="st-field">
+              <span>تیتر انگلیسی</span>
+              <input type="text" id="cue-en-title" dir="ltr" placeholder="e.g. Mard-e Ankabooti Swing Guide" />
+            </label>
+            <label class="st-field">
+              <span>تیتر فارسی</span>
+              <input type="text" id="cue-fa-title" placeholder="مثلاً راهنمای بازی مرد عنکبوتی" />
+            </label>
+          </div>
+
+          <div class="cue-grid-2">
+            <label class="st-field">
+              <span>آدرس کوتاه انگلیسی (خودکار ساخته می‌شود)</span>
+              <input type="text" id="cue-slug" dir="ltr" placeholder="marde-ankabooti-swing-guide" />
+            </label>
+            <label class="st-field">
+              <span>تاریخ انتشار</span>
+              <input type="date" id="cue-date" dir="ltr" />
+            </label>
+          </div>
+
+          <div class="st-field">
+            <span>بازی‌های مرتبط (<span id="cue-games-count">۰</span> انتخاب شده)</span>
+            <input type="search" id="cue-game-search" placeholder="جست‌وجوی بازی..." />
+            <div class="st-game-chips" id="cue-selected-games"></div>
+            <div class="st-game-grid" id="cue-game-grid"></div>
+          </div>
+
+          <div class="st-field">
+            <div class="cue-field-head">
+              <span>متن انگلیسی (Markdown)</span>
+              <label class="st-upload-btn">
+                <input type="file" accept=".md,.markdown,.txt" id="cue-upload-en" hidden />
+                آپلود فایل .md
+              </label>
+            </div>
+            <textarea class="cue-textarea" id="cue-en-md" dir="ltr" placeholder="Write or paste English Markdown here..."></textarea>
+          </div>
+
+          <div class="st-field">
+            <div class="cue-field-head">
+              <span>متن فارسی (Markdown)</span>
+              <label class="st-upload-btn">
+                <input type="file" accept=".md,.markdown,.txt" id="cue-upload-fa" hidden />
+                آپلود فایل .md
+              </label>
+            </div>
+            <textarea class="cue-textarea" id="cue-fa-md" placeholder="متن فارسی مقاله را اینجا بنویس یا پیست کن..."></textarea>
+          </div>
+
+          <details class="cue-advanced">
+            <summary>تنظیمات اضافی سئو (اختیاری — اگر خالی بماند خودکار پر می‌شود)</summary>
+            <div class="cue-advanced-grid">
+              <div class="cue-grid-2">
+                <label class="st-field">
+                  <span>دسته‌بندی انگلیسی</span>
+                  <input type="text" id="cue-en-cat" dir="ltr" placeholder="Guides" />
+                </label>
+                <label class="st-field">
+                  <span>دسته‌بندی فارسی</span>
+                  <input type="text" id="cue-fa-cat" placeholder="راهنماها" />
+                </label>
+              </div>
+              <div class="cue-grid-2">
+                <label class="st-field">
+                  <span>توضیح سئو انگلیسی</span>
+                  <input type="text" id="cue-en-desc" dir="ltr" placeholder="Short SEO summary in English" />
+                </label>
+                <label class="st-field">
+                  <span>توضیح سئو فارسی</span>
+                  <input type="text" id="cue-fa-desc" placeholder="خلاصهٔ کوتاه فارسی برای گوگل" />
+                </label>
+              </div>
+              <label class="st-field st-field-check">
+                <span>مقالهٔ ویژه (نمایش بالای وبلاگ)</span>
+                <input type="checkbox" id="cue-featured" />
+              </label>
+            </div>
+          </details>
+        </div>
+
+        <!-- Tab 2: JSON Paste -->
+        <div id="cue-tab-json" class="cue-advanced-grid" hidden>
+          <label class="st-field">
+            <span>JSON آمادهٔ دوزبانه (مستقیم از Cue پیست کن)</span>
+            <textarea class="cue-textarea cue-textarea-json" id="cue-json-input" dir="ltr" placeholder='{"slug":"my-guide","games":["openttd"],"en":{...},"fa":{...}}'></textarea>
+          </label>
+        </div>
+
+        <div class="cue-actions">
+          <div class="cue-actions-group">
+            <button type="button" class="retro-button" id="cue-publish-btn">انتشار مستقیم روی سایت</button>
+            <button type="button" class="retro-button retro-button-ghost" id="cue-pr-btn">ارسال به عنوان پیش‌نویس (PR)</button>
+          </div>
+          <button type="button" class="b-tool-btn" id="cue-clear-btn">پاک کردن فرم</button>
+        </div>
+      </div>
+
+      <div class="cue-helper-box">
+        <p><strong>برای ارسال به Cue:</strong> پیام آماده را کپی کن تا بداند دقیقاً از چه لینکی مقاله بفرستد.</p>
+        <div class="cue-actions-group">
+          <button type="button" class="b-tool-btn" id="cue-copy-link">کپی لینک همین صفحه</button>
+          <button type="button" class="b-tool-btn" id="cue-copy-prompt">کپی پیام آماده برای Cue</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../src/cue-publish.js?v=1" defer></script>
+</body>
+</html>

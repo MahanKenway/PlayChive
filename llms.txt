@@ -1,8 +1,8 @@
 # PLAYCHIVE
 
-> PLAYCHIVE is an independent, non-commercial browser hub for legally distributable open-source retro games, classic engines and experimental runtimes. Games run as WebAssembly or HTML5 directly in the browser, with no install and no account.
+> PLAYCHIVE is an independent, non-commercial browser arcade for free car racing, shooting/FPS, 3D web-swinging action (including Mard-e Ankabooti / مرد عنکبوتی), horror & zombie survival, puzzle and strategy games. Games run as WebAssembly or HTML5 directly in the browser, with no install and no account.
 
-Facts: 34 playable runtimes (33 with free bundled content), 64 catalog records in total, keyboard, touch (PSP-style), gamepad and fullscreen support, saves stored locally in the browser. Created by Mahan Tavakoli (MahanKenway). Languages: English and Persian (fa). Site: https://playchive.ir
+Highlights: free browser play, selective per-game Offline Pack downloads, keyboard/touch (PSP-style)/gamepad/fullscreen support, local saves on your device. Created by Mahan Tavakoli (MahanKenway). Languages: English and Persian (fa). Site: https://playchive.ir
 
 ## Play now
 
@@ -40,24 +40,21 @@ Facts: 34 playable runtimes (33 with free bundled content), 64 catalog records i
 - [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html): Exploration. Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly Doom II firefights.
 - [ECWolf](https://playchive.ir/ecwolf.html): Action. Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6 or .sod files locally.
 - [Pacman](https://playchive.ir/pacman.html): Arcade. Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight HTML5 arcade action.
+- [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html): Action. Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian & English UI with keyboard, touch.
 
 ## Guides and data
 
 - [PLAYCHIVE home](https://playchive.ir/): Searchable catalog with a static, crawlable game list.
 - [Full catalog for LLMs](https://playchive.ir/llms-full.txt): Every record with license, controls and rights status.
-- [Catalog JSON](https://playchive.ir/data/games.json): Machine-readable records for all 64 entries.
+- [Catalog JSON](https://playchive.ir/data/games.json): Machine-readable records for all 65 entries.
 - [Agent guide](https://playchive.ir/agent/): No-login discovery page for browser agents.
 - [OpenAPI description](https://playchive.ir/openapi.json): OpenAPI 3.1 spec of the read-only JSON endpoints (also listed in /.well-known/api-catalog).
 - [Persian guide](https://playchive.ir/fa/): Persian landing page (hreflang pair of the home page).
 - [Privacy](https://playchive.ir/privacy/): What is and is not collected.
 - [About and contact](https://playchive.ir/about/): Operator, imprint, licensing and how to reach the maintainer.
 - [Agent skills](https://playchive.ir/.well-known/agent-skills/index.json): Skills for browsing the catalog, launching games and describing rights.
-- [Journal (English)](https://playchive.ir/blog/): Editorial guides, comparisons, physics breakdowns and WebAssembly deep dives with embedded playable cards.
-- [Journal (Persian)](https://playchive.ir/fa/blog/): RTL Persian edition of the PLAYCHIVE Journal (hreflang pair).
-- [Journal for LLMs](https://playchive.ir/llms-blog.txt): Summary index of all Journal articles, FAQs and linked game IDs.
-- [Journal RSS (EN)](https://playchive.ir/blog/rss.xml) / [RSS (FA)](https://playchive.ir/fa/blog/rss.xml) / [JSON Feed (EN)](https://playchive.ir/blog/feed.json)
-- [MCP server](https://playchive.ir/mcp): Read-only MCP endpoint (Streamable HTTP, POST JSON-RPC) with tools search_games, get_game, list_genres, search_blog, get_blog_post, suggest_blog_topics; card at https://playchive.ir/.well-known/mcp-server-card.
-- [Authentication](https://playchive.ir/auth.md): No authentication or registration is needed; all read-only endpoints are public. Cue AI draft ingestion at POST /api/blog/cue-draft requires HMAC-SHA256 signing.
+- [MCP server](https://playchive.ir/mcp): Read-only MCP endpoint (Streamable HTTP, POST JSON-RPC) with tools search_games, get_game, list_genres; card at https://playchive.ir/.well-known/mcp-server-card.
+- [Authentication](https://playchive.ir/auth.md): No authentication or registration is needed; all endpoints are public and read-only.
 
 ## Rights and external entries
 
@@ -68,6 +65,5 @@ Entries marked `EXTERNAL LINK` are link-only references: PLAYCHIVE does not mirr
 ## Optional
 
 - [Sitemap](https://playchive.ir/sitemap.xml)
-- [Blog sitemap](https://playchive.ir/sitemap-blog.xml)
 - [Source repository](https://github.com/MahanKenway/PlayChive)
 - [Agent manifest](https://playchive.ir/agent-manifest.json)

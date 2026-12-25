@@ -14,6 +14,16 @@ These rules apply to every change, by people and by AI assistants. The owner is 
 
 - Write it as a Persian writer would, never as a literal translation. Read it aloud: if it sounds like a machine, rewrite it.
 - Address the reader informally with «تو» (باز کن، بساز، بازی کن). Short sentences, concrete verbs. No stiff words such as «مرورگرمحور».
+- **Avoid robotic / translationese words.** Use natural Iranian gamer Persian, not literal dictionary/academy equivalents:
+  - `Reset` → «پاک کردن فیلتر» / «از اول» / «ریست» (never «بازنشانی»)
+  - `Runtime` → «بازی» / «نسخهٔ مرورگری» / «موتور بازی» (never «اجراگر»)
+  - `Format` → «نوع بازی» / «نسخه» (never «قالب»)
+  - `Local storage / Local save` → «ذخیره روی دستگاه» / «سیو روی دستگاه» (never «ذخیرهٔ محلی»)
+  - `Session` → «دور بازی» / «همین صفحه» (never «نشست»)
+  - `Worker` → «سیستم دانلود آفلاین» (never «کارگر آفلاین»)
+  - `Catalog entry` → «بازی» / «مورد» (never «مدخل کاتالوگ»)
+  - `Depth deck` → «ویترین بازی‌ها» (never «دک عمقی»)
+- Familiar tech/gaming words (سیو، ریست، کش، گیم‌پد، آنلاین، فایل) are welcome when clearer than forced Persian coinages.
 - Use Persian digits (۲۴) in Persian prose, Latin digits in code, versions and game names. Use the half-space (ZWNJ) correctly: «بازی‌ها»، «می‌شود»، «ثبت‌نام».
 - Fonts: Vazirmatn for headings, Shabnam for body, both OFL, self-hosted from `assets/fonts` (licenses in `assets/licenses`). Do not add commercial fonts (IRANSans, Yekan Bakh, Dana and similar) or third-party font hosts.
 

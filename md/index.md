@@ -1,16 +1,16 @@
-# PLAYCHIVE: Free Classic and Open-Source Games in Your Browser
+# PLAYCHIVE: Free Browser Games — Car, Shooting & Action
 
-> Play 33 free retro and open-source games in your browser, from OpenTTD and LibreQuake to racers and puzzles. No install, no account.
+> Play free browser games with no install: car racing, shooting & FPS, 3D web-swinging action, zombie survival, puzzles and strategy on desktop or phone.
 
 Source: https://playchive.ir/
 
-## PLAYCHIVE: free classic and open-source games in your browser
+## PLAYCHIVE: free car racing, shooting, action & puzzle games in your browser
 
-PLAYCHIVE is a curated hub of 34 playable browser runtimes plus a rights-aware directory of 30 further catalog entries. Each game runs as WebAssembly or HTML5 in your browser: no install, no account, and saves stay on your device. PLAYCHIVE is non-commercial and keeps upstream license notices with every runtime. [فارسی](https://playchive.ir/fa/)
+PLAYCHIVE is a curated browser arcade where you can play free car racing, shooting and FPS games, 3D web-swinging action (including Mard-e Ankabooti), zombie survival, puzzles and strategy with no install, no account and local saves on your device. PLAYCHIVE is non-commercial and keeps upstream license notices with every runtime. [فارسی](https://playchive.ir/fa/)
 
-Last updated: 2026-12-18
+Last updated: 2026-12-22
 
-### Play now (34 games)
+### Play now in your browser
 
 - [Blasphemer](https://playchive.ir/blasphemer.html) (Fantasy shooter): Trade laser rifles for enchanted gauntlets and crossbows in this gothic dark-fantasy shooter running locally through Chocolate Heretic.
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action): Kick down doors, dodge crossfire and blast through top-down retro campaigns and dogfight arenas with full controller and touch support.
@@ -46,6 +46,7 @@ Last updated: 2026-12-18
 - [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration): Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly Doom II firefights.
 - [ECWolf](https://playchive.ir/ecwolf.html) (Action): Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6 or .sod files locally.
 - [Pacman](https://playchive.ir/pacman.html) (Arcade): Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight HTML5 arcade action.
+- [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html) (Action): Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian & English UI with keyboard, touch and.
 
 ### Doom-engine campaigns and local import
 
@@ -91,11 +92,15 @@ PLAYCHIVE does not host or mirror these projects, their assets or their servers.
 
 ### What is PLAYCHIVE?
 
-PLAYCHIVE is a curated browser hub for classic, open-source and freeware games. Independent WebAssembly and HTML5 runtimes let you play them directly in the browser, with no install and no account.
+PLAYCHIVE is a curated browser arcade for free action, car racing, shooting/FPS, horror & zombie survival, puzzle and strategy games. WebAssembly and HTML5 runtimes let you play instantly with no install and no account.
 
 ### Are the games free and do I need to install anything?
 
-Games marked Ready or Free / bundled are free and include the content they need. Nothing has to be installed and no account is required. ECWolf also bundles Wolfenstein 3D Shareware Episode 1 for instant play, while registered .wl6 or .sod files remain local-only.
+Yes. Playable games bundle the content they need and launch straight in your browser on desktop or phone. Nothing has to be installed and no account is required. ECWolf also includes Wolfenstein 3D Shareware Episode 1, while registered .wl6 or .sod files remain local-only.
+
+### Can I save only my favorite games for offline play?
+
+Yes. Open Offline Pack at the top of the page to tick only the games you want to save on your device—no need to download the whole archive.
 
 ### Does PLAYCHIVE work on phones and with controllers?
 

@@ -587,6 +587,12 @@
       "name": "Pacman",
       "genre": "Arcade",
       "playUrl": "https://github.com/mumuy/pacman"
+    },
+    {
+      "id": "marde-ankabooti",
+      "name": "Mard-e Ankabooti",
+      "genre": "Action",
+      "playUrl": "https://github.com/earthtojake/swingverse"
     }
   ]
 }

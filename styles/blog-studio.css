@@ -559,3 +559,185 @@ html[data-theme="dark"] .st-check-item.is-warn { color: #fcd34d; }
   .st-lib-btns { width: 100%; }
   .st-lib-btns .b-tool-btn { flex: 1; min-height: 40px; }
 }
+
+/* ---- Simple one-link /cue/ passcode publisher ---- */
+.cue-main {
+  width: min(860px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 68px;
+  display: grid;
+  gap: 18px;
+}
+.cue-gate {
+  border: 1px solid var(--line-strong);
+  border-top: 3px solid var(--lime);
+  background: var(--surface-strong);
+  padding: clamp(22px, 4vw, 34px);
+  display: grid;
+  gap: 14px;
+  max-width: 480px;
+  width: 100%;
+  margin: 36px auto;
+}
+.cue-gate h1 {
+  margin: 0;
+  font-size: clamp(22px, 3vw, 28px);
+  line-height: 1.3;
+}
+.cue-gate-form {
+  display: grid;
+  gap: 12px;
+}
+.cue-gate-form input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--ink);
+  font: 600 18px/1.2 var(--font-mono);
+  letter-spacing: 0.16em;
+  text-align: center;
+}
+.cue-gate-form input[type="password"]:focus {
+  outline: 2px solid var(--lime);
+  outline-offset: 1px;
+}
+.cue-gate-btn {
+  width: 100%;
+  justify-content: center;
+  min-height: 46px;
+  font-size: 15px;
+}
+.cue-card {
+  border: 1px solid var(--line-strong);
+  border-top: 3px solid var(--lime);
+  background: var(--surface-strong);
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+}
+.cue-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.cue-tab-btn.is-active {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.cue-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.cue-card input[type="search"] {
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 11px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--ink);
+  font: 13.5px/1.3 var(--font-body);
+}
+.cue-card input[type="search"]:focus {
+  outline: 2px solid var(--lime);
+  outline-offset: 1px;
+}
+.cue-textarea {
+  width: 100%;
+  min-height: 190px;
+  padding: 12px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper);
+  color: var(--ink);
+  font: 14px/1.7 var(--font-body);
+  resize: vertical;
+}
+.cue-textarea-json {
+  min-height: 290px;
+  font: 12.5px/1.6 var(--font-mono);
+}
+.cue-textarea:focus {
+  outline: 2px solid var(--lime);
+  outline-offset: 1px;
+}
+.cue-field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.cue-advanced {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  padding: 12px 14px;
+}
+.cue-advanced summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.cue-advanced-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+.cue-result {
+  border: 1px solid var(--line-strong);
+  background: var(--lime-soft);
+  padding: 14px 16px;
+  display: grid;
+  gap: 6px;
+  font-size: 13.5px;
+}
+.cue-result.is-err {
+  background: rgba(180, 35, 24, 0.1);
+  border-color: #b42318;
+}
+.cue-result a {
+  color: var(--accent-link);
+  font-weight: 600;
+  word-break: break-all;
+}
+.cue-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.cue-actions-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cue-helper-box {
+  border: 1px dashed var(--line-strong);
+  background: var(--paper);
+  padding: 14px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cue-helper-box p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+@media (max-width: 680px) {
+  .cue-main { width: calc(100% - 20px); padding: 18px 0 48px; }
+  .cue-gate { margin: 18px auto; }
+  .cue-grid-2 { grid-template-columns: 1fr; }
+  .cue-textarea, .cue-field input[type="text"] { font-size: 16px; }
+  .cue-actions-group { width: 100%; }
+  .cue-actions-group .retro-button { flex: 1 1 140px; justify-content: center; min-height: 44px; }
+}
+

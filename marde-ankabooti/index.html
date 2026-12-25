@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>مرد عنکبوتی | Mard-e Ankabooti</title>
+<link rel="canonical" href="https://playchive.ir/marde-ankabooti/">
+<meta name="description" content="بازی مرد عنکبوتی در مرورگر؛ تاب خوردن بین برج‌های شهر با گرافیک سه‌بعدی و کنترل لمسی و کیبورد.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مرد عنکبوتی | Mard-e Ankabooti">
+<meta property="og:title" content="مرد عنکبوتی | Mard-e Ankabooti">
+<meta property="og:description" content="بازی مرد عنکبوتی در مرورگر؛ تاب خوردن بین برج‌های شهر با گرافیک سه‌بعدی و کنترل لمسی و کیبورد.">
+<meta property="og:url" content="https://playchive.ir/marde-ankabooti/">
+<meta property="og:image" content="https://playchive.ir/marde-ankabooti/share.jpg?v=ae3bb2d9f4">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rook swings on a line over a painted city at sunset, the sun low above the river and its bridge.">
+<meta name="twitter:card" content="player">
+<meta name="twitter:site" content="@MahanKenway">
+<meta name="twitter:creator" content="@MahanKenway">
+<meta name="twitter:title" content="مرد عنکبوتی | Mard-e Ankabooti">
+<meta name="twitter:description" content="بازی مرد عنکبوتی در مرورگر؛ تاب خوردن بین برج‌های شهر با گرافیک سه‌بعدی و کنترل لمسی و کیبورد.">
+<meta name="twitter:image" content="https://playchive.ir/marde-ankabooti/share.jpg?v=ae3bb2d9f4">
+<meta name="twitter:image:alt" content="Rook swings on a line over a painted city at sunset, the sun low above the river and its bridge.">
+<meta name="twitter:player" content="https://playchive.ir/marde-ankabooti/">
+<meta name="twitter:player:width" content="1200">
+<meta name="twitter:player:height" content="630">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#18152f">
+<link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" crossorigin href="./assets/index-C8ViOEba.css">
+<style>
+#poster{position:fixed;inset:0;z-index:20;display:grid;place-items:center;width:100%;border:0;padding:0;cursor:pointer;
+  background:#18152f url(./share.jpg?v=ae3bb2d9f4) center/cover no-repeat}
+#poster span{display:flex;align-items:center;gap:.5em;padding:.55em 1.2em .55em 1em;border-radius:2em;
+  background:#ffce94;color:#18152f;font:700 clamp(16px,3.4vmin,24px)/1 system-ui,sans-serif;
+  box-shadow:0 .2em 1.4em #18152f88}
+#poster span::before{content:"";border-style:solid;border-width:.5em 0 .5em .8em;border-color:transparent #18152f}
+#poster:hover span,#poster:focus-visible span{background:#ffe0a8}
+#open-full{position:fixed;z-index:30;top:env(safe-area-inset-top,0px);right:env(safe-area-inset-right,0px);
+  display:flex;align-items:center;min-width:44px;height:44px;padding:0 6px;color:#ffedcf;text-decoration:none;
+  font:600 14px/1 system-ui,sans-serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#open-full>span{display:flex;align-items:center;gap:6px;padding:7px 11px 7px 9px;border-radius:2em;
+  background:#161328c4;box-shadow:0 1px 6px #18152f66}
+#open-full svg{width:16px;height:16px;flex:none;color:#ffbd75}
+#open-full:hover>span,#open-full:focus-visible>span{background:#161328f2}
+@media (max-width:419px){
+  #open-full{width:44px;padding:0;justify-content:center}
+  #open-full>span{padding:7px;gap:0}
+  #open-full .label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+/* On a short card the jump button comes up close: the link keeps clear of it. */
+@media (max-width:419px) and (max-height:260px){#open-full{height:34px}}
+#new-tab{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:10px;background:#100c2461;
+  color:#201b34;font:500 15px/1.35 system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+#new-tab .sheet{position:relative;width:min(430px,100%);max-height:100%;overflow:auto;padding:16px 20px 18px;
+  background:radial-gradient(ellipse at 12% 18%,#fff5d9 7%,transparent 63%),#ffedcf;
+  box-shadow:-2px 2px #1d1a36,2px 2px #1d1a36,4px 6px #ef6161;transform:rotate(-.55deg)}
+#new-tab h2{margin:0 40px 8px 0;font:italic 800 25px/1 system-ui,sans-serif;letter-spacing:-.02em;
+  text-transform:uppercase;text-shadow:-1.2px 1px #ff9f74}
+#new-tab p{margin:0 0 12px}
+#new-tab .how{margin:0 -3px;padding:1px 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+#new-tab .how.nudge{background:#ffbd75;animation:new-tab-nudge .8s ease}
+@keyframes new-tab-nudge{0%{background:#ffbd7500}30%{background:#ff9f74}}
+#new-tab kbd{display:inline-block;min-width:22px;padding:2px 5px;border-radius:3px;background:#201b34;color:#ffedcf;
+  font:700 13px/1.15 system-ui,sans-serif;text-align:center}
+#new-tab .go,#new-tab button{display:flex;align-items:center;justify-content:center;gap:7px;border:0;margin:0;
+  font:700 15px/1 system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+#new-tab .go{height:44px;margin-bottom:12px;background:#201b34;color:#ffedcf;text-decoration:none;transform:rotate(.4deg)}
+#new-tab .go svg{width:17px;height:17px;color:#ffbd75}
+#new-tab .go:hover,#new-tab .go:focus-visible{background:#473150}
+#new-tab .or{margin-bottom:6px;font-size:14px}
+#new-tab .copy{display:flex;gap:8px}
+#new-tab input{flex:1;min-width:0;height:38px;padding:0 9px;border:2px solid #201b34;border-radius:0;background:#fff8e8;
+  color:#201b34;font:500 14px/1 ui-monospace,Menlo,Consolas,monospace;-webkit-user-select:text;user-select:text}
+#new-tab .copy button{flex:none;min-width:96px;height:38px;padding:0 12px;background:#ffbd75;color:#201b34}
+#new-tab .copy button:hover{background:#ffce94}
+#new-tab .close{position:absolute;top:6px;right:6px;width:38px;height:38px;padding:0;background:none;color:#201b34}
+#new-tab .close svg{width:18px;height:18px}
+#new-tab :focus-visible{outline:2px solid #ef6161;outline-offset:2px}
+/* On a short card, as X plays it at 600 by 314, a tighter sheet. */
+@media (max-height:380px){
+  #new-tab .sheet{padding:11px 16px 13px}
+  #new-tab h2{font-size:22px;margin-bottom:6px}
+  #new-tab p{margin-bottom:9px}
+  #new-tab .go{height:40px;margin-bottom:9px}
+  #new-tab .or{margin-bottom:5px}
+  #new-tab input,#new-tab .copy button{height:36px}
+}
+@media (prefers-reduced-motion:reduce){#new-tab .how.nudge{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="scene" aria-label="Move with WASD, hold Shift to sprint, press Space to jump, hold E to swing, and press Escape for all controls."></canvas>
+<div id="dawn">
+  <h1 id="dawn-title">مرد عنکبوتی</h1><div id="mk-sub-title">MARD-E ANKABOOTI</div>
+  <svg viewBox="0 0 256 112" id="dawn-progress" role="progressbar" aria-label="Loading the city"
+       aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <defs>
+      <linearGradient id="ember" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="#ffe998"/><stop offset="1" stop-color="#ff5367"/>
+      </linearGradient>
+      <pattern id="dots" width="4.3" height="4.3" patternTransform="rotate(30)" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r=".96" fill="#ed584b"/>
+      </pattern>
+    </defs>
+    <g class="sun">
+      <circle cx="132" cy="49" r="34" fill="url(#ember)"/>
+      <circle cx="132" cy="49" r="34" fill="url(#dots)" opacity=".27"/>
+      <path fill="#18152f" d="M51 40l74 1-34 1zm57-13 52 1.8 29-2.3-37 .2zM166 20l-18 2 51-1z"/>
+    </g>
+    <path fill="#18152f" d="M26 88l3-42 20-3 2 20h9l1-32 10-.8 2 31h5l1-16h10l.5 18h9l1-10 8-1 .6-17 9-1 1 35h8l.6-9 6-1v-8l7-4 .6 5 3 2v7h6l.5-16.5 13-2 .3 18h9l1-27 12 .7.3 30h7l1-19 11-3 2 25h11v26z"/>
+    <g fill="none" stroke="#ed8988" stroke-width="1.1" opacity=".65">
+      <path d="M38 57l10-.4v8m8 5 .5-9H61m11-22 .5 21h5m10-14 1 15.5H95M98 63l.8-10 8-.6 1-17.1 9-1 .8 32M126 70l1-9h6v-9l7-4m10 13 1-16 12-1.4.5 18M173 60l1-25 12 .5.4 18M197 69l-1-22m14 19 7 1"/>
+      <path d="M107 34l5-4 5 4m-5-3V17M172 40l8-13 8 10M180 27v-7m-80 46 3-.4m0-8-2 .6m60-10-6 .5m5 7-4-.1M137 57v3"/>
+    </g>
+    <path fill="#8a536e" d="M23 83l161-3 52 1-40 2-101 1-18-1.8z"/>
+    <path class="progress" fill="#ffcc8d" d="M23 81l170-1 43 2-57 1 12 1-168-1z"/>
+  </svg>
+  <div id="dawn-percent" aria-hidden="true">0%</div>
+  <div id="dawn-stage" role="status"></div>
+  <div id="mk-credit" role="contentinfo"><div id="mk-credit-main">ساخته شده توسط <b>MahanKenway</b></div><div id="mk-credit-sub">بر پایه پروژه متن‌باز Swingverse (MIT) — اثر Jake Fitzgerald / Thompson Labs LLC</div></div>
+  <div id="dawn-message" role="status"></div>
+  <button type="button" hidden>Try again</button>
+  <noscript>Enable JavaScript to play.</noscript>
+</div>
+<!-- "Made with RenderBoy" (src/renderboy.js) in the lower right corner once play starts. -->
+<a id="made-with" class="renderboy mk-badge" href="../marde-ankabooti.html" target="_top" rel="noopener"><span id="made-with-text">ساخته شده توسط <b>MahanKenway</b></span></a>
+<script>
+// The title and the percentage show once their type is ready, or in a
+// plain heavy italic if it is slow to come: never one face, then the other.
+(()=>{
+  const dawn=document.getElementById('dawn'),set=type=>{if(!dawn.dataset.type)dawn.dataset.type=type}
+  if(!document.fonts)return set('plain')
+  document.fonts.load("italic 800 1em 'Barlow Condensed'",'swingverse 0123456789%').then(f=>set(f.length?'ready':'plain'),()=>set('plain'))
+  setTimeout(()=>set('plain'),2500)
+})()
+</script>
+<script>
+{
+  const start=()=>{
+    const game=document.createElement('script')
+    game.type='module'
+    game.src="./assets/index-BpyiQusV.js"
+    document.head.append(game)
+  }
+  if(true||!(function framed(view = globalThis) {
+  try {
+    return view.top !== view.self;
+  } catch {
+    return true;
+  }
+})())start()
+  else{
+    document.body.insertAdjacentHTML('afterbegin',"<a id=\"open-full\" href=\"https://playchive.ir/\" target=\"_blank\" rel=\"noopener\" aria-label=\"تمام‌صفحه\"><span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10.4 4.3 4.4 4.6l-.3 15.3 15.4-.4.3-6\"/><path d=\"m13.7 3.7 6.6-.3-.2 6.6M20.2 3.6l-8.9 8.9\"/></svg><span class=\"label\">تمام‌صفحه</span></span></a>")
+    const guard=function guardLink(link, html, plain, key, view = globalThis) {
+  const doc = view.document;
+  const fine = () => view.matchMedia?.("(pointer: fine)").matches !== false;
+  let panel = null, copied;
+  const close = () => {
+    if (!panel) return;
+    panel.remove();
+    panel = null;
+    clearTimeout(copied);
+    link.focus({ preventScroll: true });
+  };
+  async function copy(button) {
+    const field = panel.querySelector("input");
+    field.focus({ preventScroll: true });
+    field.select();
+    let done = false;
+    try {
+      done = doc.execCommand("copy");
+    } catch {
+    }
+    if (!done) try {
+      await view.navigator.clipboard.writeText(field.value);
+      done = true;
+    } catch {
+    }
+    if (!done || !button.isConnected) return;
+    button.textContent = button.dataset.copied;
+    clearTimeout(copied);
+    copied = setTimeout(() => {
+      button.textContent = button.dataset.label;
+    }, 1800);
+  }
+  function open() {
+    doc.body.insertAdjacentHTML("beforeend", html);
+    panel = doc.getElementById("new-tab");
+    panel.querySelector("kbd").textContent = key(view.navigator);
+    const go = panel.querySelector(".go"), how = panel.querySelector(".how"), button = panel.querySelector(".copy button");
+    button.dataset.label = button.textContent;
+    panel.addEventListener("click", (e) => {
+      if (e.target === panel || e.target.closest(".close")) return close();
+      if (e.target.closest(".copy button")) return void copy(button);
+    });
+    go.addEventListener("click", (e) => {
+      if (!plain(e, fine())) return void setTimeout(close);
+      e.preventDefault();
+      how.classList.remove("nudge");
+      void how.offsetWidth;
+      how.classList.add("nudge");
+    });
+    go.addEventListener("auxclick", (e) => {
+      if (e.button === 1) setTimeout(close);
+    });
+    go.focus({ preventScroll: true });
+  }
+  link.addEventListener("click", (e) => {
+    if (!plain(e, fine())) return;
+    e.preventDefault();
+    if (!panel) open();
+  });
+  doc.addEventListener("keydown", (e) => {
+    if (!panel || e.key !== "Escape") return;
+    e.preventDefault();
+    close();
+  });
+}
+    guard(document.getElementById('open-full'),"<div id=\"new-tab\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"new-tab-title\"><div class=\"sheet\"><button type=\"button\" class=\"close\" aria-label=\"Close\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\"><path d=\"M6 6.4 18 17.6M17.7 6.2 6.2 17.8\"/></svg></button><h2 id=\"new-tab-title\">Open in a new tab</h2><p>Games opened from X can't use your mouse to look around. <span class=\"how\">Hold <kbd>Ctrl</kbd> and click Open game to play in a new tab.</span></p><a class=\"go\" href=\"https://playchive.ir/\" target=\"_blank\" rel=\"noopener\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10.4 4.3 4.4 4.6l-.3 15.3 15.4-.4.3-6\"/><path d=\"m13.7 3.7 6.6-.3-.2 6.6M20.2 3.6l-8.9 8.9\"/></svg><span>Open game</span></a><p class=\"or\">Or copy the link into a new tab</p><div class=\"copy\"><input readonly value=\"https://playchive.ir/\" aria-label=\"Link to the game\" spellcheck=\"false\"><button type=\"button\" data-copied=\"Copied\">Copy link</button></div></div></div>",function plainClick(event, fine) {
+  if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey) return false;
+  if (event.pointerType === "touch" || event.pointerType === "pen") return false;
+  return !!fine;
+},function tabKey(nav) {
+  const platform = nav?.userAgentData?.platform || nav?.platform || "";
+  return /mac/i.test(platform) ? "\u2318" : "Ctrl";
+})
+    const poster=document.createElement('button')
+    poster.type='button'
+    poster.id='poster'
+    poster.innerHTML='<span>برای شروع بزن</span>'
+    poster.onclick=()=>{
+      // A frame without its own origin cannot load the scene: play in a tab.
+      if(self.origin==='null')return void open('/','_blank','noopener')
+      poster.remove()
+      start()
+    }
+    document.body.append(poster)
+  }
+}
+</script>
+</body></html>

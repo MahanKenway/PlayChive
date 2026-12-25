@@ -840,6 +840,11 @@
     try { sessionStorage.removeItem(STORAGE_TOKEN); } catch {}
   });
 
+  $('st-copy-quick-url')?.addEventListener('click', async () => {
+    const clean = $('st-api-base').value.trim().replace(/\/+$/, '') || apiBase;
+    await navigator.clipboard.writeText(`${clean}/cue/`).catch(() => {});
+    showToast('لینک سادهٔ انتشار (با رمز) کپی شد.');
+  });
   $('st-copy-setup-md').addEventListener('click', async () => {
     const clean = $('st-api-base').value.trim().replace(/\/+$/, '') || apiBase;
     await navigator.clipboard.writeText(`${clean}/blog/cue-setup.md`).catch(() => {});

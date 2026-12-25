@@ -36,9 +36,9 @@ Pacman is developed by Haole Zheng / mumuy. License and attribution: MIT · attr
 ### More playable games on PLAYCHIVE
 
 - [Armawebtron](https://playchive.ir/armawebtron.html) (Arcade)
+- [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html) (Action)
 - [Blasphemer](https://playchive.ir/blasphemer.html) (Fantasy shooter)
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
 - [GNU FreeDink](https://playchive.ir/freedink.html) (Exploration)
-- [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
 
 [Browse the full PLAYCHIVE catalog](https://playchive.ir/)

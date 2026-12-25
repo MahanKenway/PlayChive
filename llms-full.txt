@@ -412,6 +412,18 @@ Clear pellets through twelve crisp mazes while four smart pathfinding ghosts cor
 - Play: https://playchive.ir/pacman.html
 - Controls: keyboard, touch, fullscreen
 
+### Mard-e Ankabooti
+
+Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian & English UI with keyboard, touch and gamepad controls.
+
+- Genre: Action
+- Developer: MahanKenway (MIT base: Swingverse)
+- License: MIT · Swingverse attribution retained
+- Status: Free / bundled · MIT bundle
+- Runtime: Bundled HTML5 runtime
+- Play: https://playchive.ir/marde-ankabooti.html
+- Controls: keyboard, touch, gamepad, fullscreen
+
 ## Doom-engine campaigns and local import
 
 ### Freedoom: Phase 1
