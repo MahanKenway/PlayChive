@@ -14,7 +14,6 @@ tags:
   - "design-principles"
 games:
   - javascript-tetris
-  - pacman-mit
 featured: false
 draft: false
 keyTakeaway: "Memorable games make goals clear, teach through play, give readable feedback, and make failure a reason to try again—not a reason to quit."
@@ -73,8 +72,6 @@ Those are not exactly the same trick: one makes an action’s result easier to r
 ## 4. One failure shouldn’t always send you back to square one
 
 In **Pac-Man**, the goal is clear: eat the dots, avoid the ghosts, and chase a higher score. The arcade version offered a long-term challenge, too. According to [Bandai Namco’s official history](https://pacman.com/en/history/), achieving a perfect score required clearing all 256 stages without a miss.
-
-[[game:pacman-mit]]
 
 Modern games keep that “just one more try” feeling, but they don’t always make you replay several minutes after every mistake. **Celeste** breaks its platforming into short challenges and usually brings you back quickly after a failure. You can try the jump again without retracing a long stretch of the level. [Eurogamer’s review](https://www.eurogamer.net/celeste-review) notes the quick respawns and small goals, such as collecting items or beating a time.
 

@@ -2,14 +2,7 @@
 
 Read this document once to self-configure automated bilingual (`en` + `fa`) publishing on **PLAYCHIVE** (`https://playchive.ir`).
 
-> Security notice: This file intentionally contains **zero secrets**. Ask the owner (Mahan) to supply `CUE_PASSCODE` (or `CUE_STUDIO_TOKEN`) privately—never echo passcodes or tokens in articles, logs, or public URLs.
-
-## 0. Simplest Flow — One Passcode Link (Recommended)
-
-- **Human / Mobile quick publisher:** `https://playchive.ir/cue/` (enter `CUE_PASSCODE` to unlock direct publish or Draft PR).
-- **Automated API login:** `POST https://playchive.ir/api/blog/cue-login` with JSON body `{"passcode": "<CUE_PASSCODE>"}`.
-  - Returns `{ "ok": true, "token": "<SHORT_LIVED_BEARER_TOKEN>", "expiresIn": 7200 }`.
-  - Pass `Authorization: Bearer <token>` to `GET /api/blog/cue-studio/status` and `POST /api/blog/cue-studio/publish` (`mode`: `"publish"` | `"draft-pr"` | `"kv"`).
+> Security notice: This file intentionally contains **zero secrets**. Ask the owner (Mahan) to supply `CUE_STUDIO_TOKEN` privately via secret storage—never echo tokens in articles, logs, or public URLs.
 
 ## 1. Endpoints you should save
 
@@ -17,7 +10,7 @@ Read this document once to self-configure automated bilingual (`en` + `fa`) publ
   - Tools: `suggest_blog_topics`, `search_blog`, `get_blog_post`, `search_games`, `get_game`, `list_genres`
 - **Live JSON Setup Manifest:** `https://playchive.ir/api/blog/cue-setup`
 - **Studio GUI (for human review & side-by-side EN/FA upload):** `https://playchive.ir/blog/studio/#token=<CUE_STUDIO_TOKEN>`
-- **Full-Access Studio API** (requires header `Authorization: Bearer <SESSION_TOKEN_OR_CUE_STUDIO_TOKEN>`):
+- **Full-Access Studio API** (requires header `Authorization: Bearer <CUE_STUDIO_TOKEN>`):
   - `GET  https://playchive.ir/api/blog/cue-studio/status` — check connection, capabilities & KV drafts
   - `POST https://playchive.ir/api/blog/cue-studio/publish` — create or update an article (`mode`: `"publish"` | `"draft-pr"` | `"kv"`)
   - `GET  https://playchive.ir/api/blog/cue-studio/draft/<slug>` — load a saved KV draft
@@ -28,15 +21,13 @@ Read this document once to self-configure automated bilingual (`en` + `fa`) publ
 
 ## 2. One-time checklist for the owner
 
-If `GET https://playchive.ir/api/blog/cue-studio/status` or `POST /api/blog/cue-login` returns `503`, ask the owner to run once:
+If `GET https://playchive.ir/api/blog/cue-studio/status` returns `503`, ask the owner to run once:
 
 ```bash
-wrangler secret put CUE_PASSCODE         # your chosen passcode for /cue/ and /api/blog/cue-login
+openssl rand -hex 32
+wrangler secret put CUE_STUDIO_TOKEN     # paste generated token (also save in Cue secrets)
 wrangler secret put GITHUB_TOKEN         # GitHub fine-grained PAT (Contents: RW, Pull requests: RW)
 wrangler secret put GITHUB_REPO          # "MahanKenway/PlayChive"
-# Optional:
-wrangler secret put CUE_SESSION_SECRET   # random 32-byte hex for signing short-lived Bearer tokens
-wrangler secret put CUE_STUDIO_TOKEN     # optional long-lived token for /blog/studio/#token=...
 ```
 
 ## 3. Exact workflow for every article
@@ -107,7 +98,7 @@ wrangler secret put CUE_STUDIO_TOKEN     # optional long-lived token for /blog/s
 
 ## 5. Current published slugs (do not duplicate)
 
-`open-source-browser-games-no-download`, `openttd-vs-freerct-vs-micropolisjs`, `tailuge-billiards-physics-guide`, `how-webassembly-runs-classic-engines`
+`why-retro-games-still-feel-so-good`, `open-source-browser-games-no-download`, `openttd-vs-freerct-vs-micropolisjs`, `tailuge-billiards-physics-guide`, `how-webassembly-runs-classic-engines`
 
 ## 6. Uncovered playable games (live topic gaps)
 
@@ -126,7 +117,6 @@ wrangler secret put CUE_STUDIO_TOKEN     # optional long-lived token for /blog/s
 - `rocksndiamonds` — Rocks'n'Diamonds (Rock & Gem Action Puzzle)
 - `beats-into-shapes` — Beats into Shapes (Rhythm)
 - `2048` — 2048 (Arcade Puzzle)
-- `javascript-tetris` — JavaScript Tetris (Arcade Puzzle)
 - `adarkroom` — A Dark Room (Exploration)
 - `digger-remastered` — Digger Remastered (Action)
 - `ancient-aliens` — Ancient Aliens (Action)

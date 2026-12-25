@@ -1,8 +1,29 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-25",
   "posts": {
     "en": [
+      {
+        "slug": "why-retro-games-still-feel-so-good",
+        "lang": "en",
+        "title": "Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use",
+        "description": "Retro games are more than nostalgia. From teaching through play to instant feedback, these five classic design tricks still shape modern games.",
+        "excerpt": "A five-point look at the design choices behind classic games—and why modern favorites still use them to teach, challenge, and bring players back.",
+        "date": "2026-12-25",
+        "updated": "2026-12-25",
+        "category": "Features",
+        "tags": [
+          "retro-games",
+          "game-design",
+          "design-principles"
+        ],
+        "games": [
+          "javascript-tetris"
+        ],
+        "wordCount": 1240,
+        "readMinutes": 7,
+        "url": "https://playchive.ir/blog/why-retro-games-still-feel-so-good/"
+      },
       {
         "slug": "open-source-browser-games-no-download",
         "lang": "en",
@@ -108,6 +129,27 @@
     ],
     "fa": [
       {
+        "slug": "why-retro-games-still-feel-so-good",
+        "lang": "fa",
+        "title": "چرا بازی‌های رترو هنوز این‌قدر می‌چسبند؟ ۵ ترفند طراحی که بازی‌های امروز هنوز از آن‌ها استفاده می‌کنند",
+        "description": "بازی‌های قدیمی فقط نوستالژی نیستند. از آموزش بدون کلاس درس تا بازخورد فوری، این ۵ ترفند طراحی هنوز در بازی‌های امروز زنده‌اند.",
+        "excerpt": "از ماریو تا سِلِست: پنج اصل طراحی که کمک می‌کنند بازی را زود بفهمی، بهتر شوی و بعد از باخت دوباره برگردی.",
+        "date": "2026-12-25",
+        "updated": "2026-12-25",
+        "category": "مقاله‌های بازی",
+        "tags": [
+          "بازی‌های رترو",
+          "طراحی بازی",
+          "بازی‌های ویدیویی"
+        ],
+        "games": [
+          "javascript-tetris"
+        ],
+        "wordCount": 1378,
+        "readMinutes": 8,
+        "url": "https://playchive.ir/fa/blog/why-retro-games-still-feel-so-good/"
+      },
+      {
         "slug": "open-source-browser-games-no-download",
         "lang": "fa",
         "title": "بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود",
@@ -212,6 +254,22 @@
     ]
   },
   "backlinks": {
+    "javascript-tetris": {
+      "en": [
+        {
+          "slug": "why-retro-games-still-feel-so-good",
+          "title": "Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use",
+          "url": "blog/why-retro-games-still-feel-so-good/"
+        }
+      ],
+      "fa": [
+        {
+          "slug": "why-retro-games-still-feel-so-good",
+          "title": "چرا بازی‌های رترو هنوز این‌قدر می‌چسبند؟ ۵ ترفند طراحی که بازی‌های امروز هنوز از آن‌ها استفاده می‌کنند",
+          "url": "fa/blog/why-retro-games-still-feel-so-good/"
+        }
+      ]
+    },
     "openttd": {
       "en": [
         {
@@ -545,12 +603,6 @@
       "name": "2048",
       "genre": "Arcade Puzzle",
       "playUrl": "2048.html"
-    },
-    {
-      "id": "javascript-tetris",
-      "name": "JavaScript Tetris",
-      "genre": "Arcade Puzzle",
-      "playUrl": "javascript-tetris.html"
     },
     {
       "id": "adarkroom",

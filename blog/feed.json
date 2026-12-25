@@ -6,6 +6,24 @@
   "language": "en",
   "items": [
     {
+      "id": "https://playchive.ir/blog/why-retro-games-still-feel-so-good/",
+      "url": "https://playchive.ir/blog/why-retro-games-still-feel-so-good/",
+      "title": "Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use",
+      "summary": "Retro games are more than nostalgia. From teaching through play to instant feedback, these five classic design tricks still shape modern games.",
+      "date_published": "2026-12-25T09:00:00Z",
+      "date_modified": "2026-12-25T09:00:00Z",
+      "authors": [
+        {
+          "name": "Mahan Tavakoli"
+        }
+      ],
+      "tags": [
+        "retro-games",
+        "game-design",
+        "design-principles"
+      ]
+    },
+    {
       "id": "https://playchive.ir/blog/open-source-browser-games-no-download/",
       "url": "https://playchive.ir/blog/open-source-browser-games-no-download/",
       "title": "Best Free Open-Source Browser Games With No Download",
