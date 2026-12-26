@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#17131f" />
+  <meta name="application-name" content="PLAYCHIVE" />
+  <link rel="icon" href="assets/favicon.ico?v=gamecube-1" type="image/x-icon" />
+  <style>
+    :root { --paper:#e8ecea; --ink:#071126; --night:#17131f; --accent:#e03c31; --gold:#ffbd75; --line:rgba(7,17,38,.22); --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    * { box-sizing:border-box; }
+    body { min-height:100vh; margin:0; color:var(--ink); background:var(--paper); font:14px/1.55 Arial,sans-serif; }
+    body::before { content:''; position:fixed; inset:0; pointer-events:none; opacity:.65; background:linear-gradient(rgba(7,17,38,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(7,17,38,.045) 1px,transparent 1px); background-size:36px 36px; }
+    main { position:relative; width:min(1180px,calc(100% - 36px)); margin:0 auto; padding:24px 0 48px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding-bottom:14px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .brand { color:var(--ink); font:700 28px/.9 Arial,sans-serif; letter-spacing:-.08em; text-decoration:none; }
+    .brand b { color:var(--accent); font-weight:600; }
+    .header-actions { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+    .back,.utility { border:1px solid var(--line); padding:9px 13px; color:var(--ink); background:rgba(255,255,255,.5); font:11px var(--mono); letter-spacing:.04em; text-decoration:none; cursor:pointer; }
+    .utility--primary { background:#17131f; color:#ffedcf; border-color:#17131f; }
+    .eyebrow { margin:34px 0 10px; color:#8a2c24; font:10px var(--mono); text-transform:uppercase; letter-spacing:.11em; }
+    .eyebrow span { color:var(--ink); padding-right:12px; margin-right:12px; border-right:1px solid var(--line); }
+    h1 { max-width:860px; margin:0; font-size:clamp(34px,6vw,68px); line-height:.96; letter-spacing:-.04em; font-weight:700; }
+    .intro { max-width:780px; margin:18px 0 26px; color:#354169; font-size:15px; }
+    .panel { display:grid; grid-template-columns:minmax(0,1fr) 290px; gap:20px; padding:16px; border:1px solid var(--line); background:rgba(255,255,251,.55); box-shadow:12px 14px 0 rgba(7,17,38,.07); }
+    .play-area { min-width:0; overflow:hidden; background:#17131f; border:1px solid var(--accent); position:relative; }
+    .game-frame { display:block; width:100%; aspect-ratio:16/9; min-height:460px; border:0; background:#17131f; outline:0; }
+    .play-area:fullscreen { width:100vw; height:100vh; display:flex; flex-direction:column; background:#17131f; }
+    .play-area:fullscreen .game-frame { width:100%; height:100vh; aspect-ratio:auto; }
+    .result { display:grid; align-content:start; gap:12px; padding:4px; }
+    .result > span { color:var(--accent); font:10px var(--mono); text-transform:uppercase; letter-spacing:.1em; }
+    .status { padding:12px; border:1px solid rgba(7,17,38,.25); background:#17131f; color:#ffedcf; font:12px/1.65 Vazirmatn,Tahoma,Arial,sans-serif; direction:rtl; text-align:right; }
+    .status b { color:#ffbd75; }
+    .facts { margin:0; display:grid; border-top:1px solid var(--line); }
+    .facts div { padding:9px 0; border-bottom:1px solid var(--line); }
+    .facts dt { color:#58638a; font:10px var(--mono); text-transform:uppercase; }
+    .facts dd { margin:3px 0 0; font-size:12px; }
+    .notice { margin:22px 0 0; padding:14px 18px; border:1px solid rgba(224,60,49,.35); background:rgba(224,60,49,.07); color:#303b61; font-size:13px; }
+    .notice strong { color:var(--ink); }
+    .notice a { color:inherit; }
+    .fa-note { direction:rtl; text-align:right; font-family:Vazirmatn,Tahoma,Arial,sans-serif; }
+    @media (max-width:860px) {
+      main { width:calc(100% - 20px); padding-top:14px; }
+      .panel { grid-template-columns:1fr; padding:10px; }
+      .game-frame { min-height:360px; aspect-ratio:4/3; }
+    }
+    @media (max-width:540px) {
+      main { width:100%; padding:10px 0 36px; }
+      header { padding:0 12px 12px; }
+      .eyebrow, h1, .intro, .notice { padding-inline:12px; }
+      .panel { gap:12px; border-inline:0; box-shadow:none; }
+      .game-frame { min-height:62svh; aspect-ratio:auto; }
+    }
+  </style>
+<!-- seo:begin -->
+  <script>if(location.hostname==='mahankenway.github.io'){location.replace('https://playchive.ir'+location.pathname.replace(/^\/PlayChive(?=\/|$)/,'')+location.search+location.hash)}</script>
+  <title>Play Drift (دریفت) — 3D Comic Drift Car Game | PLAYCHIVE</title>
+  <meta name="description" content="Slide across three roundabouts in Drift (ماشین بازی دریفت) with comic visuals and painted tire smoke. Free 3D browser game in Persian &amp; English, no install." />
+  <link rel="canonical" href="https://playchive.ir/drift.html" />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PLAYCHIVE" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Play Drift (دریفت) — 3D Comic Drift Car Game | PLAYCHIVE" />
+  <meta property="og:description" content="Slide across three roundabouts in Drift (ماشین بازی دریفت) with comic visuals and painted tire smoke. Free 3D browser game in Persian &amp; English, no install." />
+  <meta property="og:url" content="https://playchive.ir/drift.html" />
+  <meta property="og:image" content="https://playchive.ir/assets/screenshots/drift.jpg" />
+  <meta property="og:image:alt" content="Drift gameplay in the PLAYCHIVE browser runtime" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Play Drift (دریفت) — 3D Comic Drift Car Game | PLAYCHIVE" />
+  <meta name="twitter:description" content="Slide across three roundabouts in Drift (ماشین بازی دریفت) with comic visuals and painted tire smoke. Free 3D browser game in Persian &amp; English, no install." />
+  <meta name="twitter:image" content="https://playchive.ir/assets/screenshots/drift.jpg" />
+  <meta name="twitter:image:alt" content="Drift gameplay in the PLAYCHIVE browser runtime" />
+  <style>.seo-about{margin:34px 0 0;padding:20px 22px;border:1px solid rgba(21,24,20,.24);background:rgba(255,255,251,.5);color:#2b2f29;font:14px/1.65 Arial,sans-serif}.seo-about h2{margin:0 0 10px;font-size:20px;letter-spacing:-.02em}.seo-about h3{margin:22px 0 8px;font-size:15px}.seo-about dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:14px 0}.seo-about dt{color:#596057;font-weight:700}.seo-about dd{margin:0}.seo-about details{margin:6px 0;padding:8px 0;border-top:1px solid rgba(21,24,20,.14)}.seo-about summary{cursor:pointer;font-weight:700}.seo-about ul{margin:8px 0;padding-left:20px}.seo-about a{color:#385b20}</style>
+  <meta name="keywords" content="ماشین بازی, بازی دریفت, دریفت, ماشین بازی آنلاین, بازی ماشین بدون نصب, بازی دریفت گوشی, drift game, Tire Money, free 3D car game" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoGame",
+      "@id": "https://playchive.ir/drift.html#game",
+      "name": "Drift",
+      "url": "https://playchive.ir/drift.html",
+      "description": "Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian & English UI with keyboard, mouse, touch and gamepad controls.",
+      "image": "https://playchive.ir/assets/screenshots/drift.jpg",
+      "screenshot": "https://playchive.ir/assets/screenshots/drift.jpg",
+      "genre": "3D Racing",
+      "gamePlatform": "Web browser",
+      "applicationCategory": "Game",
+      "operatingSystem": "Any modern web browser",
+      "inLanguage": [
+        "en",
+        "fa"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "MahanKenway (MIT base: Tire Money)"
+      },
+      "publisher": {
+        "@id": "https://playchive.ir/#org"
+      },
+      "isPartOf": {
+        "@id": "https://playchive.ir/#website"
+      },
+      "mainEntityOfPage": "https://playchive.ir/drift.html",
+      "alternateName": [
+        "دریفت",
+        "ماشین بازی",
+        "بازی دریفت",
+        "ماشین بازی دریفت",
+        "Tire Money"
+      ],
+      "keywords": "ماشین بازی, بازی دریفت, دریفت, ماشین بازی آنلاین, بازی ماشین بدون نصب, drift game, comic drift game, free browser car game",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://playchive.ir/drift.html"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "PLAYCHIVE",
+          "item": "https://playchive.ir/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Drift",
+          "item": "https://playchive.ir/drift.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Drift free to play on PLAYCHIVE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Drift runs free in your browser. PLAYCHIVE bundles the engine and the game content it needs, distributed under their own open or freeware terms (MIT · Tire Money attribution retained). There is no sign-up and no file upload step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to install anything to play Drift?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Drift runs directly in a modern desktop or mobile browser such as Chrome, Edge, Firefox or Safari, using WebAssembly or HTML5. No account is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play Drift on a phone or with a controller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mode. Where the runtime allows it, phones get PSP-style on-screen controls, and desktop browsers accept keyboard, mouse and a connected gamepad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who makes Drift and what is its license?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drift is developed by MahanKenway (MIT base: Tire Money). License and attribution: MIT · Tire Money attribution retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- seo:end -->
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="./">PLAY<b>CHIVE</b></a>
+    <div class="header-actions">
+      <a class="back" href="fa/">نسخه فارسی سایت</a>
+      <a class="back" href="./">← All Games</a>
+      <a class="utility utility--primary" href="drift/" target="_blank" rel="noopener">Open Full Tab ↗</a>
+      <button class="utility" type="button" id="btn-fullscreen">Fullscreen</button>
+    </div>
+  </header>
+
+  <p class="eyebrow"><span>3D Comic Drift</span><span>MahanKenway Edition</span></p>
+  <h1>Drift <span lang="fa" dir="rtl">— دریفت</span></h1>
+  <p class="intro fa-note">ماشین بازی و دریفت سه‌بعدی با استایل کمیک‌بوک و دود رنگی غلیظ! با سه تا ماشین توی سه میدون و محوطهٔ کانتینری دریفت بکش و رکورد بزن — کامل فارسی و انگلیسی، بدون نصب و رایگان روی گوشی و کامپیوتر.</p>
+
+  <section class="panel" aria-label="Drift browser game">
+    <div class="play-area" id="play-area">
+      <iframe
+        id="game-frame"
+        class="game-frame"
+        src="drift/"
+        title="Drift (دریفت) 3D comic-book browser game"
+        allow="fullscreen; gamepad; autoplay"
+        loading="eager"
+      ></iframe>
+    </div>
+    <aside class="result">
+      <span>MahanKenway · MIT Base</span>
+      <div class="status fa-note">
+        <b>ساخته شده توسط MahanKenway</b><br />
+        بومی‌سازی و فارسی‌سازی کامل روی پایه پروژه متن‌باز <b>Tire Money (MIT)</b>.<br /><br />
+        <b>کنترل‌ها (دسکتاپ):</b><br />
+        • گاز و فرمون: WASD<br />
+        • ترمز دستی: Space<br />
+        • چرخوندن دوربین: Q و E<br />
+        • عوض کردن ماشین: V<br />
+        • رنگ ماشین: C<br />
+        • ساعت روز: T<br />
+        • تغییر زبان (فا/EN): دکمه بالا چپ
+      </div>
+      <dl class="facts">
+        <div><dt>Persian Name</dt><dd>دریفت (Drift)</dd></div>
+        <div><dt>Genre</dt><dd>3D Racing / Drift / Arcade</dd></div>
+        <div><dt>Controls</dt><dd>Keyboard, Mouse, Touch (Mobile), Gamepad</dd></div>
+        <div><dt>License</dt><dd>MIT License (Tire Money upstream credit retained in <code>drift/LICENSE</code>)</dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <p class="notice fa-note"><strong>نکته کپی‌رایت و لایسنس:</strong> این نسخه بر پایه کد متن‌باز Tire Money (مجوز MIT — Copyright 2026 Oversight Supply) با فارسی‌سازی کامل در PLAYCHIVE ارائه شده است. متن کامل مجوز در فایل <a href="drift/LICENSE">LICENSE</a> نگهداری می‌شود.</p>
+<!-- seo:content:begin -->
+<section class="seo-about" aria-labelledby="seo-about-title">
+<h2 id="seo-about-title">About Drift</h2>
+<p>Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian &amp; English UI with keyboard, mouse, touch and gamepad controls.</p>
+<dl>
+<dt>Genre</dt><dd>3D Racing</dd>
+<dt>Developer</dt><dd>MahanKenway (MIT base: Tire Money)</dd>
+<dt>License</dt><dd>MIT · Tire Money attribution retained</dd>
+<dt>Runtime</dt><dd>Bundled HTML5 runtime</dd>
+<dt>Controls</dt><dd>keyboard, on-screen touch controls, gamepad, fullscreen mode</dd>
+<dt>Content status</dt><dd>Free / bundled · MIT bundle</dd>
+</dl>
+<h3>Drift: frequently asked questions</h3>
+<details><summary>Is Drift free to play on PLAYCHIVE?</summary><p>Yes. Drift runs free in your browser. PLAYCHIVE bundles the engine and the game content it needs, distributed under their own open or freeware terms (MIT · Tire Money attribution retained). There is no sign-up and no file upload step.</p></details>
+<details><summary>Do I need to install anything to play Drift?</summary><p>No. Drift runs directly in a modern desktop or mobile browser such as Chrome, Edge, Firefox or Safari, using WebAssembly or HTML5. No account is required.</p></details>
+<details><summary>Can I play Drift on a phone or with a controller?</summary><p>PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mode. Where the runtime allows it, phones get PSP-style on-screen controls, and desktop browsers accept keyboard, mouse and a connected gamepad.</p></details>
+<details><summary>Who makes Drift and what is its license?</summary><p>Drift is developed by MahanKenway (MIT base: Tire Money). License and attribution: MIT · Tire Money attribution retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.</p></details>
+<h3>More playable games on PLAYCHIVE</h3><ul>
+<li><a href="starter-kit-racing.html">Starter Kit Racing</a> (3D Racing)</li>
+<li><a href="blasphemer.html">Blasphemer</a> (Fantasy shooter)</li>
+<li><a href="cdogs.html">C-Dogs SDL</a> (Action)</li>
+<li><a href="freedink.html">GNU FreeDink</a> (Exploration)</li>
+<li><a href="opentyrian.html">OpenTyrian2000</a> (Action)</li>
+</ul><p><a href="./">Browse the full PLAYCHIVE catalog</a> · <a href="blog/">PLAYCHIVE Journal</a></p></section>
+<!-- seo:content:end -->
+</main>
+<script>
+  const btnFs = document.getElementById('btn-fullscreen');
+  const playArea = document.getElementById('play-area');
+  btnFs?.addEventListener('click', () => {
+    if (document.fullscreenElement) document.exitFullscreen?.();
+    else playArea?.requestFullscreen?.();
+  });
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Play Eviternity Online Free in Your Browser | PLAYCHIVE
 
-> Journey through six atmospheric chapters showcasing intricate OTEX architecture and fierce Boom-mode combat. Free to play in your browser, no install or.
+> Journey through six atmospheric chapters showcasing intricate OTEX architecture and fierce Boom-mode combat. Free to play in your browser, no install.
 
 Source: https://playchive.ir/eviternity.html
 
@@ -41,4 +41,4 @@ Eviternity is developed by Dragonfly & team. License and attribution: GPL-2.0 Pr
 - [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration)
 - [ECWolf](https://playchive.ir/ecwolf.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

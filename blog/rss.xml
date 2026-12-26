@@ -5,6 +5,7 @@
   <link>https://playchive.ir/blog/</link>
   <atom:link href="https://playchive.ir/blog/rss.xml" rel="self" type="application/rss+xml"/>
   <language>en</language>
+  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
   <description>Guides, comparisons and engine notes from PLAYCHIVE.</description>
   <item>
     <title>Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use</title>
@@ -13,6 +14,7 @@
     <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
     <category>Features</category>
     <description>Retro games are more than nostalgia. From teaching through play to instant feedback, these five classic design tricks still shape modern games.</description>
+    <enclosure url="https://playchive.ir/assets/blog/og/why-retro-games-still-feel-so-good.png" length="83537" type="image/png"/>
   </item>
   <item>
     <title>Best Free Open-Source Browser Games With No Download</title>
@@ -21,6 +23,7 @@
     <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
     <category>Guides</category>
     <description>A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero installs, zero accounts, zero ads.</description>
+    <enclosure url="https://playchive.ir/assets/blog/og/open-source-browser-games-no-download.png" length="81889" type="image/png"/>
   </item>
   <item>
     <title>OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?</title>
@@ -29,6 +32,7 @@
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
     <category>Comparisons</category>
     <description>Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick the right browser strategy game first.</description>
+    <enclosure url="https://playchive.ir/assets/blog/og/openttd-vs-freerct-vs-micropolisjs.png" length="71208" type="image/png"/>
   </item>
   <item>
     <title>Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics</title>
@@ -37,6 +41,7 @@
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <category>Guides</category>
     <description>Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip spin, speed control, and position play.</description>
+    <enclosure url="https://playchive.ir/assets/blog/og/tailuge-billiards-physics-guide.png" length="74769" type="image/png"/>
   </item>
   <item>
     <title>How WebAssembly Runs Classic C and C++ Games Inside Your Browser</title>
@@ -45,6 +50,7 @@
     <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
     <category>Architecture</category>
     <description>A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL into fast, sandboxed WebAssembly browser runtimes.</description>
+    <enclosure url="https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png" length="73807" type="image/png"/>
   </item>
 </channel>
 </rss>

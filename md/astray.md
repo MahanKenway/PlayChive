@@ -41,4 +41,4 @@ Astray is developed by wwwtyro / Astray contributors. License and attribution: U
 - [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 - [Tailuge Billiards](https://playchive.ir/billiards.html) (Sports)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

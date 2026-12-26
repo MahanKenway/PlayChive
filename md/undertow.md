@@ -1,6 +1,6 @@
 # Play Undertow Online Free in Your Browser | PLAYCHIVE
 
-> Take the helm of a harbour tug in a howling night storm—hook heavy cargo, mind the towline tension and. Free to play in your browser, no install or account.
+> Take the helm of a harbour tug in a howling night storm—hook heavy cargo, mind the towline tension. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/undertow.html
 
@@ -41,4 +41,4 @@ Undertow is developed by Built on the Saltline engine (used with the author's pe
 - [2048](https://playchive.ir/2048.html) (Arcade Puzzle)
 - [JavaScript Tetris](https://playchive.ir/javascript-tetris.html) (Arcade Puzzle)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

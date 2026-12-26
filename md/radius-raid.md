@@ -1,6 +1,6 @@
 # Play Radius Raid Online Free in Your Browser | PLAYCHIVE
 
-> Weave through 13 relentless enemy types, stack five weapons and chase local high scores in this razor-sharp. Free to play in your browser, no install or.
+> Weave through 13 relentless enemy types, stack five weapons and chase local high scores in this razor-sharp. Free to play in your browser, no install.
 
 Source: https://playchive.ir/radius-raid.html
 
@@ -41,4 +41,4 @@ Radius Raid is developed by Jack Rugile. License and attribution: MIT · credit 
 - [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

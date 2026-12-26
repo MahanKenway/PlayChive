@@ -45,8 +45,10 @@ jobs:
         continue-on-error: true
         run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
 
-      - name: Build static bilingual blog
-        run: python3 scripts/build-blog.py
+      - name: Build static bilingual blog & sync SEO/sitemaps
+        run: |
+          python3 scripts/build-blog.py
+          python3 scripts/generate-seo.py
 
       - name: Run Cue / PR blog quality gate
         run: python3 scripts/validate-blog-pr.py
@@ -71,8 +73,12 @@ jobs:
             data/blog-search-en.json
             data/blog-search-fa.json
             src/blog-links.js
+            sitemap-index.xml
+            sitemap.xml
             sitemap-blog.xml
+            sitemap.txt
             llms-blog.txt
+            llms.txt
           retention-days: 7
 
       - name: Notify IndexNow about changed blog URLs
@@ -99,7 +105,15 @@ jobs:
               urls.update({
                   f"https://{HOST}/blog/",
                   f"https://{HOST}/fa/blog/",
+                  f"https://{HOST}/sitemap-index.xml",
                   f"https://{HOST}/sitemap-blog.xml",
+                  f"https://{HOST}/sitemap.txt",
+                  f"https://{HOST}/blog/rss.xml",
+                  f"https://{HOST}/fa/blog/rss.xml",
+                  f"https://{HOST}/blog/atom.xml",
+                  f"https://{HOST}/fa/blog/atom.xml",
+                  f"https://{HOST}/blog/mrss.xml",
+                  f"https://{HOST}/fa/blog/mrss.xml",
                   f"https://{HOST}/llms-blog.txt",
               })
           urls = sorted(urls)

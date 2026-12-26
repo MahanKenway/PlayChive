@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>PLAYCHIVE Journal Media RSS (EN)</title>
+  <link>https://playchive.ir/blog/</link>
+  <atom:link href="https://playchive.ir/blog/mrss.xml" rel="self" type="application/rss+xml"/>
+  <language>en</language>
+  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <description>Media RSS 1.5.1 feed with article cover cards and playable game screenshots from PLAYCHIVE.</description>
+  <item>
+    <title>Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use</title>
+    <link>https://playchive.ir/blog/why-retro-games-still-feel-so-good/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/why-retro-games-still-feel-so-good/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>Mahan Tavakoli</dc:creator>
+    <category>Features</category>
+    <description>Retro games are more than nostalgia. From teaching through play to instant feedback, these five classic design tricks still shape modern games.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/why-retro-games-still-feel-so-good.png" fileSize="83537" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use</media:title>
+      <media:description type="plain">Retro games are more than nostalgia. From teaching through play to instant feedback, these five classic design tricks still shape modern games.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/why-retro-games-still-feel-so-good.png" width="1200" height="630"/>
+      <media:credit role="author">Mahan Tavakoli</media:credit>
+      <media:keywords>retro-games, game-design, design-principles</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/javascript-tetris-runtime.webp" fileSize="4906" type="image/webp" medium="image">
+      <media:title type="plain">JavaScript Tetris</media:title>
+      <media:description type="plain">JavaScript Tetris</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/javascript-tetris-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>Best Free Open-Source Browser Games With No Download</title>
+    <link>https://playchive.ir/blog/open-source-browser-games-no-download/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/open-source-browser-games-no-download/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>Mahan Tavakoli</dc:creator>
+    <category>Guides</category>
+    <description>A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero installs, zero accounts, zero ads.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/open-source-browser-games-no-download.png" fileSize="81889" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">Best Free Open-Source Browser Games With No Download</media:title>
+      <media:description type="plain">A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero installs, zero accounts, zero ads.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/open-source-browser-games-no-download.png" width="1200" height="630"/>
+      <media:credit role="author">Mahan Tavakoli</media:credit>
+      <media:keywords>open-source, browser-games, no-download, curated</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/openttd-runtime.webp" fileSize="164370" type="image/webp" medium="image">
+      <media:title type="plain">OpenTTD</media:title>
+      <media:description type="plain">OpenTTD</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/openttd-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/librequake-runtime.webp" fileSize="157598" type="image/webp" medium="image">
+      <media:title type="plain">LibreQuake</media:title>
+      <media:description type="plain">LibreQuake</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/librequake-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp" fileSize="144874" type="image/webp" medium="image">
+      <media:title type="plain">micropolisJS</media:title>
+      <media:description type="plain">micropolisJS</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?</title>
+    <link>https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>Mahan Tavakoli</dc:creator>
+    <category>Comparisons</category>
+    <description>Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick the right browser strategy game first.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/openttd-vs-freerct-vs-micropolisjs.png" fileSize="71208" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?</media:title>
+      <media:description type="plain">Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick the right browser strategy game first.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/openttd-vs-freerct-vs-micropolisjs.png" width="1200" height="630"/>
+      <media:credit role="author">Mahan Tavakoli</media:credit>
+      <media:keywords>strategy, city-builder, openttd, freerct, micropolis</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/openttd-runtime.webp" fileSize="164370" type="image/webp" medium="image">
+      <media:title type="plain">OpenTTD</media:title>
+      <media:description type="plain">OpenTTD</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/openttd-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/freerct-runtime.webp" fileSize="91114" type="image/webp" medium="image">
+      <media:title type="plain">FreeRCT</media:title>
+      <media:description type="plain">FreeRCT</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/freerct-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp" fileSize="144874" type="image/webp" medium="image">
+      <media:title type="plain">micropolisJS</media:title>
+      <media:description type="plain">micropolisJS</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics</title>
+    <link>https://playchive.ir/blog/tailuge-billiards-physics-guide/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/tailuge-billiards-physics-guide/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>Mahan Tavakoli</dc:creator>
+    <category>Guides</category>
+    <description>Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip spin, speed control, and position play.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/tailuge-billiards-physics-guide.png" fileSize="74769" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics</media:title>
+      <media:description type="plain">Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip spin, speed control, and position play.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/tailuge-billiards-physics-guide.png" width="1200" height="630"/>
+      <media:credit role="author">Mahan Tavakoli</media:credit>
+      <media:keywords>sports, billiards, physics, guide</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/billiards-runtime.webp" fileSize="22228" type="image/webp" medium="image">
+      <media:title type="plain">Tailuge Billiards</media:title>
+      <media:description type="plain">Tailuge Billiards</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/billiards-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>How WebAssembly Runs Classic C and C++ Games Inside Your Browser</title>
+    <link>https://playchive.ir/blog/how-webassembly-runs-classic-engines/</link>
+    <guid isPermaLink="true">https://playchive.ir/blog/how-webassembly-runs-classic-engines/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>Mahan Tavakoli</dc:creator>
+    <category>Architecture</category>
+    <description>A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL into fast, sandboxed WebAssembly browser runtimes.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png" fileSize="73807" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">How WebAssembly Runs Classic C and C++ Games Inside Your Browser</media:title>
+      <media:description type="plain">A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL into fast, sandboxed WebAssembly browser runtimes.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png" width="1200" height="630"/>
+      <media:credit role="author">Mahan Tavakoli</media:credit>
+      <media:keywords>webassembly, emscripten, retro-engines, preservation</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/blasphemer-runtime.webp" fileSize="26342" type="image/webp" medium="image">
+      <media:title type="plain">Blasphemer</media:title>
+      <media:description type="plain">Blasphemer</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/blasphemer-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/cdogs-sdl-browser.webp" fileSize="14016" type="image/webp" medium="image">
+      <media:title type="plain">C-Dogs SDL</media:title>
+      <media:description type="plain">C-Dogs SDL</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/cdogs-sdl-browser.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/freedink-runtime.webp" fileSize="107740" type="image/webp" medium="image">
+      <media:title type="plain">GNU FreeDink</media:title>
+      <media:description type="plain">GNU FreeDink</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/freedink-runtime.webp"/>
+    </media:content>
+  </item>
+</channel>
+</rss>

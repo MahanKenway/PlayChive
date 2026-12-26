@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 JavaScript Tetris is developed by Jake Gordon & Richard Birkby. License and attribution: MIT · source and notices retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use](https://playchive.ir/blog/why-retro-games-still-feel-so-good/) — Retro games are more than nostalgia.
+
 ### More playable games on PLAYCHIVE
 
 - [2048](https://playchive.ir/2048.html) (Arcade Puzzle)
@@ -41,4 +45,4 @@ JavaScript Tetris is developed by Jake Gordon & Richard Birkby. License and attr
 - [Ancient Aliens](https://playchive.ir/ancient-aliens.html) (Action)
 - [Eviternity](https://playchive.ir/eviternity.html) (Exploration)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

@@ -1,6 +1,6 @@
 # Play GNU FreeDink Online Free in Your Browser | PLAYCHIVE
 
-> Step into Dink Smallwood’s chaotic boots—swing swords, roast critters with fireballs and explore an offbeat. Free to play in your browser, no install or.
+> Step into Dink Smallwood’s chaotic boots—swing swords, roast critters with fireballs and explore an offbeat. Free to play in your browser, no install.
 
 Source: https://playchive.ir/freedink.html
 
@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 GNU FreeDink is developed by GNU FreeDink project. License and attribution: GPLv3-or-later engine · official redistributable game data · notices retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/) — A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL.
+
 ### More playable games on PLAYCHIVE
 
 - [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
@@ -41,4 +45,4 @@ GNU FreeDink is developed by GNU FreeDink project. License and attribution: GPLv
 - [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration)
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

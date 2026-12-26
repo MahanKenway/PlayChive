@@ -41,12 +41,13 @@ Highlights: free browser play, selective per-game Offline Pack downloads, keyboa
 - [ECWolf](https://playchive.ir/ecwolf.html): Action. Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6 or .sod files locally.
 - [Pacman](https://playchive.ir/pacman.html): Arcade. Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight HTML5 arcade action.
 - [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html): Action. Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian & English UI with keyboard, touch.
+- [Drift](https://playchive.ir/drift.html): 3D Racing. Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian & English UI with keyboard.
 
 ## Guides and data
 
 - [PLAYCHIVE home](https://playchive.ir/): Searchable catalog with a static, crawlable game list.
 - [Full catalog for LLMs](https://playchive.ir/llms-full.txt): Every record with license, controls and rights status.
-- [Catalog JSON](https://playchive.ir/data/games.json): Machine-readable records for all 65 entries.
+- [Catalog JSON](https://playchive.ir/data/games.json): Machine-readable records for all 66 entries.
 - [Agent guide](https://playchive.ir/agent/): No-login discovery page for browser agents.
 - [OpenAPI description](https://playchive.ir/openapi.json): OpenAPI 3.1 spec of the read-only JSON endpoints (also listed in /.well-known/api-catalog).
 - [Persian guide](https://playchive.ir/fa/): Persian landing page (hreflang pair of the home page).
@@ -64,6 +65,13 @@ Entries marked `EXTERNAL LINK` are link-only references: PLAYCHIVE does not mirr
 
 ## Optional
 
-- [Sitemap](https://playchive.ir/sitemap.xml)
+- [Sitemap index (XML)](https://playchive.ir/sitemap-index.xml)
+- [Main sitemap (XML)](https://playchive.ir/sitemap.xml)
+- [Blog sitemap (XML)](https://playchive.ir/sitemap-blog.xml)
+- [Plain-text sitemap](https://playchive.ir/sitemap.txt)
+- [Blog RSS 2.0 (EN)](https://playchive.ir/blog/rss.xml) · [(FA)](https://playchive.ir/fa/blog/rss.xml)
+- [Blog Atom 1.0 (EN)](https://playchive.ir/blog/atom.xml) · [(FA)](https://playchive.ir/fa/blog/atom.xml)
+- [Blog Media RSS / mRSS (EN)](https://playchive.ir/blog/mrss.xml) · [(FA)](https://playchive.ir/fa/blog/mrss.xml)
+- [Blog JSON Feed 1.1 (EN)](https://playchive.ir/blog/feed.json) · [(FA)](https://playchive.ir/fa/blog/feed.json)
 - [Source repository](https://github.com/MahanKenway/PlayChive)
 - [Agent manifest](https://playchive.ir/agent-manifest.json)

@@ -254,4 +254,5 @@ export const UI = {
   'Fire': 'شلیک',
   'Open menu': 'باز کردن منو',
   'Mobile control hint': 'راهنمای کنترل موبایل',
+  'Free browser games — car racing, shooting, action & puzzles with no install.': 'ماشین بازی، بازی تفنگی، مرد عنکبوتی و بازی آنلاین رایگان بدون نصب.',
 };

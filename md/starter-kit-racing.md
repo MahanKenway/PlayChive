@@ -35,10 +35,10 @@ Starter Kit Racing is developed by mrdoob / Kenney. License and attribution: MIT
 
 ### More playable games on PLAYCHIVE
 
+- [Drift](https://playchive.ir/drift.html) (3D Racing)
 - [Astray](https://playchive.ir/astray.html) (Physics Maze)
 - [HexGL](https://playchive.ir/hexgl.html) (Racing)
 - [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
 - [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
-- [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

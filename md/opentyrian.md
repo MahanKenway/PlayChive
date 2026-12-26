@@ -1,6 +1,6 @@
 # Play OpenTyrian2000 Online Free in Your Browser | PLAYCHIVE
 
-> Pilot customizable starfighters through waves of alien fleets, upgrade shields and chase high scores in the. Free to play in your browser, no install or.
+> Pilot customizable starfighters through waves of alien fleets, upgrade shields and chase high scores. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/opentyrian.html
 
@@ -41,4 +41,4 @@ OpenTyrian2000 is developed by OpenTyrian2000 project. License and attribution: 
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

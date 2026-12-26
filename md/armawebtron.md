@@ -41,4 +41,4 @@ Armawebtron is developed by Glen Harpring / Armawebtron contributors. License an
 - [Astray](https://playchive.ir/astray.html) (Physics Maze)
 - [HexGL](https://playchive.ir/hexgl.html) (Racing)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

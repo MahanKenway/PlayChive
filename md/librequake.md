@@ -33,6 +33,11 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 LibreQuake is developed by LibreQuake project / Qwasm. License and attribution: GPL engine lineage · LibreQuake free game data · notices retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/) — A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero.
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/) — A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL.
+
 ### More playable games on PLAYCHIVE
 
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
@@ -41,4 +46,4 @@ LibreQuake is developed by LibreQuake project / Qwasm. License and attribution: 
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

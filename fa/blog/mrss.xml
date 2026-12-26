@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>فید تصویری وبلاگ PLAYCHIVE (فارسی)</title>
+  <link>https://playchive.ir/fa/blog/</link>
+  <atom:link href="https://playchive.ir/fa/blog/mrss.xml" rel="self" type="application/rss+xml"/>
+  <language>fa</language>
+  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <description>فید Media RSS 1.5.1 شامل تصویرهای کاور مقاله‌ها و اسکرین‌شات بازی‌های PLAYCHIVE.</description>
+  <item>
+    <title>چرا بازی‌های رترو هنوز این‌قدر می‌چسبند؟ ۵ ترفند طراحی که بازی‌های امروز هنوز از آن‌ها استفاده می‌کنند</title>
+    <link>https://playchive.ir/fa/blog/why-retro-games-still-feel-so-good/</link>
+    <guid isPermaLink="true">https://playchive.ir/fa/blog/why-retro-games-still-feel-so-good/</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>ماهان توکلی</dc:creator>
+    <category>مقاله‌های بازی</category>
+    <description>بازی‌های قدیمی فقط نوستالژی نیستند. از آموزش بدون کلاس درس تا بازخورد فوری، این ۵ ترفند طراحی هنوز در بازی‌های امروز زنده‌اند.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/why-retro-games-still-feel-so-good.png" fileSize="83537" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">چرا بازی‌های رترو هنوز این‌قدر می‌چسبند؟ ۵ ترفند طراحی که بازی‌های امروز هنوز از آن‌ها استفاده می‌کنند</media:title>
+      <media:description type="plain">بازی‌های قدیمی فقط نوستالژی نیستند. از آموزش بدون کلاس درس تا بازخورد فوری، این ۵ ترفند طراحی هنوز در بازی‌های امروز زنده‌اند.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/why-retro-games-still-feel-so-good.png" width="1200" height="630"/>
+      <media:credit role="author">ماهان توکلی</media:credit>
+      <media:keywords>بازی‌های رترو, طراحی بازی, بازی‌های ویدیویی</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/javascript-tetris-runtime.webp" fileSize="4906" type="image/webp" medium="image">
+      <media:title type="plain">JavaScript Tetris</media:title>
+      <media:description type="plain">JavaScript Tetris</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/javascript-tetris-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود</title>
+    <link>https://playchive.ir/fa/blog/open-source-browser-games-no-download/</link>
+    <guid isPermaLink="true">https://playchive.ir/fa/blog/open-source-browser-games-no-download/</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>ماهان توکلی</dc:creator>
+    <category>راهنماها</category>
+    <description>معرفی گلچینی از بهترین بازی‌های رایگان و متن‌باز که بدون نصب، بدون ثبت‌نام و بدون تبلیغ، مستقیم داخل مرورگر روی PLAYCHIVE اجرا می‌شوند.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/open-source-browser-games-no-download.png" fileSize="81889" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">بهترین بازی‌های رایگان و متن‌باز تحت مرورگر بدون دانلود</media:title>
+      <media:description type="plain">معرفی گلچینی از بهترین بازی‌های رایگان و متن‌باز که بدون نصب، بدون ثبت‌نام و بدون تبلیغ، مستقیم داخل مرورگر روی PLAYCHIVE اجرا می‌شوند.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/open-source-browser-games-no-download.png" width="1200" height="630"/>
+      <media:credit role="author">ماهان توکلی</media:credit>
+      <media:keywords>متن‌باز, بازی تحت مرورگر, بدون دانلود, معرفی</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/openttd-runtime.webp" fileSize="164370" type="image/webp" medium="image">
+      <media:title type="plain">OpenTTD</media:title>
+      <media:description type="plain">OpenTTD</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/openttd-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/librequake-runtime.webp" fileSize="157598" type="image/webp" medium="image">
+      <media:title type="plain">LibreQuake</media:title>
+      <media:description type="plain">LibreQuake</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/librequake-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp" fileSize="144874" type="image/webp" medium="image">
+      <media:title type="plain">micropolisJS</media:title>
+      <media:description type="plain">micropolisJS</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟</title>
+    <link>https://playchive.ir/fa/blog/openttd-vs-freerct-vs-micropolisjs/</link>
+    <guid isPermaLink="true">https://playchive.ir/fa/blog/openttd-vs-freerct-vs-micropolisjs/</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>ماهان توکلی</dc:creator>
+    <category>مقایسه‌ها</category>
+    <description>مقایسهٔ واقعی و خلاصهٔ سه بازی استراتژی و ساخت‌وساز متن‌باز روی PLAYCHIVE از نظر ریتم، پیچیدگی، سرعت اجرا و حال‌وهوا.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/openttd-vs-freerct-vs-micropolisjs.png" fileSize="71208" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">مقایسه OpenTTD، FreeRCT و micropolisJS؛ کدام بهتر است؟</media:title>
+      <media:description type="plain">مقایسهٔ واقعی و خلاصهٔ سه بازی استراتژی و ساخت‌وساز متن‌باز روی PLAYCHIVE از نظر ریتم، پیچیدگی، سرعت اجرا و حال‌وهوا.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/openttd-vs-freerct-vs-micropolisjs.png" width="1200" height="630"/>
+      <media:credit role="author">ماهان توکلی</media:credit>
+      <media:keywords>استراتژی, شهرسازی, openttd, freerct, micropolis</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/openttd-runtime.webp" fileSize="164370" type="image/webp" medium="image">
+      <media:title type="plain">OpenTTD</media:title>
+      <media:description type="plain">OpenTTD</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/openttd-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/freerct-runtime.webp" fileSize="91114" type="image/webp" medium="image">
+      <media:title type="plain">FreeRCT</media:title>
+      <media:description type="plain">FreeRCT</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/freerct-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp" fileSize="144874" type="image/webp" medium="image">
+      <media:title type="plain">micropolisJS</media:title>
+      <media:description type="plain">micropolisJS</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/micropolis-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند</title>
+    <link>https://playchive.ir/fa/blog/tailuge-billiards-physics-guide/</link>
+    <guid isPermaLink="true">https://playchive.ir/fa/blog/tailuge-billiards-physics-guide/</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>ماهان توکلی</dc:creator>
+    <category>راهنماها</category>
+    <description>نکات کاربردی برای بازی کردن ایت‌بال، ناین‌بال، اسنوکر و کاروم سه‌باند در Tailuge Billiards با تمرکز بر کنترل سرعت، چرخش توپ و جای‌گیری برای ضربهٔ بعدی.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/tailuge-billiards-physics-guide.png" fileSize="74769" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">راهنمای Tailuge Billiards؛ زاویه، اسپین و اصول بیلیارد سه‌باند</media:title>
+      <media:description type="plain">نکات کاربردی برای بازی کردن ایت‌بال، ناین‌بال، اسنوکر و کاروم سه‌باند در Tailuge Billiards با تمرکز بر کنترل سرعت، چرخش توپ و جای‌گیری برای ضربهٔ بعدی.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/tailuge-billiards-physics-guide.png" width="1200" height="630"/>
+      <media:credit role="author">ماهان توکلی</media:credit>
+      <media:keywords>ورزشی, بیلیارد, فیزیک, آموزش</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/billiards-runtime.webp" fileSize="22228" type="image/webp" medium="image">
+      <media:title type="plain">Tailuge Billiards</media:title>
+      <media:description type="plain">Tailuge Billiards</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/billiards-runtime.webp"/>
+    </media:content>
+  </item>
+  <item>
+    <title>WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟</title>
+    <link>https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/</link>
+    <guid isPermaLink="true">https://playchive.ir/fa/blog/how-webassembly-runs-classic-engines/</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator>ماهان توکلی</dc:creator>
+    <category>معماری و فناوری</category>
+    <description>نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر.</description>
+    <media:content url="https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png" fileSize="73807" type="image/png" medium="image" width="1200" height="630">
+      <media:title type="plain">WebAssembly چطور موتورهای کلاسیک C و C++ را توی مرورگر اجرا می‌کند؟</media:title>
+      <media:description type="plain">نگاهی ساده و واقعی به نحوهٔ کامپایل موتورهای متن‌باز مثل OpenTTD، LibreQuake و C-Dogs SDL به WebAssembly برای اجرای محلی و امن داخل مرورگر.</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/blog/og/how-webassembly-runs-classic-engines.png" width="1200" height="630"/>
+      <media:credit role="author">ماهان توکلی</media:credit>
+      <media:keywords>webassembly, emscripten, موتور بازی, آرشیو</media:keywords>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/blasphemer-runtime.webp" fileSize="26342" type="image/webp" medium="image">
+      <media:title type="plain">Blasphemer</media:title>
+      <media:description type="plain">Blasphemer</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/blasphemer-runtime.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/cdogs-sdl-browser.webp" fileSize="14016" type="image/webp" medium="image">
+      <media:title type="plain">C-Dogs SDL</media:title>
+      <media:description type="plain">C-Dogs SDL</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/cdogs-sdl-browser.webp"/>
+    </media:content>
+    <media:content url="https://playchive.ir/assets/screenshots/freedink-runtime.webp" fileSize="107740" type="image/webp" medium="image">
+      <media:title type="plain">GNU FreeDink</media:title>
+      <media:description type="plain">GNU FreeDink</media:description>
+      <media:thumbnail url="https://playchive.ir/assets/screenshots/freedink-runtime.webp"/>
+    </media:content>
+  </item>
+</channel>
+</rss>

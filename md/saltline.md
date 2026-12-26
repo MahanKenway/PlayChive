@@ -1,6 +1,6 @@
 # Play Saltline Online Free in Your Browser | PLAYCHIVE
 
-> Cut three comms relays across a rain-swept container port while hunter drones and robo-hounds sweep the docks. Free to play in your browser, no install or.
+> Cut three comms relays across a rain-swept container port while hunter drones and robo-hounds sweep the docks. Free to play in your browser, no install.
 
 Source: https://playchive.ir/saltline.html
 
@@ -41,4 +41,4 @@ Saltline is developed by Claude Fable 5.2 (run set up by Felix Rieseberg). Licen
 - [Misremember](https://playchive.ir/misremember.html) (Narrative Exploration)
 - [Rocks'n'Diamonds](https://playchive.ir/rocksndiamonds.html) (Rock & Gem Action Puzzle)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

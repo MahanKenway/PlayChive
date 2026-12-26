@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 C-Dogs SDL is developed by C-Dogs SDL project. License and attribution: GPL-2.0 engine · free upstream game data · attribution retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/) — A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL.
+
 ### More playable games on PLAYCHIVE
 
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action)
@@ -41,4 +45,4 @@ C-Dogs SDL is developed by C-Dogs SDL project. License and attribution: GPL-2.0 
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

@@ -1,6 +1,6 @@
 # Play Graveyard Shift Online Free in Your Browser | PLAYCHIVE
 
-> Hold out at a drenched roadside diner—board windows, buy wall weapons, restore power and survive escalating. Free to play in your browser, no install or.
+> Hold out at a drenched roadside diner—board windows, buy wall weapons, restore power and survive escalating. Free to play in your browser, no install.
 
 Source: https://playchive.ir/graveyard-shift.html
 
@@ -41,4 +41,4 @@ Graveyard Shift is developed by ethanplusai (built with Fable 5.2). License and 
 - [Rocks'n'Diamonds](https://playchive.ir/rocksndiamonds.html) (Rock & Gem Action Puzzle)
 - [Beats into Shapes](https://playchive.ir/beats-into-shapes.html) (Rhythm)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

@@ -22,6 +22,11 @@ jobs:
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
 
+    - name: Regenerate blog feeds, sitemaps, and SEO files
+      run: |
+        python3 scripts/build-blog.py
+        python3 scripts/generate-seo.py
+
     - name: SEO and GEO checks
       run: python3 scripts/check-seo.py
 
@@ -207,8 +212,8 @@ jobs:
 
     - name: Copy frontend files
       run: |
-        cp index.html marde-ankabooti.html pacman.html micropolis.html heroine-dusk.html space-huggers.html billiards.html radius-raid.html tuxracer.html armawebtron.html astray.html starter-kit-racing.html cdogs.html freedink.html opentyrian.html librequake.html openttd.html freerct.html neverball.html blasphemer.html hexgl.html saltline.html graveyard-shift.html emberhold.html undertow.html misremember.html rocksndiamonds.html beats-into-shapes.html 2048.html javascript-tetris.html adarkroom.html digger.html ancient-aliens.html eviternity.html btsx-e1.html ecwolf.html openresident.html coi-serviceworker.js offline-worker.js manifest.json robots.txt sitemap.xml sitemap-blog.xml llms.txt llms-blog.txt agent-manifest.json google*.html verify-platform.txt llms-full.txt openapi.json auth.md 130c06551e96f52003eb8c0a4570ee51.txt dist/ 2>/dev/null || true
-        cp -r styles src data agent agent-skills fa blog cue marde-ankabooti dwasm saltline misremember undertow emberhold graveyard-shift micropolis heroine-dusk space-huggers billiards radius-raid tuxracer armawebtron starter-kit-racing runtimes privacy about md dist/ 2>/dev/null || true
+        cp index.html drift.html marde-ankabooti.html pacman.html micropolis.html heroine-dusk.html space-huggers.html billiards.html radius-raid.html tuxracer.html armawebtron.html astray.html starter-kit-racing.html cdogs.html freedink.html opentyrian.html librequake.html openttd.html freerct.html neverball.html blasphemer.html hexgl.html saltline.html graveyard-shift.html emberhold.html undertow.html misremember.html rocksndiamonds.html beats-into-shapes.html 2048.html javascript-tetris.html adarkroom.html digger.html ancient-aliens.html eviternity.html btsx-e1.html ecwolf.html openresident.html coi-serviceworker.js offline-worker.js manifest.json robots.txt sitemap-index.xml sitemap.xml sitemap-blog.xml sitemap.txt llms.txt llms-blog.txt agent-manifest.json google*.html verify-platform.txt llms-full.txt openapi.json auth.md 130c06551e96f52003eb8c0a4570ee51.txt dist/ 2>/dev/null || true
+        cp -r styles src data agent agent-skills fa blog cue drift marde-ankabooti dwasm saltline misremember undertow emberhold graveyard-shift micropolis heroine-dusk space-huggers billiards radius-raid tuxracer armawebtron starter-kit-racing runtimes privacy about md dist/ 2>/dev/null || true
         if [ -f dist/marde-ankabooti/island-bundle.tar.gz ]; then
           tar -xzf dist/marde-ankabooti/island-bundle.tar.gz -C dist/marde-ankabooti/
           rm -f dist/marde-ankabooti/island-bundle.tar.gz
@@ -246,6 +251,7 @@ jobs:
         game_by_id = {g['id']: g for g in games_data.get('games', [])}
         # Map top-level or runtimes/<dir> paths to game pack IDs
         DIR_PACKS = [
+          ('drift/', 'drift', 'Drift (دریفت)', True),
           ('marde-ankabooti/', 'marde-ankabooti', 'Mard-e Ankabooti (مرد عنکبوتی)', False),
           ('saltline/', 'saltline', 'Saltline', True),
           ('emberhold/', 'emberhold', 'Emberhold', True),
@@ -412,6 +418,9 @@ jobs:
                 urls.add(f"https://{HOST}/{f[:-10]}")
             elif f.endswith(".html") and "/" not in f and not f.startswith("google"):
                 urls.add(f"https://{HOST}/{f}")
+        if "sitemap-index.xml" in changed or "sitemap.xml" in changed or "sitemap-blog.xml" in changed or "sitemap.txt" in changed:
+            urls.add(f"https://{HOST}/sitemap-index.xml")
+            urls.add(f"https://{HOST}/sitemap.txt")
         if "sitemap.xml" in changed or "llms.txt" in changed:
             urls.add(f"https://{HOST}/sitemap.xml")
         if "sitemap-blog.xml" in changed or "llms-blog.txt" in changed:

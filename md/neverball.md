@@ -41,4 +41,4 @@ Neverball is developed by Neverball project. License and attribution: GPLv2-or-l
 - [Astray](https://playchive.ir/astray.html) (Physics Maze)
 - [HexGL](https://playchive.ir/hexgl.html) (Racing)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

@@ -10,6 +10,8 @@ Writes:
   blog/index.html, blog/<slug>/index.html
   fa/blog/index.html, fa/blog/<slug>/index.html
   blog/rss.xml, fa/blog/rss.xml
+  blog/atom.xml, fa/blog/atom.xml
+  blog/mrss.xml, fa/blog/mrss.xml
   blog/feed.json, fa/blog/feed.json
   sitemap-blog.xml
   llms-blog.txt
@@ -632,7 +634,10 @@ def page_footer_html(lang: str, depth_prefix: str) -> str:
       <a href="{e(home)}">{"هاب بازی‌ها" if lang == "fa" else "Game hub"}</a>
       <a href="{e(blog)}">{"وبلاگ" if lang == "fa" else "Journal"}</a>
       <a href="{e(blog)}rss.xml">RSS</a>
+      <a href="{e(blog)}atom.xml">Atom</a>
+      <a href="{e(blog)}mrss.xml">mRSS</a>
       <a href="{e(blog)}feed.json">JSON Feed</a>
+      <a href="{e(depth_prefix)}sitemap.txt">sitemap.txt</a>
       <a href="{e(depth_prefix)}llms-blog.txt">llms-blog.txt</a>
       <a href="{e(depth_prefix)}blog/studio/">{"استودیو" if lang == "fa" else "Studio"}</a>
       <a href="{e(depth_prefix)}about/">{"درباره" if lang == "fa" else "About"}</a>
@@ -658,6 +663,8 @@ def wrap_page(
     body_html: str,
     footer_html: str,
     rss_url: str,
+    atom_url: str,
+    mrss_url: str,
     json_feed_url: str,
     is_article: bool = False,
 ) -> str:
@@ -685,7 +692,9 @@ def wrap_page(
   <link rel="alternate" hreflang="en" href="{e(alt_en)}" />
   <link rel="alternate" hreflang="fa" href="{e(alt_fa)}" />
   <link rel="alternate" hreflang="x-default" href="{e(alt_en)}" />
-  <link rel="alternate" type="application/rss+xml" title="PLAYCHIVE Journal ({lang.upper()})" href="{e(rss_url)}" />
+  <link rel="alternate" type="application/rss+xml" title="PLAYCHIVE Journal RSS ({lang.upper()})" href="{e(rss_url)}" />
+  <link rel="alternate" type="application/atom+xml" title="PLAYCHIVE Journal Atom ({lang.upper()})" href="{e(atom_url)}" />
+  <link rel="alternate" type="application/rss+xml" title="PLAYCHIVE Journal Media RSS ({lang.upper()})" href="{e(mrss_url)}" />
   <link rel="alternate" type="application/feed+json" title="PLAYCHIVE Journal JSON ({lang.upper()})" href="{e(json_feed_url)}" />
   <link rel="icon" href="{depth_prefix}assets/favicon.ico?v=gamecube-1" type="image/x-icon" />
   {font_preloads}<meta property="og:type" content="{e(og_type)}" />
@@ -1038,6 +1047,8 @@ def render_article_page(
         body_html=body_html,
         footer_html=page_footer_html(lang, depth_prefix),
         rss_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/rss.xml",
+        atom_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/atom.xml",
+        mrss_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/mrss.xml",
         json_feed_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/feed.json",
         is_article=True,
     )
@@ -1172,6 +1183,8 @@ def render_index_page(posts: list[dict[str, Any]], lang: str, gap_count: int, ga
         else "Subscribe via standard RSS or JSON Feed—no spam, no popups, no tracking pixels."
     )
     rss_href = f"{depth_prefix}{'fa/' if lang == 'fa' else ''}blog/rss.xml"
+    atom_href = f"{depth_prefix}{'fa/' if lang == 'fa' else ''}blog/atom.xml"
+    mrss_href = f"{depth_prefix}{'fa/' if lang == 'fa' else ''}blog/mrss.xml"
     json_href = f"{depth_prefix}{'fa/' if lang == 'fa' else ''}blog/feed.json"
     home_href = f"{depth_prefix}{'fa/' if lang == 'fa' else ''}"
 
@@ -1213,7 +1226,9 @@ def render_index_page(posts: list[dict[str, Any]], lang: str, gap_count: int, ga
     <p>{e(sub_desc)}</p>
   </div>
   <div class="b-subscribe-actions">
-    <a class="retro-button retro-button-compact" href="{e(rss_href)}">RSS Feed</a>
+    <a class="retro-button retro-button-compact" href="{e(rss_href)}">RSS 2.0</a>
+    <a class="retro-button retro-button-ghost retro-button-compact" href="{e(atom_href)}">Atom 1.0</a>
+    <a class="retro-button retro-button-ghost retro-button-compact" href="{e(mrss_href)}">mRSS</a>
     <a class="retro-button retro-button-ghost retro-button-compact" href="{e(json_href)}">JSON Feed</a>
   </div>
 </section>'''
@@ -1267,6 +1282,8 @@ def render_index_page(posts: list[dict[str, Any]], lang: str, gap_count: int, ga
         body_html=body_html,
         footer_html=page_footer_html(lang, depth_prefix),
         rss_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/rss.xml",
+        atom_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/atom.xml",
+        mrss_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/mrss.xml",
         json_feed_url=f"{BASE}/{'fa/' if lang == 'fa' else ''}blog/feed.json",
         is_article=False,
     )
@@ -1274,11 +1291,40 @@ def render_index_page(posts: list[dict[str, Any]], lang: str, gap_count: int, ga
 
 # ------------------------------------------------------------------ Feeds, sitemap, markdown, llms
 
+def _media_meta(rel_path: str) -> dict[str, Any] | None:
+    """Inspect a local image asset and return URL, MIME type, byte length, and dimensions."""
+    fp = ROOT / rel_path
+    if not fp.is_file():
+        return None
+    ext = fp.suffix.lower()
+    mime = {
+        ".png": "image/png",
+        ".jpg": "image/jpeg",
+        ".jpeg": "image/jpeg",
+        ".webp": "image/webp",
+        ".svg": "image/svg+xml",
+    }.get(ext, "application/octet-stream")
+    size = fp.stat().st_size
+    width, height = (1200, 630) if "og/" in rel_path else (0, 0)
+    return {
+        "url": f"{BASE}/{rel_path}",
+        "type": mime,
+        "size": size,
+        "width": width,
+        "height": height,
+    }
+
+
 def write_rss(posts: list[dict[str, Any]], lang: str, out_path: Path) -> None:
     prefix = f"{BASE}/{'fa/' if lang == 'fa' else ''}blog"
     items_xml = []
     for p in posts:
         url = f"{prefix}/{p['slug']}/"
+        enclosure = ""
+        if p.get("ogImage"):
+            mm = _media_meta(p["ogImage"])
+            if mm:
+                enclosure = f'\n    <enclosure url="{e(mm["url"])}" length="{mm["size"]}" type="{e(mm["type"])}"/>'
         items_xml.append(
             f"  <item>\n"
             f"    <title>{e(p['title'])}</title>\n"
@@ -1286,18 +1332,167 @@ def write_rss(posts: list[dict[str, Any]], lang: str, out_path: Path) -> None:
             f"    <guid isPermaLink=\"true\">{e(url)}</guid>\n"
             f"    <pubDate>{rfc822(p['date'])}</pubDate>\n"
             f"    <category>{e(p['category'])}</category>\n"
-            f"    <description>{e(p['description'])}</description>\n"
+            f"    <description>{e(p['description'])}</description>{enclosure}\n"
             f"  </item>"
         )
+    latest_date = max((p["updated"] for p in posts), default="2026-12-25")
+    title = "PLAYCHIVE Journal (EN)" if lang == "en" else "وبلاگ PLAYCHIVE (فارسی)"
+    desc = (
+        "Guides, comparisons and engine notes from PLAYCHIVE."
+        if lang == "en"
+        else "راهنماها، مقایسه‌ها و یادداشت‌های فنی دربارهٔ بازی‌های مرورگری PLAYCHIVE."
+    )
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
         "<channel>\n"
-        f"  <title>PLAYCHIVE Journal ({lang.upper()})</title>\n"
+        f"  <title>{e(title)}</title>\n"
         f"  <link>{e(prefix)}/</link>\n"
         f'  <atom:link href="{e(prefix)}/rss.xml" rel="self" type="application/rss+xml"/>\n'
         f"  <language>{lang}</language>\n"
-        f"  <description>{e('Guides, comparisons and engine notes from PLAYCHIVE.')}</description>\n"
+        f"  <lastBuildDate>{rfc822(latest_date)}</lastBuildDate>\n"
+        f"  <description>{e(desc)}</description>\n"
+        + "\n".join(items_xml)
+        + "\n</channel>\n</rss>\n"
+    )
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(xml, encoding="utf-8")
+
+
+def write_atom(posts: list[dict[str, Any]], lang: str, out_path: Path) -> None:
+    """RFC 4287 Atom 1.0 feed (supersedes deprecated Atom 0.3)."""
+    prefix = f"{BASE}/{'fa/' if lang == 'fa' else ''}blog"
+    latest_date = max((p["updated"] for p in posts), default="2026-12-25")
+    title = "PLAYCHIVE Journal" if lang == "en" else "وبلاگ PLAYCHIVE"
+    subtitle = (
+        "Bilingual guides, engine comparisons, and retro web gaming deep dives from PLAYCHIVE."
+        if lang == "en"
+        else "راهنماها، مقایسه‌ها و بررسی فنی بازی‌های مرورگری و متن‌باز در PLAYCHIVE."
+    )
+    entries_xml = []
+    for p in posts:
+        url = f"{prefix}/{p['slug']}/"
+        author = p.get("author", "Mahan Tavakoli")
+        cats = [f'    <category term="{e(p["category"])}" label="{e(p["category"])}"/>']
+        for tag in (p.get("tags") or []):
+            cats.append(f'    <category term="{e(str(tag))}"/>')
+        enclosure = ""
+        if p.get("ogImage"):
+            mm = _media_meta(p["ogImage"])
+            if mm:
+                enclosure = (
+                    f'\n    <link rel="enclosure" type="{e(mm["type"])}" '
+                    f'length="{mm["size"]}" href="{e(mm["url"])}"/>'
+                )
+        content_html = p.get("html") or f"<p>{e(p['description'])}</p>"
+        entries_xml.append(
+            f"  <entry>\n"
+            f"    <id>{e(url)}</id>\n"
+            f"    <title>{e(p['title'])}</title>\n"
+            f'    <link rel="alternate" type="text/html" hreflang="{lang}" href="{e(url)}"/>{enclosure}\n'
+            f"    <published>{iso_dt(p['date'])}</published>\n"
+            f"    <updated>{iso_dt(p['updated'])}</updated>\n"
+            f"    <author><name>{e(author)}</name><uri>{BASE}/about/</uri></author>\n"
+            + "\n".join(cats)
+            + f'\n    <summary type="text">{e(p["description"])}</summary>\n'
+            f'    <content type="html">{e(content_html)}</content>\n'
+            f"  </entry>"
+        )
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{lang}">\n'
+        f"  <id>{e(prefix)}/</id>\n"
+        f"  <title>{e(title)}</title>\n"
+        f"  <subtitle>{e(subtitle)}</subtitle>\n"
+        f"  <updated>{iso_dt(latest_date)}</updated>\n"
+        f'  <link rel="self" type="application/atom+xml" href="{e(prefix)}/atom.xml"/>\n'
+        f'  <link rel="alternate" type="text/html" hreflang="{lang}" href="{e(prefix)}/"/>\n'
+        f"  <author><name>Mahan Tavakoli</name><uri>{BASE}/about/</uri></author>\n"
+        f"  <rights>{e('© 2026 PLAYCHIVE. Games and engines remain the property of their creators.')}</rights>\n"
+        f"  <icon>{BASE}/assets/icon-192.png</icon>\n"
+        f"  <logo>{e(DEFAULT_OG)}</logo>\n"
+        + "\n".join(entries_xml)
+        + "\n</feed>\n"
+    )
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(xml, encoding="utf-8")
+
+
+def write_mrss(
+    posts: list[dict[str, Any]],
+    lang: str,
+    out_path: Path,
+    games: dict[str, dict[str, Any]] | None = None,
+) -> None:
+    """Yahoo Media RSS (mRSS 1.5.1) feed enriched with cover images and referenced game screenshots."""
+    games = games or {}
+    prefix = f"{BASE}/{'fa/' if lang == 'fa' else ''}blog"
+    latest_date = max((p["updated"] for p in posts), default="2026-12-25")
+    title = "PLAYCHIVE Journal Media RSS (EN)" if lang == "en" else "فید تصویری وبلاگ PLAYCHIVE (فارسی)"
+    desc = (
+        "Media RSS 1.5.1 feed with article cover cards and playable game screenshots from PLAYCHIVE."
+        if lang == "en"
+        else "فید Media RSS 1.5.1 شامل تصویرهای کاور مقاله‌ها و اسکرین‌شات بازی‌های PLAYCHIVE."
+    )
+    items_xml = []
+    for p in posts:
+        url = f"{prefix}/{p['slug']}/"
+        author = p.get("author", "Mahan Tavakoli")
+        tags_str = ", ".join(str(t) for t in (p.get("tags") or []))
+        media_blocks = []
+        if p.get("ogImage"):
+            mm = _media_meta(p["ogImage"])
+            if mm:
+                dim = f' width="{mm["width"]}" height="{mm["height"]}"' if mm["width"] and mm["height"] else ""
+                media_blocks.append(
+                    f'    <media:content url="{e(mm["url"])}" fileSize="{mm["size"]}" type="{e(mm["type"])}" medium="image"{dim}>\n'
+                    f'      <media:title type="plain">{e(p["title"])}</media:title>\n'
+                    f'      <media:description type="plain">{e(p["description"])}</media:description>\n'
+                    f'      <media:thumbnail url="{e(mm["url"])}"{dim}/>\n'
+                    f'      <media:credit role="author">{e(author)}</media:credit>\n'
+                    + (f'      <media:keywords>{e(tags_str)}</media:keywords>\n' if tags_str else "")
+                    + '    </media:content>'
+                )
+        for gid in (p.get("games") or [])[:3]:
+            g = games.get(gid)
+            if not g:
+                continue
+            art = g.get("artwork") or ""
+            if art and not art.startswith("http"):
+                gmm = _media_meta(art)
+                if gmm:
+                    media_blocks.append(
+                        f'    <media:content url="{e(gmm["url"])}" fileSize="{gmm["size"]}" type="{e(gmm["type"])}" medium="image">\n'
+                        f'      <media:title type="plain">{e(g["name"])}</media:title>\n'
+                        f'      <media:description type="plain">{e(g.get("tagline") or g["name"])}</media:description>\n'
+                        f'      <media:thumbnail url="{e(gmm["url"])}"/>\n'
+                        f'    </media:content>'
+                    )
+        items_xml.append(
+            f"  <item>\n"
+            f"    <title>{e(p['title'])}</title>\n"
+            f"    <link>{e(url)}</link>\n"
+            f'    <guid isPermaLink="true">{e(url)}</guid>\n'
+            f"    <pubDate>{rfc822(p['date'])}</pubDate>\n"
+            f"    <dc:creator>{e(author)}</dc:creator>\n"
+            f"    <category>{e(p['category'])}</category>\n"
+            f"    <description>{e(p['description'])}</description>\n"
+            + "\n".join(media_blocks)
+            + "\n  </item>"
+        )
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" '
+        'xmlns:atom="http://www.w3.org/2005/Atom" '
+        'xmlns:dc="http://purl.org/dc/elements/1.1/" '
+        'xmlns:media="http://search.yahoo.com/mrss/">\n'
+        "<channel>\n"
+        f"  <title>{e(title)}</title>\n"
+        f"  <link>{e(prefix)}/</link>\n"
+        f'  <atom:link href="{e(prefix)}/mrss.xml" rel="self" type="application/rss+xml"/>\n'
+        f"  <language>{lang}</language>\n"
+        f"  <lastBuildDate>{rfc822(latest_date)}</lastBuildDate>\n"
+        f"  <description>{e(desc)}</description>\n"
         + "\n".join(items_xml)
         + "\n</channel>\n</rss>\n"
     )
@@ -1392,11 +1587,17 @@ def write_llms_blog(en_posts: list[dict[str, Any]], fa_posts: list[dict[str, Any
         "",
         "## Feeds & indexes",
         "",
-        f"- [English RSS]({BASE}/blog/rss.xml)",
-        f"- [Persian RSS]({BASE}/fa/blog/rss.xml)",
-        f"- [English JSON Feed]({BASE}/blog/feed.json)",
-        f"- [Persian JSON Feed]({BASE}/fa/blog/feed.json)",
-        f"- [Blog Sitemap]({BASE}/sitemap-blog.xml)",
+        f"- [English RSS 2.0]({BASE}/blog/rss.xml)",
+        f"- [Persian RSS 2.0]({BASE}/fa/blog/rss.xml)",
+        f"- [English Atom 1.0]({BASE}/blog/atom.xml)",
+        f"- [Persian Atom 1.0]({BASE}/fa/blog/atom.xml)",
+        f"- [English Media RSS (mRSS 1.5.1)]({BASE}/blog/mrss.xml)",
+        f"- [Persian Media RSS (mRSS 1.5.1)]({BASE}/fa/blog/mrss.xml)",
+        f"- [English JSON Feed 1.1]({BASE}/blog/feed.json)",
+        f"- [Persian JSON Feed 1.1]({BASE}/fa/blog/feed.json)",
+        f"- [Sitemap Index XML]({BASE}/sitemap-index.xml)",
+        f"- [Blog Sitemap XML]({BASE}/sitemap-blog.xml)",
+        f"- [Plain-text Sitemap]({BASE}/sitemap.txt)",
         f"- [Machine index JSON]({BASE}/data/blog-index.json)",
         "",
         "## Topic gaps (playable games without a dedicated guide yet)",
@@ -1661,6 +1862,10 @@ def main() -> None:
     # Feeds, sitemap, llms, markdown twins
     write_rss(en_posts, "en", ROOT / "blog" / "rss.xml")
     write_rss(fa_posts, "fa", ROOT / "fa" / "blog" / "rss.xml")
+    write_atom(en_posts, "en", ROOT / "blog" / "atom.xml")
+    write_atom(fa_posts, "fa", ROOT / "fa" / "blog" / "atom.xml")
+    write_mrss(en_posts, "en", ROOT / "blog" / "mrss.xml", games)
+    write_mrss(fa_posts, "fa", ROOT / "fa" / "blog" / "mrss.xml", games)
     write_json_feed(en_posts, "en", ROOT / "blog" / "feed.json")
     write_json_feed(fa_posts, "fa", ROOT / "fa" / "blog" / "feed.json")
     write_sitemap_blog(en_posts, fa_posts)

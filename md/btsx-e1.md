@@ -41,4 +41,4 @@ Back to Saturn X: E1 is developed by BTSX team. License and attribution: GPL-2.0
 - [Eviternity](https://playchive.ir/eviternity.html) (Exploration)
 - [ECWolf](https://playchive.ir/ecwolf.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

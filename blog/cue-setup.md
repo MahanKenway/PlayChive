@@ -124,3 +124,4 @@ wrangler secret put GITHUB_REPO          # "MahanKenway/PlayChive"
 - `back-to-saturn-x-e1` — Back to Saturn X: E1 (Exploration)
 - `pacman-mit` — Pacman (Arcade)
 - `marde-ankabooti` — Mard-e Ankabooti (Action)
+- `drift` — Drift (3D Racing)

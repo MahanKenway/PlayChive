@@ -41,4 +41,4 @@ Rocks'n'Diamonds is developed by Artsoft Entertainment / Holger Schemel. License
 - [A Dark Room](https://playchive.ir/adarkroom.html) (Exploration)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

@@ -1,6 +1,6 @@
 # Play A Dark Room Online Free in Your Browser | PLAYCHIVE
 
-> Spark a fire in a cold room and watch a quiet minimalist clicker bloom into village management and. Free to play in your browser, no install or account.
+> Spark a fire in a cold room and watch a quiet minimalist clicker bloom into village management. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/adarkroom.html
 
@@ -41,4 +41,4 @@ A Dark Room is developed by Michael Townsend & contributors. License and attribu
 - [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

@@ -41,4 +41,4 @@ Mard-e Ankabooti is developed by MahanKenway (MIT base: Swingverse). License and
 - [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

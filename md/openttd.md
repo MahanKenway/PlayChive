@@ -33,6 +33,12 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 OpenTTD is developed by OpenTTD project / OpenGFX / OpenSFX / OpenMSX. License and attribution: GPL-2.0 engine + OpenGFX/OpenMSX · OpenSFX attribution notice retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/) — A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero.
+- [OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?](https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/) — Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick.
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/) — A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL.
+
 ### More playable games on PLAYCHIVE
 
 - [FreeRCT](https://playchive.ir/freerct.html) (Strategy)
@@ -41,4 +47,4 @@ OpenTTD is developed by OpenTTD project / OpenGFX / OpenSFX / OpenMSX. License a
 - [Armawebtron](https://playchive.ir/armawebtron.html) (Arcade)
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

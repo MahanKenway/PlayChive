@@ -1,6 +1,6 @@
 # Play micropolisJS Online Free in Your Browser | PLAYCHIVE
 
-> Zone neighborhoods, wire power plants, lay rail and try to keep your budget afloat through fires and. Free to play in your browser, no install or account.
+> Zone neighborhoods, wire power plants, lay rail and try to keep your budget afloat through fires. Free to play in your browser, no install or account.
 
 Source: https://playchive.ir/micropolis.html
 
@@ -33,6 +33,11 @@ PLAYCHIVE supports keyboard, on-screen touch controls and fullscreen mode. Where
 
 micropolisJS is developed by Graeme McCutcheon & contributors. License and attribution: GPLv3 code · Micropolis Public Name License trademark notice retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/) — A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero.
+- [OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?](https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/) — Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick.
+
 ### More playable games on PLAYCHIVE
 
 - [OpenTTD](https://playchive.ir/openttd.html) (Strategy)
@@ -41,4 +46,4 @@ micropolisJS is developed by Graeme McCutcheon & contributors. License and attri
 - [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 - [Tailuge Billiards](https://playchive.ir/billiards.html) (Sports)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

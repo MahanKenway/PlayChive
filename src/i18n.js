@@ -112,6 +112,10 @@ function walk(root) {
 }
 
 function restore(root) {
+  root.querySelectorAll?.('[data-en-html]').forEach((el) => {
+    if (!el.dataset.faHtml) el.dataset.faHtml = el.innerHTML;
+    el.innerHTML = el.dataset.enHtml;
+  });
   const tree = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
   let node = tree.currentNode;
   while (node) {
@@ -128,6 +132,12 @@ function restore(root) {
     }
     node = tree.nextNode();
   }
+}
+
+function restorePreTranslatedFa(root) {
+  root.querySelectorAll?.('[data-fa-html]').forEach((el) => {
+    el.innerHTML = el.dataset.faHtml;
+  });
 }
 
 function startObserver() {
@@ -175,7 +185,7 @@ export function applyLang(next, { persist = true, sync = true } = {}) {
   html.lang = next;
   html.dir = next === 'fa' ? 'rtl' : 'ltr';
   if (persist) { try { localStorage.setItem(KEY, next); } catch { /* storage can be blocked */ } }
-  if (next === 'fa') { walk(document.body); startObserver(); } else { restore(document.body); }
+  if (next === 'fa') { restorePreTranslatedFa(document.body); walk(document.body); startObserver(); } else { restore(document.body); }
   const desc = metaDescription();
   if (desc) {
     desc.dataset.en ||= desc.content;

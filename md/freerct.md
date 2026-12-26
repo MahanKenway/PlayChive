@@ -1,6 +1,6 @@
 # Play FreeRCT Online Free in Your Browser | PLAYCHIVE
 
-> Sketch winding roller coasters, place food stalls and keep thrill-seekers smiling in a clean-room theme-park. Free to play in your browser, no install or.
+> Sketch winding roller coasters, place food stalls and keep thrill-seekers smiling in a clean-room theme-park. Free to play in your browser, no install.
 
 Source: https://playchive.ir/freerct.html
 
@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 FreeRCT is developed by FreeRCT project. License and attribution: GPL-2.0-only engine and clean-room game data · notices retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?](https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/) — Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick.
+
 ### More playable games on PLAYCHIVE
 
 - [OpenTTD](https://playchive.ir/openttd.html) (Strategy)
@@ -41,4 +45,4 @@ FreeRCT is developed by FreeRCT project. License and attribution: GPL-2.0-only e
 - [Armawebtron](https://playchive.ir/armawebtron.html) (Arcade)
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

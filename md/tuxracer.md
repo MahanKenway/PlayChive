@@ -41,4 +41,4 @@ TuxRacer.js is developed by Jan Ebbe / Extreme Tux Racer & Tux Racer contributor
 - [micropolisJS](https://playchive.ir/micropolis.html) (Strategy)
 - [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

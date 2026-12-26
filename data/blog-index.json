@@ -645,6 +645,12 @@
       "name": "Mard-e Ankabooti",
       "genre": "Action",
       "playUrl": "https://github.com/earthtojake/swingverse"
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "genre": "3D Racing",
+      "playUrl": "https://github.com/DanteboIz420/tire-money"
     }
   ]
 }

@@ -1569,6 +1569,32 @@
       "projectUrl": "https://github.com/earthtojake/swingverse",
       "catalogState": "READY / LOCAL",
       "source": "marde-ankabooti"
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "description": "Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian & English UI with keyboard, mouse, touch and gamepad controls.",
+      "genre": "3D Racing",
+      "playable": true,
+      "runtimeUrl": "drift.html",
+      "probeUrl": null,
+      "publicUrl": "https://github.com/DanteboIz420/tire-money",
+      "runtimeType": "Bundled HTML5 runtime",
+      "controls": [
+        "keyboard",
+        "touch",
+        "gamepad",
+        "fullscreen"
+      ],
+      "launchMethod": "local-runtime",
+      "license": "MIT · Tire Money attribution retained",
+      "status": "Free / bundled · MIT bundle",
+      "studio": "MahanKenway (MIT base: Tire Money)",
+      "year": "MIT Three.js runtime",
+      "artwork": "assets/screenshots/drift.jpg",
+      "projectUrl": "https://github.com/DanteboIz420/tire-money",
+      "catalogState": "READY / LOCAL",
+      "source": "drift"
     }
   ]
 }

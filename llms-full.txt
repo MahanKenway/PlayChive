@@ -424,6 +424,18 @@ Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3
 - Play: https://playchive.ir/marde-ankabooti.html
 - Controls: keyboard, touch, gamepad, fullscreen
 
+### Drift
+
+Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian & English UI with keyboard, mouse, touch and gamepad controls.
+
+- Genre: 3D Racing
+- Developer: MahanKenway (MIT base: Tire Money)
+- License: MIT · Tire Money attribution retained
+- Status: Free / bundled · MIT bundle
+- Runtime: Bundled HTML5 runtime
+- Play: https://playchive.ir/drift.html
+- Controls: keyboard, touch, gamepad, fullscreen
+
 ## Doom-engine campaigns and local import
 
 ### Freedoom: Phase 1

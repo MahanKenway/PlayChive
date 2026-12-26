@@ -41,4 +41,4 @@ Beats into Shapes is developed by CoCoSol & Edmond · Youth Hacking 4 Freedom 20
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 - [Ancient Aliens](https://playchive.ir/ancient-aliens.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

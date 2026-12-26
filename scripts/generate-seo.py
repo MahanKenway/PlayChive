@@ -90,12 +90,17 @@ FA_DESC = {
     "back-to-saturn-x-e1": "بیست‌وهفت مرحلهٔ علمی‌تخیلی و خوش‌ساخت با موسیقی الکترونیک و طراحی کلاسیک Doom II، آماده با PrBoom+ محلی.",
     "pacman-mit": "در دوازده هزارتوی کلاسیک نقطه‌ها را بخور و از دست چهار روح باهوش جاخالی بده؛ سبک و آماده در مرورگر.",
     "marde-ankabooti": "در بازی مرد عنکبوتی (Mard-e Ankabooti) میان آسمان‌خراش‌های شهر تار بزن و تاب بخور؛ اکشن سه‌بعدی با زبان فارسی و انگلیسی، دکمه لمسی گوشی، کیبورد و دسته — رایگان و بدون نصب.",
+    "drift": "دریفت (Drift) یک ماشین بازی و دریفت سه‌بعدی با استایل کمیک‌بوک و دود رنگی است؛ سه ماشین، سه میدان و محوطه کانتینری با زبان فارسی و انگلیسی، کنترل لمسی گوشی، کیبورد و دسته — رایگان و بدون نصب.",
 }
 
 # --------------------------------------------------------------------------- data
 
 DATA = json.loads((ROOT / "data/games.json").read_text(encoding="utf-8"))
 GAMES = DATA["games"]
+_BLOG_INDEX_PATH = ROOT / "data/blog-index.json"
+BLOG_DATA = json.loads(_BLOG_INDEX_PATH.read_text(encoding="utf-8")) if _BLOG_INDEX_PATH.exists() else {"posts": {"en": [], "fa": []}}
+BLOG_POSTS_EN = BLOG_DATA.get("posts", {}).get("en", [])
+BLOG_POSTS_FA = BLOG_DATA.get("posts", {}).get("fa", [])
 
 
 def is_free(g):
@@ -134,12 +139,25 @@ def jsonld(obj):
     return f'<script type="application/ld+json">\n{text}\n</script>'
 
 
-def first_sentence(text, limit=150):
+_TRAILING_STOP = {"a", "an", "the", "as", "of", "to", "in", "on", "for", "with", "at", "by", "and", "or", "but", "into", "from"}
+
+
+def _trim_words(text, limit):
+    if len(text) <= limit:
+        return text.rstrip(",;: ")
+    cut = text[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:.—–- ")
+    words = cut.split()
+    while len(words) > 4 and words[-1].lower().rstrip(",;:") in _TRAILING_STOP:
+        words.pop()
+    return " ".join(words).rstrip(",;:.—–- ")
+
+
+def first_sentence(text, limit=180):
     text = " ".join(text.split())
     m = re.match(r"(.+?[.!?])(\s|$)", text)
     s = m.group(1) if m else text
     if len(s) > limit:
-        s = s[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "."
+        s = _trim_words(s, limit) + "."
     return s
 
 
@@ -147,7 +165,7 @@ def clip(text, limit):
     text = " ".join(text.split())
     if len(text) <= limit:
         return text
-    return text[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:.") + "."
+    return _trim_words(text, limit) + "."
 
 
 def url_for(path):
@@ -181,6 +199,8 @@ def controls_phrase(g):
 def game_title(g):
     if g["id"] == "marde-ankabooti":
         return "Play Mard-e Ankabooti (مرد عنکبوتی) Free Online | PLAYCHIVE"
+    if g["id"] == "drift":
+        return "Play Drift (دریفت) — 3D Comic Drift Car Game | PLAYCHIVE"
     name = g["name"]
     if needs_local_data(g):
         t = f"{name} in Your Browser (WebAssembly Engine) | PLAYCHIVE"
@@ -196,6 +216,8 @@ def game_title(g):
 def game_description(g):
     if g["id"] == "marde-ankabooti":
         return "Swing across a 3D city in Mard-e Ankabooti (بازی مرد عنکبوتی / اسپایدرمن). Free browser web-swinging action game with Persian & English UI, no install."
+    if g["id"] == "drift":
+        return "Slide across three roundabouts in Drift (ماشین بازی دریفت) with comic visuals and painted tire smoke. Free 3D browser game in Persian & English, no install."
     base = first_sentence(g["description"], 110)
     if needs_local_data(g):
         suffix = " Bring your own lawful game data; nothing is uploaded."
@@ -384,6 +406,11 @@ def game_head(g):
         game["inLanguage"] = ["en", "fa"]
         game["keywords"] = "مرد عنکبوتی, بازی مرد عنکبوتی, اسپایدرمن, بازی آنلاین بدون نصب, Mard-e Ankabooti, web-swinging 3D game, free browser action game"
         extra_head += '\n  <meta name="keywords" content="مرد عنکبوتی, بازی مرد عنکبوتی, بازی اسپایدرمن, بازی اکشن سه‌بعدی, بازی آنلاین رایگان, Mard-e Ankabooti, web-swinging game, browser action game" />'
+    elif g["id"] == "drift":
+        game["alternateName"] = ["دریفت", "ماشین بازی", "بازی دریفت", "ماشین بازی دریفت", "Tire Money"]
+        game["inLanguage"] = ["en", "fa"]
+        game["keywords"] = "ماشین بازی, بازی دریفت, دریفت, ماشین بازی آنلاین, بازی ماشین بدون نصب, drift game, comic drift game, free browser car game"
+        extra_head += '\n  <meta name="keywords" content="ماشین بازی, بازی دریفت, دریفت, ماشین بازی آنلاین, بازی ماشین بدون نصب, بازی دریفت گوشی, drift game, Tire Money, free 3D car game" />'
     if free:
         game["isAccessibleForFree"] = True
         game["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url}
@@ -421,10 +448,16 @@ def game_body(g):
     parts.append(f"<h3>{esc(name)}: frequently asked questions</h3>")
     for q, a in faq:
         parts.append(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>")
+    related_posts = [p for p in BLOG_POSTS_EN if g["id"] in (p.get("games") or [])]
+    if related_posts:
+        parts.append("<h3>Guides &amp; deep dives</h3><ul>")
+        for p in related_posts:
+            parts.append(f'<li><a href="{esc(p["url"])}">{esc(p["title"])}</a> — {esc(first_sentence(p["description"], 120))}</li>')
+        parts.append("</ul>")
     parts.append("<h3>More playable games on PLAYCHIVE</h3><ul>")
     for r in related(g):
         parts.append(f'<li><a href="{esc(r["runtimeUrl"])}">{esc(r["name"])}</a> ({esc(r["genre"])})</li>')
-    parts.append('</ul><p><a href="./">Browse the full PLAYCHIVE catalog</a></p></section>')
+    parts.append('</ul><p><a href="./">Browse the full PLAYCHIVE catalog</a> · <a href="blog/">PLAYCHIVE Journal</a></p></section>')
     return "\n".join(parts)
 
 
@@ -474,11 +507,15 @@ def reference_list():
                 "Bundled free content that runs inside the PLAYCHIVE Doom hub." if is_free(g) or g["status"].startswith("Royalty-free") else
                 "Catalog entry that needs a legal data file you provide locally; no commercial game data is distributed.")
         node = {"@type": "VideoGame", "name": g["name"], "genre": g["genre"],
-                "description": f"{first_sentence(g['description'], 140)} {kind}",
+                "description": f"{first_sentence(g['description'], 220)} {kind}",
                 "author": {"@type": "Organization", "name": g["studio"]}}
+        if g.get("artwork") and (ROOT / g["artwork"]).exists():
+            node["image"] = url_for(g["artwork"])
         if str(ext).startswith("http"):
             node["url"] = ext
             node["sameAs"] = ext
+        else:
+            node["url"] = f"{BASE}/#import-title"
         items.append({"@type": "ListItem", "position": i, "item": node})
     return {"@type": "ItemList", "@id": f"{BASE}/#reference-entries",
             "name": "Reference entries in the PLAYCHIVE catalog (not playable on PLAYCHIVE)",
@@ -511,10 +548,6 @@ def hub_head():
     ]
     extra = (
         '  <meta name="keywords" content="free browser games, no install games, car racing games, shooting games, FPS browser games, 3D action games, Mard-e Ankabooti, zombie survival games, puzzle games, strategy games, offline web games" />\n'
-        "  <script>document.documentElement.classList.add('js');</script>\n"
-        "  <style>.js .seo-static{display:none}.seo-static{max-width:960px;margin:0 auto;padding:32px 20px 60px;"
-        "font:16px/1.65 system-ui,Arial,sans-serif;color:#161815;background:#e7e6e0}"
-        ".seo-static a{color:#385b20}.seo-static h2{margin-top:32px}.seo-static li{margin:6px 0}</style>\n"
         "  <noscript><style>html,body{overflow:auto!important;height:auto!important}.screen{display:none!important}"
         ".seo-static{display:block!important}</style></noscript>"
     )
@@ -528,41 +561,39 @@ def hub_head():
 
 def hub_body():
     out = ['<section id="static-catalog" class="seo-static" aria-label="PLAYCHIVE game catalog">',
-           "<h2>PLAYCHIVE: free car racing, shooting, action & puzzle games in your browser</h2>",
+           "<h2>PLAYCHIVE: free car racing, shooting, action &amp; puzzle games in your browser</h2>",
            "<p>PLAYCHIVE is a curated browser arcade where you can play free car racing, shooting and FPS games, 3D web-swinging action "
            "(including Mard-e Ankabooti), zombie survival, puzzles and strategy with no install, no account and local saves on your device. "
-           'PLAYCHIVE is non-commercial and keeps upstream license notices with every runtime. <a href="fa/">فارسی</a></p>',
+           'PLAYCHIVE is non-commercial and keeps upstream license notices with every runtime. <a href="fa/">فارسی</a> · <a href="blog/">Journal</a></p>',
            f'<p>Last updated: <time datetime="{UPDATED}">{UPDATED}</time></p>',
-           "<h3>Play now in your browser</h3><ul>"]
+           '<h3>Latest guides from the Journal</h3><ul class="seo-link-grid">']
+    for p in BLOG_POSTS_EN[:6]:
+        out.append(f'<li><a href="{esc(p["url"])}">{esc(p["title"])}</a><br />{esc(first_sentence(p["description"], 120))}</li>')
+    out.append('</ul><h3>Play now in your browser</h3><ul class="seo-link-grid">')
     for g in PLAYABLE:
         note = " Requires your own lawful game data." if needs_local_data(g) else ""
         out.append(f'<li><a href="{esc(g["runtimeUrl"])}">{esc(g["name"])}</a> ({esc(g["genre"])}): '
-                   f'{esc(first_sentence(g["description"], 180))}{note}</li>')
+                   f'{esc(first_sentence(g["description"], 140))}{note}</li>')
     out.append("</ul>")
     local = [g for g in GAMES if classify(g) == "local"]
     ext = [g for g in GAMES if classify(g) == "external"]
-    out.append("<h3>Doom-engine campaigns and local import</h3><p>These entries are reference records. Free content "
-               "(Freedoom, FreeDM, Hacx) is bundled; commercial IWADs are never distributed and must be supplied by you "
-               "locally.</p><ul>")
+    out.append("<details><summary>Doom-engine campaigns, local import &amp; external references</summary>")
+    out.append("<p>These entries are reference records. Free content (Freedoom, FreeDM, Hacx) is bundled; commercial IWADs are never distributed and must be supplied by you locally.</p><ul>")
     for g in local:
-        out.append(f'<li>{esc(g["name"])} ({esc(g["genre"])}): {esc(first_sentence(g["description"], 180))}</li>')
-    out.append("</ul>")
-    out.append("<h3>External browser projects (link only)</h3><p>PLAYCHIVE does not host or mirror these projects, their "
-               "assets or their servers. They are listed as references to third-party sites.</p><ul>")
+        out.append(f'<li>{esc(g["name"])} ({esc(g["genre"])}): {esc(first_sentence(g["description"], 160))}</li>')
+    out.append("</ul><p>External browser projects (link only — not hosted or mirrored by PLAYCHIVE):</p><ul>")
     for g in ext:
         url = g.get("projectUrl") or g.get("publicUrl")
-        if url == "openresident.html":
-            href = esc(url)
-        else:
-            href = esc(url)
-        out.append(f'<li><a href="{href}" rel="noopener">{esc(g["name"])}</a> ({esc(g["genre"])}): '
-                   f'{esc(first_sentence(g["description"], 180))}</li>')
-    out.append("</ul><h2>Frequently asked questions</h2>")
+        out.append(f'<li><a href="{esc(url)}" rel="noopener">{esc(g["name"])}</a> ({esc(g["genre"])}): '
+                   f'{esc(first_sentence(g["description"], 160))}</li>')
+    out.append('</ul></details><h2>Frequently asked questions</h2><div class="seo-faq-list">')
     for q, a in HUB_FAQ:
-        out.append(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>")
-    out.append('<h2>For agents and developers</h2><ul><li><a href="llms.txt">llms.txt</a> and '
-               '<a href="llms-full.txt">llms-full.txt</a></li><li><a href="data/games.json">Catalog JSON</a></li>'
-               '<li><a href="agent/">Agent guide</a></li><li><a href="about/">About and contact</a></li><li><a href="sitemap.xml">Sitemap</a></li>'
+        out.append(f"<details open><summary>{esc(q)}</summary><p>{esc(a)}</p></details>")
+    out.append('</div><h2>For agents and developers</h2><ul class="seo-meta-links">'
+               '<li><a href="llms.txt">llms.txt</a></li><li><a href="llms-full.txt">llms-full.txt</a></li>'
+               '<li><a href="data/games.json">Catalog JSON</a></li><li><a href="agent/">Agent guide</a></li>'
+               '<li><a href="about/">About and contact</a></li><li><a href="sitemap.xml">Sitemap</a></li>'
+               '<li><a href="sitemap-blog.xml">Blog sitemap</a></li>'
                f'<li><a href="{REPO_URL}">Source repository</a></li></ul>')
     out.append("</section>")
     return "\n".join(out)
@@ -589,8 +620,8 @@ FA_FAQ = [
      "بله. روی گوشی کنترل لمسی به سبک PSP نمایش داده می‌شود و روی کامپیوتر می‌توانی از کیبورد، ماوس یا گیم‌پد "
      "استفاده کنی. حالت تمام‌صفحه هم در همهٔ بازی‌ها هست."),
     ("پیشرفتم کجا ذخیره می‌شود؟",
-     "فقط در حافظهٔ محلی مرورگر خودت و روی هیچ سروری نمی‌رود. اگر داده‌های سایت را از مرورگر پاک کنی، "
-     "ذخیره‌ها هم از بین می‌روند."),
+     "فقط توی مرورگر خودت ذخیره می‌شود و روی هیچ سروری نمی‌رود. اگر داده‌های سایت را از مرورگر پاک کنی، "
+     "سیوهای بازی هم پاک می‌شوند."),
     ("بدون اینترنت هم می‌شود بازی کرد؟",
      "بله. دکمهٔ «Offline Pack» بالای صفحه انتخابی است؛ هر بازی‌ای که دوست داری تیک بزن و دانلود کن تا بدون اینترنت هم اجرا شود."),
     ("دووم یا کوییک اصلی هم هست؟",
@@ -655,9 +686,13 @@ def fa_reference_ld():
         ext = g.get("projectUrl") or g.get("publicUrl") or ""
         node = {"@type": "VideoGame", "name": g["name"], "genre": FA_GENRE.get(g["genre"], g["genre"]),
                 "description": FA_REF.get(g["id"], "")}
+        if g.get("artwork") and (ROOT / g["artwork"]).exists():
+            node["image"] = url_for(g["artwork"])
         if str(ext).startswith("http"):
             node["url"] = ext
             node["sameAs"] = ext
+        else:
+            node["url"] = f"{BASE}/fa/#import-title"
         items.append({"@type": "ListItem", "position": i, "item": node})
     return {"@type": "ItemList", "@id": f"{BASE}/fa/#reference-entries",
             "name": "ورودی‌های مرجع کاتالوگ PLAYCHIVE (قابل اجرا در PLAYCHIVE نیستند)",
@@ -676,43 +711,111 @@ def fa_reference_html():
 
 
 def fa_static():
-    """Persian twin of the no-JS catalog block: same content as hub_body(), written for Persian readers and crawlers."""
+    """Persian twin of the visible catalog, Journal and FAQ block for Persian readers and crawlers."""
     out = ['<section id="static-catalog" class="seo-static" lang="fa" dir="rtl" aria-label="کاتالوگ بازی‌های PLAYCHIVE">',
            "<h2>PLAYCHIVE: ماشین بازی، بازی تفنگی، مرد عنکبوتی و بازی آنلاین بدون نصب</h2>",
            "<p>PLAYCHIVE یک سایت بازی آنلاین رایگان و بدون نصب برای گوشی و کامپیوتر است: از ماشین بازی و مسابقه سه‌بعدی "
            "تا بازی تفنگی و شوتر اول‌شخص، بازی مرد عنکبوتی (اسپایدرمن)، بازی ترسناک و زامبی، فکری و پازل و استراتژی. "
            "بدون ثبت‌نام، با سیو روی دستگاه خودت و امکان دانلود انتخابی برای بازی آفلاین. "
-           '<a href="./" lang="en" hreflang="en">English</a></p>',
+           '<a href="./" lang="en" hreflang="en">English</a> · <a href="fa/blog/">وبلاگ</a></p>',
            f'<p>آخرین به‌روزرسانی: <time datetime="{UPDATED}">{fa_num(UPDATED)}</time></p>',
-           "<h3>همین حالا بازی کن</h3><ul>"]
+           '<h3>جدیدترین مقاله‌های مجله</h3><ul class="seo-link-grid">']
+    for p in BLOG_POSTS_FA[:6]:
+        out.append(f'<li><a href="{esc(p["url"])}">{esc(p["title"])}</a><br />{esc(first_sentence(p["description"], 120))}</li>')
+    out.append('</ul><h3>همین حالا بازی کن</h3><ul class="seo-link-grid">')
     for g in PLAYABLE:
         out.append(f'<li><a href="{esc(g["runtimeUrl"])}" lang="en">{esc(g["name"])}</a> '
                    f'({esc(FA_GENRE.get(g["genre"], g["genre"]))}): {esc(FA_DESC.get(g["id"], ""))}</li>')
     out.append("</ul>")
-    out.append("<h3>لینک‌های مرجع (روی سایت اجرا نمی‌شوند)</h3><p>این‌ها داخل PLAYCHIVE اجرا نمی‌شوند؛ یا پروژهٔ بیرونی‌اند و فقط لینک "
-               "می‌دهیم، یا فایل قانونی خودت را می‌خواهند.</p><ul>")
+    out.append("<details><summary>لینک‌های مرجع (روی سایت اجرا نمی‌شوند)</summary>"
+               "<p>این‌ها داخل PLAYCHIVE اجرا نمی‌شوند؛ یا پروژهٔ بیرونی‌اند و فقط لینک می‌دهیم، یا فایل قانونی خودت را می‌خواهند.</p><ul>")
     out.append(fa_reference_html())
-    out.append("</ul><h2>پرسش‌های پرتکرار</h2>")
+    out.append('</ul></details><h2>پرسش‌های پرتکرار</h2><div class="seo-faq-list">')
     for q, a in FA_FAQ:
-        out.append(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>")
-    out.append("</section>")
+        out.append(f"<details open><summary>{esc(q)}</summary><p>{esc(a)}</p></details>")
+    out.append("</div></section>")
     return "\n".join(out)
 
 
+def _pre_translate_fa_html(text):
+    """Pre-render key H1/H2 headings and the blog nav link in Persian directly in fa/index.html for crawlers."""
+    replacements = [
+        (
+            '<h1 class="hub-seo-h1">Free browser games — car racing, shooting, action &amp; puzzles with no install.</h1>',
+            '<h1 class="hub-seo-h1" data-en-html="Free browser games — car racing, shooting, action &amp; puzzles with no install.">ماشین بازی، بازی تفنگی، مرد عنکبوتی و بازی آنلاین رایگان بدون نصب.</h1>',
+        ),
+        (
+            '<h2 id="genre-nav-title">Choose a lane.<br />Enter a world.</h2>',
+            '<h2 id="genre-nav-title" data-en-html="Choose a lane.&lt;br /&gt;Enter a world.">یک مسیر انتخاب کن.<br />وارد بازی شو.</h2>',
+        ),
+        (
+            '<h2 id="catalog-title">Find a world<br />worth entering.</h2>',
+            '<h2 id="catalog-title" data-en-html="Find a world&lt;br /&gt;worth entering.">یک جهان پیدا کن<br />که ارزش بازی داشته باشد.</h2>',
+        ),
+        (
+            '<h2 id="import-title">Run the worlds<br />you already own.</h2>',
+            '<h2 id="import-title" data-en-html="Run the worlds&lt;br /&gt;you already own.">بازی‌هایی که داری<br />اینجا اجرا کن.</h2>',
+        ),
+        (
+            '<h2 id="library-title">Pinned for later.</h2>',
+            '<h2 id="library-title" data-en-html="Pinned for later.">برای بعد نگه داشته‌ای.</h2>',
+        ),
+        (
+            '<h2 id="about-title">Classic worlds.<br />Open paths.</h2>',
+            '<h2 id="about-title" data-en-html="Classic worlds.&lt;br /&gt;Open paths.">جهان‌های کلاسیک.<br />مسیرهای باز.</h2>',
+        ),
+        (
+            '<h2 id="ikol-title">Ask <em>Ikol.</em></h2>',
+            '<h2 id="ikol-title" data-en-html="Ask &lt;em&gt;Ikol.&lt;/em&gt;">از <em>Ikol</em> بپرس.</h2>',
+        ),
+        (
+            '<h2 id="detail-title">Game title</h2>',
+            '<h2 id="detail-title" data-en-html="Game title">نام بازی</h2>',
+        ),
+        (
+            '<h2 id="external-frame-title">External project</h2>',
+            '<h2 id="external-frame-title" data-en-html="External project">پروژهٔ بیرونی</h2>',
+        ),
+        (
+            '<h2 id="offline-pack-title">Pick your<br /><em>Offline Pack.</em></h2>',
+            '<h2 id="offline-pack-title" data-en-html="Pick your&lt;br /&gt;&lt;em&gt;Offline Pack.&lt;/em&gt;">بازی‌های آفلاین<br /><em>دلخواهت.</em></h2>',
+        ),
+        # Point the Persian hub nav link directly at the Persian blog hub.
+        ('<a class="pc-nav-link" href="blog/">', '<a class="pc-nav-link" href="fa/blog/">'),
+    ]
+    for old, new in replacements:
+        text = text.replace(old, new)
+    return text
+
+
 def fa_page():
-    """/fa/ is the same app as /: the English page re-skinned with lang=fa, a Persian head and Persian static content.
-    The in-page language switch (src/i18n.js) translates the UI, so the two URLs always look identical."""
+    """/fa/ is the same app as /: the English page re-skinned with lang=fa, Persian head/headings and visible Persian catalog."""
     path = "fa/"
     title = "PLAYCHIVE | ماشین بازی، بازی تفنگی و مرد عنکبوتی آنلاین"
     desc = ("بازی آنلاین رایگان و بدون نصب روی گوشی و کامپیوتر: ماشین بازی، بازی تفنگی و شوتر، "
             "مرد عنکبوتی (اسپایدرمن)، بازی ترسناک و زامبی، فکری و استراتژی.")
     items = []
     for i, g in enumerate(PLAYABLE, 1):
-        items.append({"@type": "ListItem", "position": i, "url": url_for(g["runtimeUrl"]), "name": g["name"]})
+        rel, _, _ = image_info(g["artwork"])
+        vgame = {
+            "@type": "VideoGame",
+            "@id": f"{url_for(g['runtimeUrl'])}#game",
+            "name": g["name"],
+            "url": url_for(g["runtimeUrl"]),
+            "genre": FA_GENRE.get(g["genre"], g["genre"]),
+            "description": FA_DESC.get(g["id"], ""),
+            "image": url_for(rel),
+            "gamePlatform": "Web browser",
+            "applicationCategory": "Game",
+            "inLanguage": ["en", "fa"] if g["id"] in ("marde-ankabooti", "drift") else "en",
+        }
+        if is_free(g):
+            vgame["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url_for(g["runtimeUrl"])}
+        items.append({"@type": "ListItem", "position": i, "url": url_for(g["runtimeUrl"]), "item": vgame})
     graph = [
         organization(),
         {"@type": "WebPage", "@id": f"{BASE}/fa/#page", "url": f"{BASE}/fa/", "name": title, "description": desc,
-         "inLanguage": "fa", "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
+         "inLanguage": "fa", "dateModified": UPDATED, "isPartOf": {"@id": SITE_ID}, "publisher": {"@id": ORG_ID},
          "mainEntity": {"@type": "ItemList", "name": "بازی‌های قابل اجرا در PLAYCHIVE",
                         "numberOfItems": len(items), "itemListElement": items}},
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -727,15 +830,12 @@ def fa_page():
         alternates=[("en", f"{BASE}/"), ("fa", f"{BASE}/fa/"), ("x-default", f"{BASE}/")],
         extra_head=('  <meta name="keywords" content="ماشین بازی, بازی تفنگی, بازی مرد عنکبوتی, بازی اسپایدرمن, بازی آنلاین رایگان, بازی بدون نصب, بازی گوشی, بازی کامپیوتر, بازی ترسناک, بازی زامبی, بازی فکری, بازی اکشن, Mard-e Ankabooti" />\n'
                     "  <link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"assets/fonts/Vazirmatn-Regular.woff2\" />\n"
-                    "  <link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"assets/fonts/Vazirmatn-Bold.woff2\" />\n"
-                    "  <script>document.documentElement.classList.add('js');</script>\n"
-                    "  <style>.js .seo-static{display:none}.seo-static{max-width:960px;margin:0 auto;padding:32px 20px 60px;"
-                    "font:16px/1.85 Vazirmatn,Shabnam,Tahoma,sans-serif;color:#161815;background:#e7e6e0}"
-                    ".seo-static a{color:#385b20}.seo-static h2{margin-top:32px}.seo-static li{margin:6px 0}</style>"),
+                    "  <link rel=\"preload\" as=\"font\" type=\"font/woff2\" crossorigin href=\"assets/fonts/Vazirmatn-Bold.woff2\" />"),
     )
     text = (ROOT / "index.html").read_text(encoding="utf-8")
     text = apply_head(text, head)
     text = apply_body(text, fa_static(), "</main>")
+    text = _pre_translate_fa_html(text)
     text = text.replace('<html lang="en">', '<html lang="fa" dir="rtl">', 1)
     # The page lives one folder down but shares every asset with the root app.
     text = text.replace("<head>", '<head>\n  <base href="../" />', 1)
@@ -807,7 +907,14 @@ def write_llms():
         "",
         "## Optional",
         "",
-        f"- [Sitemap]({BASE}/sitemap.xml)",
+        f"- [Sitemap index (XML)]({BASE}/sitemap-index.xml)",
+        f"- [Main sitemap (XML)]({BASE}/sitemap.xml)",
+        f"- [Blog sitemap (XML)]({BASE}/sitemap-blog.xml)",
+        f"- [Plain-text sitemap]({BASE}/sitemap.txt)",
+        f"- [Blog RSS 2.0 (EN)]({BASE}/blog/rss.xml) · [(FA)]({BASE}/fa/blog/rss.xml)",
+        f"- [Blog Atom 1.0 (EN)]({BASE}/blog/atom.xml) · [(FA)]({BASE}/fa/blog/atom.xml)",
+        f"- [Blog Media RSS / mRSS (EN)]({BASE}/blog/mrss.xml) · [(FA)]({BASE}/fa/blog/mrss.xml)",
+        f"- [Blog JSON Feed 1.1 (EN)]({BASE}/blog/feed.json) · [(FA)]({BASE}/fa/blog/feed.json)",
         f"- [Source repository]({REPO_URL})",
         f"- [Agent manifest]({BASE}/agent-manifest.json)",
         "",
@@ -957,6 +1064,31 @@ def build_sitemap(today):
     out.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(out) + "\n", encoding="utf-8")
     state_path.write_text(json.dumps(new_state, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    # Also emit a sitemap index uniting sitemap.xml and sitemap-blog.xml for clean GSC discovery.
+    sm_index = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        f'  <sitemap><loc>{BASE}/sitemap.xml</loc><lastmod>{today}</lastmod></sitemap>',
+    ]
+    if (ROOT / "sitemap-blog.xml").exists():
+        sm_index.append(f'  <sitemap><loc>{BASE}/sitemap-blog.xml</loc><lastmod>{today}</lastmod></sitemap>')
+    sm_index.append("</sitemapindex>")
+    (ROOT / "sitemap-index.xml").write_text("\n".join(sm_index) + "\n", encoding="utf-8")
+    # Also emit a plain-text sitemap (Sitemaps.org 0.9 UTF-8, one URL per line) uniting all canonical URLs.
+    import xml.etree.ElementTree as ET
+    txt_urls: list[str] = []
+    seen_txt: set[str] = set()
+    sm_ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    for sm_file in (ROOT / "sitemap.xml", ROOT / "sitemap-blog.xml"):
+        if not sm_file.exists():
+            continue
+        sm_root = ET.parse(sm_file).getroot()
+        for loc_el in sm_root.findall(".//s:loc", sm_ns):
+            val = (loc_el.text or "").strip()
+            if val and val not in seen_txt:
+                seen_txt.add(val)
+                txt_urls.append(val)
+    (ROOT / "sitemap.txt").write_text("\n".join(txt_urls) + "\n", encoding="utf-8")
 
 
 def write_markdown():
@@ -965,7 +1097,24 @@ def write_markdown():
     sys.path.insert(0, str(ROOT / "scripts"))
     import htmlmd
     out = ROOT / "md"
-    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir(parents=True, exist_ok=True)
+    # Preserve md/blog and md/fa/blog which are generated by scripts/build-blog.py
+    for child in list(out.iterdir()):
+        if child.name == "blog":
+            continue
+        if child.name == "fa" and child.is_dir():
+            for fa_child in list(child.iterdir()):
+                if fa_child.name == "blog":
+                    continue
+                if fa_child.is_dir():
+                    shutil.rmtree(fa_child, ignore_errors=True)
+                else:
+                    fa_child.unlink(missing_ok=True)
+            continue
+        if child.is_dir():
+            shutil.rmtree(child, ignore_errors=True)
+        else:
+            child.unlink(missing_ok=True)
     pages = ["index.html", "fa/index.html", "about/index.html", "privacy/index.html", "agent/index.html"]
     pages += [g["runtimeUrl"] for g in PLAYABLE if g["runtimeUrl"] != "openresident.html"]
     for rel in pages:

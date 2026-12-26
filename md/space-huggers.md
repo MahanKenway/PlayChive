@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 Space Huggers is developed by Frank Force / KilledByAPixel. License and attribution: GPL-3.0 · source and notices retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/) — A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero.
+
 ### More playable games on PLAYCHIVE
 
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
@@ -41,4 +45,4 @@ Space Huggers is developed by Frank Force / KilledByAPixel. License and attribut
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 - [Digger Remastered](https://playchive.ir/digger.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

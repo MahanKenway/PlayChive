@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 HexGL is developed by BKcore / Thibaut Despoulain. License and attribution: MIT root code · retained CC BY-NC / CC BY asset notices. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/) — A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero.
+
 ### More playable games on PLAYCHIVE
 
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing)
@@ -41,4 +45,4 @@ HexGL is developed by BKcore / Thibaut Despoulain. License and attribution: MIT 
 - [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 - [Tailuge Billiards](https://playchive.ir/billiards.html) (Sports)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

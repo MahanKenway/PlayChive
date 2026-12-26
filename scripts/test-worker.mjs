@@ -344,20 +344,96 @@ await test("Markdown for Agents: missing twin falls back to HTML; HEAD has no bo
   assert.equal(r.headers.get("x-robots-tag"), "noindex");
 });
 
-await test("A2A agent card: served by the Worker, 1.0 shape, points at the Ikol endpoint", async () => {
-  const r = await run("https://playchive.ir/.well-known/agent-card.json");
-  assert.equal(r.status, 200);
-  assert.equal(r.headers.get("content-type"), "application/json");
-  assert.equal(calls.length, 0);
-  const c = await r.json();
-  assert.equal(c.supportedInterfaces[0].protocolBinding, "JSONRPC");
-  assert.equal(c.supportedInterfaces[0].protocolVersion, "1.0");
-  assert.match(c.supportedInterfaces[0].url, /^https:\/\/.+\/a2a$/);
-  assert.equal(c.protocolVersion, undefined);
-  assert.ok(c.skills.length >= 1 && c.skills.every((s) => s.id && s.name && s.description && s.tags.length));
-  for (const k of ["name", "description", "version", "capabilities", "defaultInputModes", "defaultOutputModes"]) assert.ok(c[k], k);
+await test("A2A agent card: served on both well-known paths, 1.0+ shape, bilingual skills, Ikol bridge", async () => {
+  for (const path of ["/.well-known/agent-card.json", "/.well-known/agent.json"]) {
+    const r = await run(`https://playchive.ir${path}`);
+    assert.equal(r.status, 200, path);
+    assert.equal(r.headers.get("content-type"), "application/json");
+    assert.equal(r.headers.get("access-control-allow-origin"), "*");
+    const c = await r.json();
+    assert.equal(c.url, "https://playchive.ir/a2a");
+    assert.equal(c.supportedInterfaces[0].protocolBinding, "JSONRPC");
+    assert.equal(c.supportedInterfaces[0].protocolVersion, "1.0");
+    assert.match(c.supportedInterfaces[0].url, /^https:\/\/.+\/a2a$/);
+    assert.ok(c.supportedInterfaces.some((i) => i.url === "https://ikol.mahankenway.workers.dev/a2a"));
+    assert.ok(c.skills.length >= 6 && c.skills.every((s) => s.id && s.name && s.description && s.tags.length));
+    for (const k of ["name", "description", "version", "capabilities", "defaultInputModes", "defaultOutputModes"]) assert.ok(c[k], k);
+  }
   const h = await run("https://playchive.ir/.well-known/agent-card.json", { method: "HEAD" });
   assert.equal(await h.text(), "");
+  const o = await run("https://playchive.ir/.well-known/agent-card.json", { method: "OPTIONS" });
+  assert.equal(o.status, 204);
+  assert.equal(calls.length, 0);
+});
+
+const a2aCall = (body, headers = {}) =>
+  run("https://playchive.ir/a2a", { method: "POST", headers: { "content-type": "application/json", ...headers }, body: JSON.stringify(body) });
+const a2aSend = async (text, opts = {}) => {
+  const r = await a2aCall(
+    {
+      jsonrpc: "2.0",
+      id: opts.id ?? "t1",
+      method: opts.method ?? "SendMessage",
+      params: { message: { role: "ROLE_USER", parts: [{ text }] }, ...(opts.metadata ? { metadata: opts.metadata } : {}) },
+    },
+    opts.headers ?? {},
+  );
+  assert.equal(r.status, 200);
+  return r.json();
+};
+
+await test("A2A POST /a2a: bilingual Persian & English search, genres, blog, and Arcane Dice envelope", async () => {
+  const faCar = await a2aSend("ماشین بازی دریفت");
+  assert.equal(faCar.result.status.state, "completed");
+  assert.equal(faCar.result.metadata.lang, "fa");
+  assert.match(faCar.result.status.message.parts[0].text, /دریفت/);
+  assert.equal(faCar.result.message.parts[0].text, faCar.result.status.message.parts[0].text);
+  assert.ok(Array.isArray(faCar.result.artifacts) && faCar.result.artifacts.length === 1);
+  assert.ok(faCar.result.status.message.parts[1].data.games.some((g) => g.id === "drift" && g.playUrl === "https://playchive.ir/drift.html"));
+
+  const faSpider = await a2aSend("دربارهٔ بازی مرد عنکبوتی توضیح بده");
+  assert.equal(faSpider.result.metadata.lang, "fa");
+  assert.equal(faSpider.result.metadata.intent, "get_game");
+  assert.equal(faSpider.result.status.message.parts[1].data.games[0].playUrl, "https://playchive.ir/marde-ankabooti.html");
+
+  const faGenres = await a2aSend("چه سبک‌هایی داری؟");
+  assert.equal(faGenres.result.metadata.intent, "list_genres");
+  assert.ok(faGenres.result.status.message.parts[1].data.genres.length >= 10);
+
+  const faBlog = await a2aSend("مقاله‌های جدید سایت چیا هستن؟");
+  assert.equal(faBlog.result.metadata.intent, "search_blog");
+  assert.ok(faBlog.result.status.message.parts[1].data.posts.length >= 1);
+
+  const enRace = await a2aSend("racing games", { method: "message/send" });
+  assert.equal(enRace.result.metadata.lang, "en");
+  assert.ok(enRace.result.status.message.parts[1].data.games.some((g) => g.id === "hexgl"));
+  assert.equal(calls.length, 0, "catalog/blog/genre queries answer directly without waiting on upstream");
+});
+
+await test("A2A POST /a2a: bridges open-ended queries to Ikol Worker with loop protection & safe errors", async () => {
+  upstream = () =>
+    Response.json({
+      jsonrpc: "2.0",
+      id: "x",
+      result: { message: { role: "ROLE_AGENT", parts: [{ text: "پیشنهاد ویژه از ایکول برای شروع بازی!" }] } },
+    });
+  const bridged = await a2aSend("zzzz-something-open-ended", { metadata: { lang: "fa", bridgeIkol: true } });
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].target, "https://ikol.mahankenway.workers.dev/a2a");
+  assert.equal(new Headers(calls[0].init.headers).get("x-playchive-bridge"), "1");
+  assert.equal(bridged.result.metadata.ikolBridged, true);
+  assert.match(bridged.result.status.message.parts[0].text, /ایکول/);
+
+  calls = [];
+  const noLoop = await a2aSend("zzzz-unmatched-query", { headers: { "x-playchive-bridge": "1" } });
+  assert.equal(calls.length, 0, "bridge header must prevent circular calls");
+  assert.equal(noLoop.result.metadata.intent, "fallback");
+
+  assert.equal((await run("https://playchive.ir/a2a", { method: "OPTIONS" })).status, 204);
+  assert.equal((await run("https://playchive.ir/a2a")).status, 405);
+  assert.equal((await run("https://playchive.ir/a2a", { method: "POST", body: "{bad" })).status, 400);
+  assert.equal((await (await a2aCall({ jsonrpc: "2.0", id: 1, method: "Unknown" })).json()).error.code, -32601);
+  assert.equal((await run("https://playchive.ir/a2a", { method: "POST", body: "x".repeat(40000) })).status, 413);
 });
 
 await test("PRM (RFC 9728): minimal, truthful, no authorization servers, no origin hit", async () => {

@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 ECWolf is developed by ECWolf project / ECWolf JS. License and attribution: GPL engine resources · 1992 Shareware Ep. 1 (.wl1) with VENDOR.DOC. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/) — A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL.
+
 ### More playable games on PLAYCHIVE
 
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
@@ -41,4 +45,4 @@ ECWolf is developed by ECWolf project / ECWolf JS. License and attribution: GPL 
 - [Space Huggers](https://playchive.ir/space-huggers.html) (Action)
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

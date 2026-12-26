@@ -6,9 +6,22 @@ Source: https://playchive.ir/
 
 ## PLAYCHIVE: free car racing, shooting, action & puzzle games in your browser
 
-PLAYCHIVE is a curated browser arcade where you can play free car racing, shooting and FPS games, 3D web-swinging action (including Mard-e Ankabooti), zombie survival, puzzles and strategy with no install, no account and local saves on your device. PLAYCHIVE is non-commercial and keeps upstream license notices with every runtime. [فارسی](https://playchive.ir/fa/)
+PLAYCHIVE is a curated browser arcade where you can play free car racing, shooting and FPS games, 3D web-swinging action (including Mard-e Ankabooti), zombie survival, puzzles and strategy with no install, no account and local saves on your device. PLAYCHIVE is non-commercial and keeps upstream license notices with every runtime. [فارسی](https://playchive.ir/fa/) · [Journal](https://playchive.ir/blog/)
 
-Last updated: 2026-12-22
+Last updated: 2026-12-25
+
+### Latest guides from the Journal
+
+- [Why Retro Games Still Feel So Good: 5 Design Tricks Modern Games Still Use](https://playchive.ir/blog/why-retro-games-still-feel-so-good/)
+Retro games are more than nostalgia.
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/)
+A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero.
+- [OpenTTD vs FreeRCT vs micropolisJS: Which Builder Fits You?](https://playchive.ir/blog/openttd-vs-freerct-vs-micropolisjs/)
+Compare OpenTTD, FreeRCT, and micropolisJS side by side—pacing, complexity, controls, and licenses—so you can pick.
+- [Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics](https://playchive.ir/blog/tailuge-billiards-physics-guide/)
+Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip.
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/)
+A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL.
 
 ### Play now in your browser
 
@@ -18,17 +31,17 @@ Last updated: 2026-12-22
 - [OpenTyrian2000](https://playchive.ir/opentyrian.html) (Action): Pilot customizable starfighters through waves of alien fleets, upgrade shields and chase high scores in the beloved 1999 arcade shmup.
 - [LibreQuake](https://playchive.ir/librequake.html) (Action): Leap through brutalist Gothic vaults and slipgates in a fast 3D shooter built from scratch for classic Quake-engine physics.
 - [OpenTTD](https://playchive.ir/openttd.html) (Strategy): Build sprawling rail empires, busy bus routes, ports and airports from scratch—outsmarting terrain, towns and timetables at your own pace.
-- [FreeRCT](https://playchive.ir/freerct.html) (Strategy): Sketch winding roller coasters, place food stalls and keep thrill-seekers smiling in a clean-room theme-park builder packed with original rides.
+- [FreeRCT](https://playchive.ir/freerct.html) (Strategy): Sketch winding roller coasters, place food stalls and keep thrill-seekers smiling in a clean-room theme-park builder packed with original.
 - [Neverball](https://playchive.ir/neverball.html) (Experimental): Don’t steer the ball—tilt the entire 3D obstacle course beneath it to snag coins and beat the clock across floating sky tracks.
 - [Armawebtron](https://playchive.ir/armawebtron.html) (Arcade): Carve glowing lightwalls at breakneck speed against three AI rivals across ten intense arena rounds—one wrong turn means derezzing.
 - [TuxRacer.js](https://playchive.ir/tuxracer.html) (Racing): Carve down twenty snow-packed alpine slopes on your belly as Tux, threading slalom flags and snatching herring along the way.
 - [Starter Kit Racing](https://playchive.ir/starter-kit-racing.html) (3D Racing): Floor a chunky rally truck around timber bends, dirt jumps and pine forests in mrdoob’s snappy Three.js time-trial playground.
 - [Astray](https://playchive.ir/astray.html) (Physics Maze): Guide a heavy steel ball through moody, torchlit brick labyrinths where every solved exit unlocks a deeper procedural maze.
 - [HexGL](https://playchive.ir/hexgl.html) (Racing): An anti-gravity WebGL racer on the Cityscape track—tight turns, boost pads and pure speed straight in your browser.
-- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy): Zone neighborhoods, wire power plants, lay rail and try to keep your budget afloat through fires and disasters in this classic 1989 city-sim port.
-- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration): The sun hasn’t risen in days—step through crisp 16-color crypts, trade steel and spells with skeletons, and bring daylight back to the realm.
+- [micropolisJS](https://playchive.ir/micropolis.html) (Strategy): Zone neighborhoods, wire power plants, lay rail and try to keep your budget afloat through fires and disasters in this classic 1989.
+- [Heroine Dusk](https://playchive.ir/heroine-dusk.html) (Exploration): The sun hasn’t risen in days—step through crisp 16-color crypts, trade steel and spells with skeletons, and bring daylight back.
 - [Space Huggers](https://playchive.ir/space-huggers.html) (Action): Kick off chain-reaction fires, blow craters through enemy bases and clear planets solo or with up to four local controllers on LittleJS.
-- [Tailuge Billiards](https://playchive.ir/billiards.html) (Sports): Realistic 3D cue-sports physics right in the browser—line up 8-ball, 9-ball, snooker or three-cushion shots with true spin and cushion throw.
+- [Tailuge Billiards](https://playchive.ir/billiards.html) (Sports): Realistic 3D cue-sports physics right in the browser—line up 8-ball, 9-ball, snooker or three-cushion shots with true spin and cushion.
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action): Weave through 13 relentless enemy types, stack five weapons and chase local high scores in this razor-sharp twin-stick space shooter.
 - [Saltline](https://playchive.ir/saltline.html) (First-Person Shooter): Cut three comms relays across a rain-swept container port while hunter drones and robo-hounds sweep the docks.
 - [Graveyard Shift](https://playchive.ir/graveyard-shift.html) (Zombie Survival): Hold out at a drenched roadside diner—board windows, buy wall weapons, restore power and survive escalating zombie waves.
@@ -46,23 +59,22 @@ Last updated: 2026-12-22
 - [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration): Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly Doom II firefights.
 - [ECWolf](https://playchive.ir/ecwolf.html) (Action): Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6 or .sod files locally.
 - [Pacman](https://playchive.ir/pacman.html) (Arcade): Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight HTML5 arcade action.
-- [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html) (Action): Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian & English UI with keyboard, touch and.
+- [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html) (Action): Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian &.
+- [Drift](https://playchive.ir/drift.html) (3D Racing): Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian &.
 
-### Doom-engine campaigns and local import
+### Doom-engine campaigns, local import & external references
 
 These entries are reference records. Free content (Freedoom, FreeDM, Hacx) is bundled; commercial IWADs are never distributed and must be supplied by you locally.
 
 - Freedoom: Phase 1 (Action): Four full episodes of fast, libre shooter action built for the Doom engine.
-- Freedoom: Phase 2 (Action): Thirty-two relentless Doom II-ruleset levels packed with the super shotgun, tough demons and sprawling industrial citadels—ready as a standalone campaign or mapset base.
+- Freedoom: Phase 2 (Action): Thirty-two relentless Doom II-ruleset levels packed with the super shotgun, tough demons and sprawling industrial citadels—ready as a standalone campaign.
 - FreeDM: Arena Archive (Action): Thirty-two tight arena maps built for rapid Doom II skirmishes.
 - Hacx: Twitch ’n Kill (Action): Battle rogue cybernetics across twenty-one neon-noir missions in this 1997 total conversion, layered cleanly over Freedoom Phase 2 under non-commercial terms.
 - The Plutonia Experiment (Horror): Face the Casali brothers’ notoriously unforgiving 32-map gauntlet.
 - TNT: Evilution (Exploration): Fight through sprawling UAC warehouses, volcanic pits and authored set pieces by loading your own legal TNT IWAD directly in this session.
 - Community WAD shelf (Experimental): Bring any Doom-compatible IWAD plus up to three PWADs straight from your device—everything stays sandboxed inside your browser tab.
 
-### External browser projects (link only)
-
-PLAYCHIVE does not host or mirror these projects, their assets or their servers. They are listed as references to third-party sites.
+External browser projects (link only — not hosted or mirrored by PLAYCHIVE):
 
 - [The Adventures of Square](http://adventuresofsquare.com/) (Experimental): Jump into a Saturday-morning-cartoon Doom total conversion packed with custom weapons, voice acting and goofy square heroes via BigBrik’s release.
 - [OpenResident](https://github.com/XProger/OpenResident) (Horror): An open C engine study exploring classic fixed-camera survival architecture; inspects WebGL2 readiness rather than bundling Resident Evil data.
@@ -116,9 +128,11 @@ No. PLAYCHIVE does not distribute commercial game data. It bundles free content 
 
 ## For agents and developers
 
-- [llms.txt](https://playchive.ir/llms.txt) and [llms-full.txt](https://playchive.ir/llms-full.txt)
+- [llms.txt](https://playchive.ir/llms.txt)
+- [llms-full.txt](https://playchive.ir/llms-full.txt)
 - [Catalog JSON](https://playchive.ir/data/games.json)
 - [Agent guide](https://playchive.ir/agent/)
 - [About and contact](https://playchive.ir/about/)
 - [Sitemap](https://playchive.ir/sitemap.xml)
+- [Blog sitemap](https://playchive.ir/sitemap-blog.xml)
 - [Source repository](https://github.com/MahanKenway/PlayChive)

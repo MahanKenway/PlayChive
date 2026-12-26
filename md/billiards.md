@@ -1,6 +1,6 @@
 # Play Tailuge Billiards Online Free in Your Browser | PLAYCHIVE
 
-> Realistic 3D cue-sports physics right in the browser—line up 8-ball, 9-ball, snooker or three-cushion shots. Free to play in your browser, no install or.
+> Realistic 3D cue-sports physics right in the browser—line up 8-ball, 9-ball, snooker or three-cushion shots. Free to play in your browser, no install.
 
 Source: https://playchive.ir/billiards.html
 
@@ -33,6 +33,11 @@ PLAYCHIVE supports keyboard, on-screen touch controls and fullscreen mode. Where
 
 Tailuge Billiards is developed by tailuge & contributors. License and attribution: GPL-3.0 · source and notices retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [Best Free Open-Source Browser Games With No Download](https://playchive.ir/blog/open-source-browser-games-no-download/) — A hand-picked guide to the best free, open-source games you can play directly in your browser on PLAYCHIVE—zero.
+- [Tailuge Billiards Guide: Angles, Spin, and Three-Cushion Basics](https://playchive.ir/blog/tailuge-billiards-physics-guide/) — Practical tips for playing 8-ball, 9-ball, snooker, and three-cushion carom inside Tailuge Billiards—covering cue tip.
+
 ### More playable games on PLAYCHIVE
 
 - [Radius Raid](https://playchive.ir/radius-raid.html) (Action)
@@ -41,4 +46,4 @@ Tailuge Billiards is developed by tailuge & contributors. License and attributio
 - [Emberhold](https://playchive.ir/emberhold.html) (Dark Fantasy Action)
 - [Undertow](https://playchive.ir/undertow.html) (Harbour Action)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

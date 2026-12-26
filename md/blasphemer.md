@@ -1,6 +1,6 @@
 # Play Blasphemer Online Free in Your Browser | PLAYCHIVE
 
-> Trade laser rifles for enchanted gauntlets and crossbows in this gothic dark-fantasy shooter running locally. Free to play in your browser, no install or.
+> Trade laser rifles for enchanted gauntlets and crossbows in this gothic dark-fantasy shooter running locally. Free to play in your browser, no install.
 
 Source: https://playchive.ir/blasphemer.html
 
@@ -33,6 +33,10 @@ PLAYCHIVE supports keyboard, on-screen touch controls, gamepad and fullscreen mo
 
 Blasphemer is developed by Blasphemer project / Chocolate Heretic. License and attribution: GPL-2.0-or-later engine and game data · notices retained. PLAYCHIVE is a non-commercial hub and keeps upstream notices with each runtime.
 
+### Guides & deep dives
+
+- [How WebAssembly Runs Classic C and C++ Games Inside Your Browser](https://playchive.ir/blog/how-webassembly-runs-classic-engines/) — A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like OpenTTD, LibreQuake, and C-Dogs SDL.
+
 ### More playable games on PLAYCHIVE
 
 - [C-Dogs SDL](https://playchive.ir/cdogs.html) (Action)
@@ -41,4 +45,4 @@ Blasphemer is developed by Blasphemer project / Chocolate Heretic. License and a
 - [LibreQuake](https://playchive.ir/librequake.html) (Action)
 - [OpenTTD](https://playchive.ir/openttd.html) (Strategy)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

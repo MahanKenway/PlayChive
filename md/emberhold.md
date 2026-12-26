@@ -1,6 +1,6 @@
 # Play Emberhold Online Free in Your Browser | PLAYCHIVE
 
-> Wake in a forgotten cell, master parries, rolls and heavy strikes, and fight deeper through a brooding stone. Free to play in your browser, no install or.
+> Wake in a forgotten cell, master parries, rolls and heavy strikes, and fight deeper through a brooding stone. Free to play in your browser, no install.
 
 Source: https://playchive.ir/emberhold.html
 
@@ -41,4 +41,4 @@ Emberhold is developed by Author not named in the file (used with permission). L
 - [Beats into Shapes](https://playchive.ir/beats-into-shapes.html) (Rhythm)
 - [2048](https://playchive.ir/2048.html) (Arcade Puzzle)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)

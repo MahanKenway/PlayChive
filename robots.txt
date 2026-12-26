@@ -68,5 +68,7 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
+Sitemap: https://playchive.ir/sitemap-index.xml
 Sitemap: https://playchive.ir/sitemap.xml
 Sitemap: https://playchive.ir/sitemap-blog.xml
+Sitemap: https://playchive.ir/sitemap.txt

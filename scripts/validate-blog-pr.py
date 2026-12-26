@@ -80,7 +80,20 @@ def main() -> int:
                 if needle not in txt:
                     errors.append(f"{fp.relative_to(ROOT)}: missing {needle}")
 
-    for req in ("sitemap-blog.xml", "llms-blog.txt", "data/blog-index.json", "src/blog-links.js", "blog/rss.xml", "fa/blog/rss.xml", "blog/feed.json", "fa/blog/feed.json"):
+    for req in (
+        "sitemap-blog.xml",
+        "llms-blog.txt",
+        "data/blog-index.json",
+        "src/blog-links.js",
+        "blog/rss.xml",
+        "fa/blog/rss.xml",
+        "blog/atom.xml",
+        "fa/blog/atom.xml",
+        "blog/mrss.xml",
+        "fa/blog/mrss.xml",
+        "blog/feed.json",
+        "fa/blog/feed.json",
+    ):
         if not (ROOT / req).exists():
             errors.append(f"Missing generated output: {req}")
 

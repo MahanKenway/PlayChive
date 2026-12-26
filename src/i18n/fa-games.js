@@ -230,6 +230,13 @@ export const FIELDS = {
   'MIT · Swingverse attribution retained': 'MIT · اعتبار Swingverse حفظ شده',
   'Launch Mard-e Ankabooti': 'اجرای مرد عنکبوتی',
   'Built by MahanKenway on the MIT-licensed Swingverse engine (Thompson Labs LLC).': 'ساخته‌شده توسط MahanKenway روی موتور متن‌باز Swingverse (مجوز MIT — Thompson Labs LLC).',
+  'Drift': 'دریفت',
+  'Endless drift score runs': 'دریفت بی‌پایان و رکوردگیری',
+  'Three roundabouts and a container yard': 'سه میدان و محوطهٔ کانتینری',
+  'MIT · Tire Money attribution retained': 'MIT · اعتبار Tire Money حفظ شده',
+  'Launch Drift': 'اجرای دریفت',
+  'MIT Three.js runtime': 'نسخهٔ Three.js با مجوز MIT',
+  'Built by MahanKenway on the MIT-licensed Tire Money engine (Oversight Supply).': 'ساخته‌شده توسط MahanKenway روی موتور متن‌باز Tire Money (مجوز MIT — Oversight Supply).',
 };
 // Short labels the catalog template prints around those values.
 export const GAMES = { ...FIELDS };

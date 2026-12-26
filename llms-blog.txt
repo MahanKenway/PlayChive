@@ -20,11 +20,17 @@
 
 ## Feeds & indexes
 
-- [English RSS](https://playchive.ir/blog/rss.xml)
-- [Persian RSS](https://playchive.ir/fa/blog/rss.xml)
-- [English JSON Feed](https://playchive.ir/blog/feed.json)
-- [Persian JSON Feed](https://playchive.ir/fa/blog/feed.json)
-- [Blog Sitemap](https://playchive.ir/sitemap-blog.xml)
+- [English RSS 2.0](https://playchive.ir/blog/rss.xml)
+- [Persian RSS 2.0](https://playchive.ir/fa/blog/rss.xml)
+- [English Atom 1.0](https://playchive.ir/blog/atom.xml)
+- [Persian Atom 1.0](https://playchive.ir/fa/blog/atom.xml)
+- [English Media RSS (mRSS 1.5.1)](https://playchive.ir/blog/mrss.xml)
+- [Persian Media RSS (mRSS 1.5.1)](https://playchive.ir/fa/blog/mrss.xml)
+- [English JSON Feed 1.1](https://playchive.ir/blog/feed.json)
+- [Persian JSON Feed 1.1](https://playchive.ir/fa/blog/feed.json)
+- [Sitemap Index XML](https://playchive.ir/sitemap-index.xml)
+- [Blog Sitemap XML](https://playchive.ir/sitemap-blog.xml)
+- [Plain-text Sitemap](https://playchive.ir/sitemap.txt)
 - [Machine index JSON](https://playchive.ir/data/blog-index.json)
 
 ## Topic gaps (playable games without a dedicated guide yet)

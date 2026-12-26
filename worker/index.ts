@@ -8,7 +8,7 @@
 // it on every push to main, so edits made only in the dashboard are overwritten.
 
 import { handleMcp, handleCard, CARD_PATHS } from "./mcp";
-import { handleAgentCard, A2A_CARD_PATHS } from "./a2a";
+import { handleAgentCard, handleA2a, A2A_CARD_PATHS, type A2AEnv } from "./a2a";
 import { handleFavorites, handleDiscovery, protectedResource, OAUTH_PATHS, type OAuthEnv } from "./oauth";
 import { handleBlogApi, isBlogApiPath, type BlogEnv } from "./blog-api";
 
@@ -115,7 +115,7 @@ function finalize(upstreamHeaders: Headers, host: string, path = ""): Headers {
 const FORWARDED_HEADERS = ["accept", "accept-encoding", "range", "if-none-match", "if-modified-since"];
 
 export default {
-  async fetch(request: Request, env: OAuthEnv & BlogEnv = {}): Promise<Response> {
+  async fetch(request: Request, env: OAuthEnv & BlogEnv & A2AEnv = {}): Promise<Response> {
     const url = new URL(request.url);
 
     // One canonical host: send www.* and plain http to https on the apex domain
@@ -139,7 +139,9 @@ export default {
       return handleCard(request, url.pathname);
     }
 
-    if (A2A_CARD_PATHS.includes(url.pathname) && (request.method === "GET" || request.method === "HEAD")) {
+    if (url.pathname === "/a2a") return handleA2a(request, env);
+
+    if (A2A_CARD_PATHS.includes(url.pathname) && (request.method === "GET" || request.method === "HEAD" || request.method === "OPTIONS")) {
       return handleAgentCard(request);
     }
 

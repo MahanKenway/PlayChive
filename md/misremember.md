@@ -1,6 +1,6 @@
 # Play Misremember Online Free in Your Browser | PLAYCHIVE
 
-> Explore a house stitched together from shifting memories—inspect familiar rooms, touch what remains and hold. Free to play in your browser, no install or.
+> Explore a house stitched together from shifting memories—inspect familiar rooms, touch what remains and hold. Free to play in your browser, no install.
 
 Source: https://playchive.ir/misremember.html
 
@@ -41,4 +41,4 @@ Misremember is developed by Author not named in the file (used with permission).
 - [JavaScript Tetris](https://playchive.ir/javascript-tetris.html) (Arcade Puzzle)
 - [A Dark Room](https://playchive.ir/adarkroom.html) (Exploration)
 
-[Browse the full PLAYCHIVE catalog](https://playchive.ir/)
+[Browse the full PLAYCHIVE catalog](https://playchive.ir/) · [PLAYCHIVE Journal](https://playchive.ir/blog/)
