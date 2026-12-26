@@ -42,7 +42,7 @@ const API_CATALOG = {
 // bootstrap scripts, WebAssembly, blobs and workers, and the hub embeds third-party game hosts.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:",
+  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://static.cloudflareinsights.com",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self' data:",
   "img-src 'self' data: blob: https:",
@@ -260,7 +260,10 @@ export default {
         if (upstream.status < 300 || upstream.status >= 400 || !location) {
           const headers = finalize(upstream.headers, url.hostname, url.pathname);
           if (upstream.status === 200 && /\.(?:webp|avif|png|jpe?g|gif|svg|ico|woff2?|mp3|ogg)$/i.test(url.pathname)) {
-            // Media files rarely change under the same name: let browsers and the edge reuse them for a week.
+            // Media and font assets are stable under their filenames: cache for a year.
+            headers.set("Cache-Control", "public, max-age=31536000, immutable");
+          } else if (upstream.status === 200 && /\.(?:css|js|mjs)$/i.test(url.pathname)) {
+            // Styles and scripts carry ?v= cache-busters; reuse for a week with background revalidation.
             headers.set("Cache-Control", "public, max-age=604800, stale-while-revalidate=86400");
           }
           if (mdPath) headers.append("Vary", "Accept");

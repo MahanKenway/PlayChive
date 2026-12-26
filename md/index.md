@@ -59,8 +59,8 @@ A plain-English look at how PLAYCHIVE compiles open-source C/C++ engines like Op
 - [Back to Saturn X: E1](https://playchive.ir/btsx-e1.html) (Exploration): Explore twenty-seven tightly crafted sci-fi bases steeped in moody electronic synth and vanilla-friendly Doom II firefights.
 - [ECWolf](https://playchive.ir/ecwolf.html) (Action): Storm Castle Wolfenstein immediately with Shareware Episode 1 bundled in, or load your own registered .wl6 or .sod files locally.
 - [Pacman](https://playchive.ir/pacman.html) (Arcade): Clear pellets through twelve crisp mazes while four smart pathfinding ghosts corner every turn—lightweight HTML5 arcade action.
-- [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html) (Action): Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian &.
-- [Drift](https://playchive.ir/drift.html) (3D Racing): Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian &.
+- [Mard-e Ankabooti](https://playchive.ir/marde-ankabooti.html) (Action): Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian.
+- [Drift](https://playchive.ir/drift.html) (3D Racing): Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian.
 
 ### Doom-engine campaigns, local import & external references
 

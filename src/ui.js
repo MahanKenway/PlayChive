@@ -72,8 +72,15 @@ export class LoadingScreen {
     line.className = `log-${level}`;
     line.textContent = `> ${text}`;
     this.#log.appendChild(line);
-    // Auto-scroll to bottom
-    this.#log.scrollTop = this.#log.scrollHeight;
+    // Auto-scroll to bottom without forcing synchronous reflow on batched log appends
+    const logEl = this.#log;
+    if (!logEl._scrollQueued) {
+      logEl._scrollQueued = true;
+      requestAnimationFrame(() => {
+        logEl._scrollQueued = false;
+        logEl.scrollTop = logEl.scrollHeight;
+      });
+    }
   }
 
   /**

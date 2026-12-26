@@ -1230,7 +1230,7 @@ export const COLLECTIONS = [
     maps: 'Painted 3D city skyline',
     status: 'Free / bundled · MIT bundle',
     license: 'MIT · Swingverse attribution retained',
-    artwork: 'assets/screenshots/marde-ankabooti.jpg',
+    artwork: 'assets/screenshots/marde-ankabooti.webp',
     artworkCredit: 'Built by MahanKenway on the MIT-licensed Swingverse engine (Thompson Labs LLC).',
     description: "Swing between sunlit skyscrapers, dive off rooftops and carve across a painted 3D city in Mard-e Ankabooti (مرد عنکبوتی)—full Persian & English UI with keyboard, touch and gamepad controls.",
     runtimePath: 'marde-ankabooti.html',
@@ -1250,7 +1250,7 @@ export const COLLECTIONS = [
     maps: 'Three roundabouts and a container yard',
     status: 'Free / bundled · MIT bundle',
     license: 'MIT · Tire Money attribution retained',
-    artwork: 'assets/screenshots/drift.jpg',
+    artwork: 'assets/screenshots/drift.webp',
     artworkCredit: 'Built by MahanKenway on the MIT-licensed Tire Money engine (Oversight Supply).',
     description: "Slide through three roundabouts and a container yard with cel-shaded comic visuals and painted tire smoke in Drift (دریفت)—full Persian & English UI with keyboard, mouse, touch and gamepad controls.",
     runtimePath: 'drift.html',
@@ -1409,7 +1409,7 @@ export class CatalogController {
     root.tabIndex = 0;
     root.setAttribute('role', 'group');
     root.setAttribute('aria-label', 'Featured games depth deck. Drag or use left and right arrow keys to browse.');
-    root.innerHTML = `<div class="depth-deck-stage">${games.map((game, index) => `<button class="depth-deck-card" data-depth-index="${index}" aria-label="Show ${game.title}"><img src="${game.artwork}" width="1600" height="900" alt="${game.title} gameplay preview" decoding="async" draggable="false" /><span>${String(index + 1).padStart(2, '0')}</span></button>`).join('')}</div><span class="depth-deck-hint" aria-hidden="true">DRAG / DEPTH</span>`;
+    root.innerHTML = `<div class="depth-deck-stage">${games.map((game, index) => `<button class="depth-deck-card" data-depth-index="${index}" aria-label="Show ${game.title}"><img src="${game.artwork}" width="1600" height="900" alt="${game.title} gameplay preview" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async" draggable="false" /><span>${String(index + 1).padStart(2, '0')}</span></button>`).join('')}</div><span class="depth-deck-hint" aria-hidden="true">DRAG / DEPTH</span>`;
     media.append(root);
     this.#depthDeck = root;
     const setFocus = (raw, animate = true) => {
@@ -1858,7 +1858,10 @@ export class CatalogController {
       const dots = document.getElementById('featured-dots');
       if (dots) dots.innerHTML = this.#featuredGames().map((item, index) => `<button class="featured-dot ${item.id === game.id ? 'is-active' : ''}" data-action="select-featured" data-game="${item.id}" aria-label="Show ${item.title}" aria-current="${item.id === game.id ? 'true' : 'false'}"><span>${String(index + 1).padStart(2, '0')}</span></button>`).join('');
       const timer = document.getElementById('featured-timer');
-      if (timer) { timer.classList.remove('is-counting'); void timer.offsetWidth; timer.classList.add('is-counting'); }
+      if (timer) {
+        timer.classList.remove('is-counting');
+        requestAnimationFrame(() => requestAnimationFrame(() => timer.classList.add('is-counting')));
+      }
       document.querySelectorAll('.game-card').forEach((card) => {
         card.classList.toggle('is-current', Boolean(card.querySelector(`[data-game="${game.id}"]`)));
       });

@@ -1565,7 +1565,7 @@
       "status": "Free / bundled · MIT bundle",
       "studio": "MahanKenway (MIT base: Swingverse)",
       "year": "MIT WebGL runtime",
-      "artwork": "assets/screenshots/marde-ankabooti.jpg",
+      "artwork": "assets/screenshots/marde-ankabooti.webp",
       "projectUrl": "https://github.com/earthtojake/swingverse",
       "catalogState": "READY / LOCAL",
       "source": "marde-ankabooti"
@@ -1591,7 +1591,7 @@
       "status": "Free / bundled · MIT bundle",
       "studio": "MahanKenway (MIT base: Tire Money)",
       "year": "MIT Three.js runtime",
-      "artwork": "assets/screenshots/drift.jpg",
+      "artwork": "assets/screenshots/drift.webp",
       "projectUrl": "https://github.com/DanteboIz420/tire-money",
       "catalogState": "READY / LOCAL",
       "source": "drift"

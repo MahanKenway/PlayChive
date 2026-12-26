@@ -255,4 +255,6 @@ export const UI = {
   'Open menu': 'باز کردن منو',
   'Mobile control hint': 'راهنمای کنترل موبایل',
   'Free browser games — car racing, shooting, action & puzzles with no install.': 'ماشین بازی، بازی تفنگی، مرد عنکبوتی و بازی آنلاین رایگان بدون نصب.',
+  'Mard-e Ankabooti': 'مرد عنکبوتی',
+  'Mahan Tavakoli · Three.js WebGL runtime': 'ماهان توکلی · Three.js و WebGL',
 };

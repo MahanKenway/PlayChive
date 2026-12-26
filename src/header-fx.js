@@ -28,9 +28,14 @@ function initNav(header, scroller) {
   const ghost = nav.querySelector('.pc-ghost');
   const buttons = [...nav.querySelectorAll('button')];
   const place = (el, btn) => {
-    el.style.width = `${btn.offsetWidth}px`;
-    el.style.height = `${btn.offsetHeight}px`;
-    el.style.transform = `translate(${btn.offsetLeft}px, ${btn.offsetTop}px)`;
+    if (!el || !btn) return;
+    const w = btn.offsetWidth;
+    const h = btn.offsetHeight;
+    const x = btn.offsetLeft;
+    const y = btn.offsetTop;
+    el.style.width = `${w}px`;
+    el.style.height = `${h}px`;
+    el.style.transform = `translate(${x}px, ${y}px)`;
   };
   const current = () => nav.querySelector('.is-active') ?? buttons[0];
   const sync = () => place(pill, current());
@@ -63,8 +68,7 @@ function initNav(header, scroller) {
   nav.addEventListener('pointerleave', () => { ghost.style.opacity = '0'; });
   nav.addEventListener('focusout', () => { ghost.style.opacity = '0'; });
   window.addEventListener('resize', sync);
-  document.fonts?.ready.then(sync);
-  sync();
+  document.fonts?.ready.then(() => requestAnimationFrame(sync));
   requestAnimationFrame(sync);
 
   // Scroll spy: highlight the section that is in view.
@@ -92,7 +96,7 @@ function initScroll(header, scroller) {
     bar.style.transform = `scaleX(${p})`;
   };
   scroller.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  update();
+  requestAnimationFrame(update);
 }
 
 function initBrand(header) {

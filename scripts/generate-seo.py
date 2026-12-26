@@ -139,17 +139,17 @@ def jsonld(obj):
     return f'<script type="application/ld+json">\n{text}\n</script>'
 
 
-_TRAILING_STOP = {"a", "an", "the", "as", "of", "to", "in", "on", "for", "with", "at", "by", "and", "or", "but", "into", "from"}
+_TRAILING_STOP = {"a", "an", "the", "as", "of", "to", "in", "on", "for", "with", "at", "by", "and", "or", "but", "into", "from", "&", "&amp;"}
 
 
 def _trim_words(text, limit):
     if len(text) <= limit:
         return text.rstrip(",;: ")
-    cut = text[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:.—–- ")
+    cut = text[: limit - 1].rsplit(" ", 1)[0].rstrip(",;:.—–-& ")
     words = cut.split()
     while len(words) > 4 and words[-1].lower().rstrip(",;:") in _TRAILING_STOP:
         words.pop()
-    return " ".join(words).rstrip(",;:.—–- ")
+    return " ".join(words).rstrip(",;:.—–-& ")
 
 
 def first_sentence(text, limit=180):
